@@ -1,0 +1,1065 @@
+{
+  "source": "Download (5)(1).mp4",
+  "duration": 56.066667,
+  "width": 576,
+  "height": 1024,
+  "fps": 30,
+  "decodedFrames": 1682,
+  "sampledFrames": 113,
+  "sampleIntervalSeconds": 0.5,
+  "semanticReviewOfEveryFrame": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.5,
+      "description": "Abertura da rua e personagens"
+    },
+    {
+      "start": 4.5,
+      "end": 8.5,
+      "description": "Plano geral e vegetação seca"
+    },
+    {
+      "start": 8.5,
+      "end": 14,
+      "description": "Detalhes de Eddie"
+    },
+    {
+      "start": 14,
+      "end": 17,
+      "description": "Efeitos luminosos e reação"
+    },
+    {
+      "start": 17,
+      "end": 21.5,
+      "description": "Queda e poeira"
+    },
+    {
+      "start": 21.5,
+      "end": 26,
+      "description": "Varanda do saloon"
+    },
+    {
+      "start": 26,
+      "end": 31.5,
+      "description": "Cavaleiros ao entardecer"
+    },
+    {
+      "start": 31.5,
+      "end": 37,
+      "description": "Conversa em frente ao fotógrafo"
+    },
+    {
+      "start": 37,
+      "end": 44.5,
+      "description": "Mesa do saloon"
+    },
+    {
+      "start": 44.5,
+      "end": 51.5,
+      "description": "Sala de controle"
+    },
+    {
+      "start": 51.5,
+      "end": 54.5,
+      "description": "Sala azul e janelas"
+    },
+    {
+      "start": 54.5,
+      "end": 56.067,
+      "description": "Rua noturna"
+    }
+  ],
+  "observations": [
+    {
+      "id": "w-gunslinger",
+      "name": "Pistoleiro de vermelho",
+      "category": "Personagens",
+      "t": 0,
+      "frame": 1,
+      "description": "Cabeça clara, chapéu preto de faixa dourada, camisa vermelha com franjas.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-eddie",
+      "name": "Eddie de colete marrom",
+      "category": "Personagens",
+      "t": 9.5,
+      "frame": 286,
+      "description": "Chapéu creme largo, bigode escuro, colete marrom, camisa turquesa e pernas finas.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-purple",
+      "name": "Frequentador de roxo",
+      "category": "Personagens",
+      "t": 37.5,
+      "frame": 1126,
+      "description": "Chapéu marrom, camisa roxa, bigode curto.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-yellow",
+      "name": "Frequentador de amarelo",
+      "category": "Personagens",
+      "t": 38,
+      "frame": 1141,
+      "description": "Chapéu escuro com faixa vermelha e camisa amarela.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-bartender",
+      "name": "Funcionário do saloon",
+      "category": "Personagens",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Roupa verde e clara, personagem de fundo com caneca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-telegraph-clerk",
+      "name": "Operador com viseira verde",
+      "category": "Personagens",
+      "t": 47.5,
+      "frame": 1426,
+      "description": "Camisa vermelha, viseira verde e cabeça circular.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-riders",
+      "name": "Grupo de cavaleiros",
+      "category": "Personagens",
+      "t": 27,
+      "frame": 811,
+      "description": "Figuras com chapéus montadas a cavalo em contraluz.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-horse-character",
+      "name": "Cavalo castanho",
+      "category": "Personagens",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Silhueta castanha escura, crina, cauda e membros articuláveis.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-head",
+      "name": "Cabeça circular sem cabelo",
+      "category": "Partes e roupas",
+      "t": 17,
+      "frame": 511,
+      "description": "Cabeça clara com contorno escuro espesso.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-mustache",
+      "name": "Bigode de Eddie e palha",
+      "category": "Partes e roupas",
+      "t": 9.5,
+      "frame": 286,
+      "description": "Bigode com mechas verticais e pequeno talo na boca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-redshirt",
+      "name": "Camisa vermelha com franjas",
+      "category": "Partes e roupas",
+      "t": 14,
+      "frame": 421,
+      "description": "Camisa curta vermelha, costura clara e detalhes pendentes.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-vest",
+      "name": "Colete de couro e camisa turquesa",
+      "category": "Partes e roupas",
+      "t": 9,
+      "frame": 271,
+      "description": "Colete marrom aberto, botões dourados, faixa turquesa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-purple-shirt",
+      "name": "Camisa roxa",
+      "category": "Partes e roupas",
+      "t": 37.5,
+      "frame": 1126,
+      "description": "Tronco roxo de gola marcada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-yellow-shirt",
+      "name": "Camisa amarela",
+      "category": "Partes e roupas",
+      "t": 38,
+      "frame": 1141,
+      "description": "Tronco amarelo e detalhes escuros.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-bartender-shirt",
+      "name": "Camisa verde do saloon",
+      "category": "Partes e roupas",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Tronco verde com acabamento claro.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-boots",
+      "name": "Pernas e botas finas",
+      "category": "Partes e roupas",
+      "t": 10,
+      "frame": 301,
+      "description": "Pernas longas escuras, pés curtos.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-arms",
+      "name": "Braços curvos e mãos",
+      "category": "Partes e roupas",
+      "t": 14,
+      "frame": 421,
+      "description": "Membros finos escuros e mãos arredondadas.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-hat-cream",
+      "name": "Chapéu de cowboy creme",
+      "category": "Partes e roupas",
+      "t": 9.5,
+      "frame": 286,
+      "description": "Copa alta, aba muito larga e faixa marrom.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-hat-black",
+      "name": "Chapéu preto com faixa dourada",
+      "category": "Partes e roupas",
+      "t": 0,
+      "frame": 1,
+      "description": "Copa escura, aba plana e faixa dourada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-hat-brown",
+      "name": "Chapéu marrom",
+      "category": "Partes e roupas",
+      "t": 37.5,
+      "frame": 1126,
+      "description": "Chapéu marrom de aba aberta.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-hat-redband",
+      "name": "Chapéu escuro com faixa vermelha",
+      "category": "Partes e roupas",
+      "t": 38,
+      "frame": 1141,
+      "description": "Copa escura e faixa vermelha.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-visor",
+      "name": "Viseira verde",
+      "category": "Partes e roupas",
+      "t": 47.5,
+      "frame": 1426,
+      "description": "Faixa e aba verde translúcida estilizada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-belt",
+      "name": "Cinto com fivela dourada",
+      "category": "Partes e roupas",
+      "t": 9,
+      "frame": 271,
+      "description": "Cinto marrom com fivela oval dourada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-holster",
+      "name": "Coldre de couro decorativo",
+      "category": "Partes e roupas",
+      "t": 9,
+      "frame": 271,
+      "description": "Bolsa de couro marrom com costuras e cinta.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-stern",
+      "name": "Olhar sério e semicerrado",
+      "category": "Expressões",
+      "t": 10,
+      "frame": 301,
+      "description": "Pálpebras baixas e sobrancelhas escuras.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-smirk",
+      "name": "Sorriso confiante",
+      "category": "Expressões",
+      "t": 0,
+      "frame": 1,
+      "description": "Olhos semicerrados e boca curva.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-panic",
+      "name": "Pânico com dentes e suor",
+      "category": "Expressões",
+      "t": 15.5,
+      "frame": 466,
+      "description": "Olhos redondos grandes, dentes em grade e gota de suor.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-shock",
+      "name": "Surpresa com boca aberta",
+      "category": "Expressões",
+      "t": 17,
+      "frame": 511,
+      "description": "Olhos arregalados e boca aberta.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-dizzy",
+      "name": "Expressão atordoada",
+      "category": "Expressões",
+      "t": 20,
+      "frame": 601,
+      "description": "Olhos redondos, boca irregular.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-curious",
+      "name": "Olhar curioso",
+      "category": "Expressões",
+      "t": 32,
+      "frame": 961,
+      "description": "Olhos circulares e sorriso curto.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-laugh",
+      "name": "Risada de olhos fechados",
+      "category": "Expressões",
+      "t": 34.5,
+      "frame": 1036,
+      "description": "Olhos curvados e boca aberta.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-talk",
+      "name": "Boca articulada de fala",
+      "category": "Expressões",
+      "t": 55,
+      "frame": 1651,
+      "description": "Variação procedural de abertura da boca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-mustached",
+      "name": "Expressão séria com bigode",
+      "category": "Expressões",
+      "t": 12,
+      "frame": 361,
+      "description": "Bigode escuro com olhar impassível.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-street-day",
+      "name": "Rua principal ao meio-dia",
+      "category": "Cenários",
+      "t": 5.5,
+      "frame": 166,
+      "description": "Rua de terra em perspectiva, comércio de madeira, céu azul.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-street-sunset",
+      "name": "Rua principal ao entardecer",
+      "category": "Cenários",
+      "t": 27,
+      "frame": 811,
+      "description": "Céu alaranjado e sombras azuladas compridas.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-street-night",
+      "name": "Rua principal à noite",
+      "category": "Cenários",
+      "t": 54.5,
+      "frame": 1636,
+      "description": "Fachadas escuras com luz azul intensa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-facade-saloon",
+      "name": "Fachada do saloon",
+      "category": "Cenários",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Madeira vermelha, portas de vaivém e varanda.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-facade-photo",
+      "name": "Estúdio de fotografia",
+      "category": "Cenários",
+      "t": 31.5,
+      "frame": 946,
+      "description": "Fachada azul e placa PHOTOGRAPHS.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-facade-bank",
+      "name": "Fachada do banco",
+      "category": "Cenários",
+      "t": 54.5,
+      "frame": 1636,
+      "description": "Prédio azul, letreiro FIRST BANK.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-facade-barber",
+      "name": "Barbearia",
+      "category": "Cenários",
+      "t": 21.5,
+      "frame": 646,
+      "description": "Prédio azul e coluna listrada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-facade-feed",
+      "name": "Armazém de ração",
+      "category": "Cenários",
+      "t": 10,
+      "frame": 301,
+      "description": "Fachada de empena vermelha e letreiro.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-facade-store",
+      "name": "Comércio de madeira",
+      "category": "Cenários",
+      "t": 0,
+      "frame": 1,
+      "description": "Fachada de loja na rua principal.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-saloon-interior",
+      "name": "Interior do saloon",
+      "category": "Cenários",
+      "t": 38,
+      "frame": 1141,
+      "description": "Paredes avermelhadas, janelas, mesa redonda e luz quente.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-office-interior",
+      "name": "Sala de controle estilizada",
+      "category": "Cenários",
+      "t": 46,
+      "frame": 1381,
+      "description": "Paredes verdes, janelas circulares e mesa técnica.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-office-night",
+      "name": "Sala de controle azul",
+      "category": "Cenários",
+      "t": 52,
+      "frame": 1561,
+      "description": "Mesmo ambiente em iluminação noturna.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-desert",
+      "name": "Horizonte desértico",
+      "category": "Cenários",
+      "t": 8,
+      "frame": 241,
+      "description": "Elevações avermelhadas, terra e vegetação seca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-revolver",
+      "name": "Revólver cenográfico estilizado",
+      "category": "Objetos",
+      "t": 0,
+      "frame": 1,
+      "description": "Silhueta decorativa, metal escuro e cabo marrom; sem mecanismo funcional.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-bullet",
+      "name": "Projétil cenográfico estilizado",
+      "category": "Objetos",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Forma alongada cobre e dourado, representação visual.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-badge",
+      "name": "Distintivo dourado",
+      "category": "Objetos",
+      "t": 17.5,
+      "frame": 526,
+      "description": "Estrela decorativa dourada observada no figurino.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-straw",
+      "name": "Talo de palha",
+      "category": "Objetos",
+      "t": 10,
+      "frame": 301,
+      "description": "Linha curva amarelo-ocre junto à boca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-saddle",
+      "name": "Sela de cavalo",
+      "category": "Objetos",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Couro marrom sobre o dorso do animal.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-reins",
+      "name": "Rédeas",
+      "category": "Objetos",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Tiras curvas junto ao cavalo.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-tumbleweed",
+      "name": "Bola de vegetação seca",
+      "category": "Objetos",
+      "t": 7.5,
+      "frame": 226,
+      "description": "Ramos secos entrelaçados no chão.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-stones",
+      "name": "Pedrinhas de rua",
+      "category": "Objetos",
+      "t": 18,
+      "frame": 541,
+      "description": "Pedras pequenas em tons de terra.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-grass",
+      "name": "Tufo de capim seco",
+      "category": "Objetos",
+      "t": 18.5,
+      "frame": 556,
+      "description": "Hastes finas ocres.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-cactus",
+      "name": "Cacto de fundo",
+      "category": "Objetos",
+      "t": 16.5,
+      "frame": 496,
+      "description": "Vegetação verde no horizonte.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-telegraph",
+      "name": "Poste e fios aéreos",
+      "category": "Objetos",
+      "t": 6,
+      "frame": 181,
+      "description": "Poste escuro, travessas e fios.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-barber-pole",
+      "name": "Poste de barbearia",
+      "category": "Objetos",
+      "t": 21.5,
+      "frame": 646,
+      "description": "Cilindro com faixas vermelhas, brancas e azuis.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-swing-doors",
+      "name": "Portas de vaivém",
+      "category": "Objetos",
+      "t": 25,
+      "frame": 751,
+      "description": "Duas folhas de madeira, abertura no centro.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-window",
+      "name": "Janela retangular de madeira",
+      "category": "Objetos",
+      "t": 23,
+      "frame": 691,
+      "description": "Moldura clara e vidro azul.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-sign",
+      "name": "Placa de cerveja",
+      "category": "Objetos",
+      "t": 23,
+      "frame": 691,
+      "description": "Placa escura pendurada com letras claras.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-post",
+      "name": "Coluna de varanda",
+      "category": "Objetos",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Pilar de madeira e suporte curvo.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-barrel",
+      "name": "Barril de madeira",
+      "category": "Objetos",
+      "t": 21.5,
+      "frame": 646,
+      "description": "Recipiente de madeira junto à fachada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-mug",
+      "name": "Caneca de cerveja",
+      "category": "Objetos",
+      "t": 23.5,
+      "frame": 706,
+      "description": "Caneca dourada com espuma.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-blue-mug",
+      "name": "Caneca azul",
+      "category": "Objetos",
+      "t": 38,
+      "frame": 1141,
+      "description": "Copo azul sobre a mesa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-plate",
+      "name": "Prato de comida",
+      "category": "Objetos",
+      "t": 37,
+      "frame": 1111,
+      "description": "Prato escuro com conteúdo alaranjado.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-spoon",
+      "name": "Colher",
+      "category": "Objetos",
+      "t": 37,
+      "frame": 1111,
+      "description": "Talher metálico na mão do personagem.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-cards",
+      "name": "Cartas de baralho",
+      "category": "Objetos",
+      "t": 38,
+      "frame": 1141,
+      "description": "Cartas claras espalhadas pela mesa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-chips",
+      "name": "Fichas de jogo",
+      "category": "Objetos",
+      "t": 38.5,
+      "frame": 1156,
+      "description": "Discos vermelhos e ocres.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-phone",
+      "name": "Celular com tela acesa",
+      "category": "Objetos",
+      "t": 39,
+      "frame": 1171,
+      "description": "Telefone escuro retangular, tela luminosa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-table",
+      "name": "Mesa redonda do saloon",
+      "category": "Objetos",
+      "t": 38,
+      "frame": 1141,
+      "description": "Tampo de madeira circular em perspectiva.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-chair",
+      "name": "Cadeira de madeira",
+      "category": "Objetos",
+      "t": 41,
+      "frame": 1231,
+      "description": "Encosto e assento marrons.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-pendant",
+      "name": "Luminária pendente",
+      "category": "Objetos",
+      "t": 41,
+      "frame": 1231,
+      "description": "Cúpula quente sobre a mesa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-round-window",
+      "name": "Janela circular com cortina",
+      "category": "Objetos",
+      "t": 45,
+      "frame": 1351,
+      "description": "Moldura circular marrom, cortina clara e argola.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-telegraph-machine",
+      "name": "Aparelho técnico de mesa",
+      "category": "Objetos",
+      "t": 47.5,
+      "frame": 1426,
+      "description": "Caixa escura, peças douradas e controles cenográficos.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-paper-note",
+      "name": "Folha manuscrita",
+      "category": "Objetos",
+      "t": 47.5,
+      "frame": 1426,
+      "description": "Papel creme com linhas de texto.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-poster",
+      "name": "Cartaz de parede",
+      "category": "Objetos",
+      "t": 49,
+      "frame": 1471,
+      "description": "Papel ocre fixado à parede.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-wood-planks",
+      "name": "Painel de tábuas",
+      "category": "Objetos",
+      "t": 46.5,
+      "frame": 1396,
+      "description": "Tábuas verticais com juntas e veios.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-cloud",
+      "name": "Nuvem branca estilizada",
+      "category": "Objetos",
+      "t": 5,
+      "frame": 151,
+      "description": "Nuvem branca arredondada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-dust-mark",
+      "name": "Marca facial na poeira",
+      "category": "Objetos",
+      "t": 20,
+      "frame": 601,
+      "description": "Contorno arredondado e marcas de olhos no chão.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-mesa-saloon",
+      "name": "Mesa posta com objetos",
+      "category": "Objetos",
+      "t": 38.5,
+      "frame": 1156,
+      "description": "Composição de mesa, prato, cartas, fichas e caneca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-horse-walk",
+      "name": "Cavalo em movimento",
+      "category": "Movimentos",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Oscilação procedural das pernas do cavalo e cavaleiro.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-walk",
+      "name": "Caminhada de Eddie",
+      "category": "Movimentos",
+      "t": 22,
+      "frame": 661,
+      "description": "Alternância de pernas e deslocamento.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-fall",
+      "name": "Perda de equilíbrio e queda",
+      "category": "Movimentos",
+      "t": 17,
+      "frame": 511,
+      "description": "Rotação corporal e deslocamento vertical estilizado.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-wave",
+      "name": "Gesticular com uma mão",
+      "category": "Movimentos",
+      "t": 33.5,
+      "frame": 1006,
+      "description": "Braço curvo sobe e desce.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-action-talk",
+      "name": "Conversa entre personagens",
+      "category": "Movimentos",
+      "t": 34,
+      "frame": 1021,
+      "description": "Boca e braços animados.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-stare",
+      "name": "Encarar outro personagem",
+      "category": "Movimentos",
+      "t": 12,
+      "frame": 361,
+      "description": "Pose estática de confronto visual.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-head-turn",
+      "name": "Inclinação da cabeça",
+      "category": "Movimentos",
+      "t": 35,
+      "frame": 1051,
+      "description": "Pequena oscilação da cabeça.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-hat-drop",
+      "name": "Chapéu se desprendendo",
+      "category": "Movimentos",
+      "t": 17,
+      "frame": 511,
+      "description": "Trajetória curva com rotação.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-tumbleweed-roll",
+      "name": "Vegetação rolando",
+      "category": "Movimentos",
+      "t": 7.5,
+      "frame": 226,
+      "description": "Rotação e deslocamento da bola seca.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-carry-mug",
+      "name": "Caminhar com caneca",
+      "category": "Movimentos",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Personagem e objeto deslocam-se juntos.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-eat",
+      "name": "Levar colher à boca",
+      "category": "Movimentos",
+      "t": 37,
+      "frame": 1111,
+      "description": "Movimento aproximado de talher.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-catch-phone",
+      "name": "Segurar celular",
+      "category": "Movimentos",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Objeto se desloca em direção à mão, aproximação visual.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-slide-phone",
+      "name": "Celular deslizando",
+      "category": "Movimentos",
+      "t": 38.5,
+      "frame": 1156,
+      "description": "Deslocamento sobre a mesa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-telegraph-tap",
+      "name": "Operador mexendo no aparelho",
+      "category": "Movimentos",
+      "t": 48,
+      "frame": 1441,
+      "description": "Braço faz pequena oscilação sobre aparelho fictício.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-desk-slump",
+      "name": "Inclinar-se sobre a mesa",
+      "category": "Movimentos",
+      "t": 50,
+      "frame": 1501,
+      "description": "Inclinação corporal aproximada.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-dust-reaction",
+      "name": "Reação com poeira",
+      "category": "Movimentos",
+      "t": 18,
+      "frame": 541,
+      "description": "Pose de surpresa e partículas em expansão.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-dust",
+      "name": "Nuvem de poeira",
+      "category": "Câmera e luz",
+      "t": 18,
+      "frame": 541,
+      "description": "Partículas translúcidas em expansão.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-sparks",
+      "name": "Faíscas estilizadas",
+      "category": "Câmera e luz",
+      "t": 14.5,
+      "frame": 436,
+      "description": "Traços luminosos dourados decorativos.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-speedlines",
+      "name": "Linhas de velocidade",
+      "category": "Câmera e luz",
+      "t": 14,
+      "frame": 421,
+      "description": "Linhas radiais finas.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-glow",
+      "name": "Brilho dourado",
+      "category": "Câmera e luz",
+      "t": 15.5,
+      "frame": 466,
+      "description": "Halo luminoso amarelado.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-hat-flight",
+      "name": "Trajetória do chapéu",
+      "category": "Câmera e luz",
+      "t": 17,
+      "frame": 511,
+      "description": "Arco de movimento rotativo.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-warm-light",
+      "name": "Luz do pôr do sol",
+      "category": "Câmera e luz",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Paleta quente e céu alaranjado.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-blue-light",
+      "name": "Luz noturna azul",
+      "category": "Câmera e luz",
+      "t": 52,
+      "frame": 1561,
+      "description": "Paleta azul escura.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-long-shadow",
+      "name": "Sombras longas",
+      "category": "Câmera e luz",
+      "t": 27,
+      "frame": 811,
+      "description": "Sombra alongada sobre solo.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-street-zoom",
+      "name": "Aproximação da rua",
+      "category": "Câmera e luz",
+      "t": 5.5,
+      "frame": 166,
+      "description": "Zoom procedural da composição.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-eye-zoom",
+      "name": "Close nos olhos",
+      "category": "Câmera e luz",
+      "t": 44,
+      "frame": 1321,
+      "description": "Ampliação do rosto e olhos.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-pov-window",
+      "name": "Enquadramento circular",
+      "category": "Câmera e luz",
+      "t": 45,
+      "frame": 1351,
+      "description": "Composição através de uma janela circular.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-overhead",
+      "name": "Plano alto oblíquo",
+      "category": "Câmera e luz",
+      "t": 41,
+      "frame": 1231,
+      "description": "Inclinação da composição da mesa.",
+      "collection": "Velho Oeste"
+    },
+    {
+      "id": "w-dissolve",
+      "name": "Dissolução dia-noite",
+      "category": "Câmera e luz",
+      "t": 51.5,
+      "frame": 1546,
+      "description": "Interpolação de opacidade entre cenas.",
+      "collection": "Velho Oeste"
+    }
+  ]
+}
