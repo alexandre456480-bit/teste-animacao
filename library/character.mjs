@@ -5,7 +5,7 @@ export function face(id,talking=false){
 const eye={
 neutral:'M-24 -8 h1 M24 -8 h1',happy:'M-31 -7 q7 -12 14 0 M17 -7 q7 -12 14 0',sad:'M-31 -5 q7 -8 14 2 M17 -3 q7 -10 14 -2',angry:'M-33 -16 l15 8 M18 -8 l15 -8 M-24 0 h1 M24 0 h1',surprised:'M-24 -8 h1 M24 -8 h1',fear:'M-32 -19 l14 -5 M18 -24 l14 5 M-24 -5 h1 M24 -5 h1',confused:'M-33 -18 l16 5 M17 -10 h16 M-24 0 h1 M24 0 h1',worried:'M-32 -15 l15 -8 M17 -23 l15 8 M-24 0 h1 M24 0 h1',sleepy:'M-31 -8 h14 M17 -8 h14',smile:'M-24 -8 h1 M24 -8 h1',disgust:'M-31 -9 l14 5 M17 -4 l14 -5',blink:'M-31 -8 h14 M17 -8 h14'}[id];
 const mouth={neutral:'M-8 16 h16',happy:'M-15 12 Q0 32 15 12 Z',sad:'M-13 23 Q0 6 13 23',angry:'M-13 20 h26',surprised:'M0 9 a9 9 0 1 0 0 18 a9 9 0 1 0 0 -18',fear:'M-11 24 q11 -28 22 0 Z',confused:'M-11 17 q8 6 20 -3',worried:'M-13 22 q13 -12 26 0',sleepy:'M-6 15 q6 -6 12 0',smile:'M-14 14 Q0 30 14 14',disgust:'M-11 18 q12 -13 24 2',blink:'M-8 16 h16'}[id];
-return '<path d="'+eye+'" fill="none" '+stroke+' stroke-width="5"/><path d="'+(talking?'M-9 10 Q0 4 9 10 L9 22 Q0 28 -9 22Z':mouth)+'" fill="'+(talking||['happy','surprised','fear'].includes(id)?ink:'none')+'" '+stroke+'/>';
+return '<path d="'+eye+'" fill="none" '+stroke.replace('stroke-width="3"','stroke-width="5"')+'/><path d="'+(talking?'M-9 10 Q0 4 9 10 L9 22 Q0 28 -9 22Z':mouth)+'" fill="'+(talking||['happy','surprised','fear'].includes(id)?ink:'none')+'" '+stroke+'/>';
 }
 export function character(config,p){
 const c=catalog.clothes.find(x=>x.id===config.clothes).color;
