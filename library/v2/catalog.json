@@ -1,0 +1,698 @@
+[
+  {
+    "id": "chefe",
+    "name": "Chefe grisalho de terno",
+    "category": "Personagens",
+    "t": 4,
+    "frame": 121,
+    "description": "Cabeça circular, cabelo cinza penteado, terno e gravata vermelha."
+  },
+  {
+    "id": "funcionario",
+    "name": "Funcionário de azul",
+    "category": "Personagens",
+    "t": 13,
+    "frame": 391,
+    "description": "Cabelo preto, camisa azul, crachá e membros finos."
+  },
+  {
+    "id": "colega",
+    "name": "Colega relaxado",
+    "category": "Personagens",
+    "t": 11,
+    "frame": 331,
+    "description": "Cabelo castanho, roupa verde e sapatos marrons."
+  },
+  {
+    "id": "substituto",
+    "name": "Funcionário de gravata verde",
+    "category": "Personagens",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Camisa clara, gravata verde e cabelo castanho."
+  },
+  {
+    "id": "grupo",
+    "name": "Colegas de escritório",
+    "category": "Personagens",
+    "t": 23,
+    "frame": 691,
+    "description": "Roupas roxa, amarela, verde e azul; variações de cabelo e óculos."
+  },
+  {
+    "id": "cabeca",
+    "name": "Cabeça circular clara",
+    "category": "Partes e roupas",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Contorno escuro e preenchimento claro."
+  },
+  {
+    "id": "cabelo-cinza",
+    "name": "Cabelo grisalho",
+    "category": "Partes e roupas",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Faixas curvas cinza e escuras."
+  },
+  {
+    "id": "cabelo-preto",
+    "name": "Cabelo preto",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Mechas curvas e faixa lateral."
+  },
+  {
+    "id": "cabelo-castanho",
+    "name": "Cabelo castanho",
+    "category": "Partes e roupas",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Silhueta arredondada, listras curvas."
+  },
+  {
+    "id": "terno",
+    "name": "Terno azul-marinho",
+    "category": "Partes e roupas",
+    "t": 4.5,
+    "frame": 136,
+    "description": "Lapelas, camisa clara, gravata vermelha."
+  },
+  {
+    "id": "camisa-azul",
+    "name": "Camisa azul e crachá",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Tronco oval, cordão e identificação."
+  },
+  {
+    "id": "camisa-verde",
+    "name": "Camisa verde",
+    "category": "Partes e roupas",
+    "t": 11,
+    "frame": 331,
+    "description": "Tronco simples e contorno escuro."
+  },
+  {
+    "id": "gravata-verde",
+    "name": "Camisa e gravata verde",
+    "category": "Partes e roupas",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Camisa clara com gravata."
+  },
+  {
+    "id": "roupas-coloridas",
+    "name": "Roupas de figurantes",
+    "category": "Partes e roupas",
+    "t": 22.5,
+    "frame": 676,
+    "description": "Paleta roxa, verde e amarela."
+  },
+  {
+    "id": "maos",
+    "name": "Mãos esféricas",
+    "category": "Partes e roupas",
+    "t": 25,
+    "frame": 751,
+    "description": "Mãos sem dedos definidos nesta tomada."
+  },
+  {
+    "id": "bracos",
+    "name": "Braços finos",
+    "category": "Partes e roupas",
+    "t": 18,
+    "frame": 541,
+    "description": "Segmentos escuros articulados."
+  },
+  {
+    "id": "pernas",
+    "name": "Pernas finas e pés",
+    "category": "Partes e roupas",
+    "t": 7,
+    "frame": 211,
+    "description": "Silhueta simples, sapatos pequenos."
+  },
+  {
+    "id": "sapatos",
+    "name": "Sapatos marrons",
+    "category": "Partes e roupas",
+    "t": 41.5,
+    "frame": 1246,
+    "description": "Formas alongadas com sola escura."
+  },
+  {
+    "id": "sorriso",
+    "name": "Sorriso de olhos fechados",
+    "category": "Expressões",
+    "t": 14,
+    "frame": 421,
+    "description": "Olhos em arco e boca sorridente."
+  },
+  {
+    "id": "dentes",
+    "name": "Sorriso tenso com dentes",
+    "category": "Expressões",
+    "t": 15,
+    "frame": 451,
+    "description": "Boca retangular com grade dentária."
+  },
+  {
+    "id": "surpresa",
+    "name": "Olhos arregalados",
+    "category": "Expressões",
+    "t": 58.5,
+    "frame": 1756,
+    "description": "Olhos circulares amplos e boca tensa."
+  },
+  {
+    "id": "neutro",
+    "name": "Olhar neutro",
+    "category": "Expressões",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Olhos pequenos, sobrancelhas e boca curta."
+  },
+  {
+    "id": "desanimo",
+    "name": "Desânimo",
+    "category": "Expressões",
+    "t": 6,
+    "frame": 181,
+    "description": "Sobrancelhas e boca curvada."
+  },
+  {
+    "id": "fala",
+    "name": "Boca aberta durante fala",
+    "category": "Expressões",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Boca aberta, preenchimento escuro."
+  },
+  {
+    "id": "sorriso-aberto",
+    "name": "Sorriso aberto",
+    "category": "Expressões",
+    "t": 20,
+    "frame": 601,
+    "description": "Boca curva e dentes claros."
+  },
+  {
+    "id": "sala-chefe",
+    "name": "Sala do chefe",
+    "category": "Cenários",
+    "t": 4,
+    "frame": 121,
+    "description": "Parede de madeira, mesa, cadeira e quadro vertical."
+  },
+  {
+    "id": "sala-azul",
+    "name": "Sala azul inicial",
+    "category": "Cenários",
+    "t": 2,
+    "frame": 61,
+    "description": "Painéis de parede, janela quadriculada, teto modular."
+  },
+  {
+    "id": "escritorio",
+    "name": "Escritório coletivo",
+    "category": "Cenários",
+    "t": 23,
+    "frame": 691,
+    "description": "Divisórias, mesas, monitores, cadeiras, janelas e piso azul."
+  },
+  {
+    "id": "sala-verde",
+    "name": "Sala de desenvolvimento",
+    "category": "Cenários",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Tijolos verdes, luz diagonal amarela, piso quadriculado."
+  },
+  {
+    "id": "corredor",
+    "name": "Corredor do escritório",
+    "category": "Cenários",
+    "t": 49.5,
+    "frame": 1486,
+    "description": "Parede clara, rodapé azul, porta e equipamentos."
+  },
+  {
+    "id": "predio",
+    "name": "Fachada noturna",
+    "category": "Cenários",
+    "t": 38,
+    "frame": 1141,
+    "description": "Edifício modular com janelas azuis e uma sala iluminada."
+  },
+  {
+    "id": "corredor-noite",
+    "name": "Corredor em luz noturna",
+    "category": "Cenários",
+    "t": 54,
+    "frame": 1621,
+    "description": "Luz azul e laranja, paredes e painel técnico."
+  },
+  {
+    "id": "sala-vazia",
+    "name": "Sala com posto vazio",
+    "category": "Cenários",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Mesa limpa, cadeira e estante."
+  },
+  {
+    "id": "botao",
+    "name": "Botão vermelho FIRE",
+    "category": "Objetos",
+    "t": 1,
+    "frame": 31,
+    "description": "Botão luminoso, base e placa amarela."
+  },
+  {
+    "id": "mesa-chefe",
+    "name": "Mesa do chefe",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Madeira alaranjada e superfície verde."
+  },
+  {
+    "id": "cadeira-chefe",
+    "name": "Poltrona vermelha",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Encosto e braços em tons vermelhos."
+  },
+  {
+    "id": "quadro",
+    "name": "Quadro vertical com ideograma",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Moldura preta e fundo claro."
+  },
+  {
+    "id": "chave",
+    "name": "Chave e etiqueta vermelha",
+    "category": "Objetos",
+    "t": 4.5,
+    "frame": 136,
+    "description": "Argola e etiqueta comprida."
+  },
+  {
+    "id": "mesa",
+    "name": "Mesa cinza com gavetas",
+    "category": "Objetos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Tampo cinza e gaveteiro lateral."
+  },
+  {
+    "id": "cadeira",
+    "name": "Cadeira de escritório com rodas",
+    "category": "Objetos",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Encosto, assento e base com rodízios."
+  },
+  {
+    "id": "monitor",
+    "name": "Monitor de escritório",
+    "category": "Objetos",
+    "t": 5.5,
+    "frame": 166,
+    "description": "Tela retangular com suporte."
+  },
+  {
+    "id": "divisorias",
+    "name": "Divisórias de estações",
+    "category": "Objetos",
+    "t": 22,
+    "frame": 661,
+    "description": "Painéis alaranjados e azulados."
+  },
+  {
+    "id": "livros",
+    "name": "Estante e livros",
+    "category": "Objetos",
+    "t": 45.5,
+    "frame": 1366,
+    "description": "Estrutura escura e lombadas coloridas."
+  },
+  {
+    "id": "porta",
+    "name": "Porta azul com janela",
+    "category": "Objetos",
+    "t": 49,
+    "frame": 1471,
+    "description": "Moldura, janela retangular e maçaneta."
+  },
+  {
+    "id": "placa",
+    "name": "Placa de identificação da sala",
+    "category": "Objetos",
+    "t": 49,
+    "frame": 1471,
+    "description": "Placa branca com texto azul/vermelho."
+  },
+  {
+    "id": "relogio",
+    "name": "Relógio de parede",
+    "category": "Objetos",
+    "t": 10,
+    "frame": 301,
+    "description": "Aro vermelho, números, ponteiros."
+  },
+  {
+    "id": "calendario",
+    "name": "Calendário de folhas",
+    "category": "Objetos",
+    "t": 29,
+    "frame": 871,
+    "description": "Cabeçalho vermelho e dia em preto."
+  },
+  {
+    "id": "celular",
+    "name": "Smartphone",
+    "category": "Objetos",
+    "t": 19,
+    "frame": 571,
+    "description": "Tela vertical e corpo escuro."
+  },
+  {
+    "id": "caixa",
+    "name": "Caixa de presente",
+    "category": "Objetos",
+    "t": 15,
+    "frame": 451,
+    "description": "Caixa vermelha com fita amarela."
+  },
+  {
+    "id": "bandeja",
+    "name": "Bandeja de documentos",
+    "category": "Objetos",
+    "t": 9,
+    "frame": 271,
+    "description": "Bandeja azul com marcações claras."
+  },
+  {
+    "id": "caixa-arquivo",
+    "name": "Caixa de arquivo",
+    "category": "Objetos",
+    "t": 8.5,
+    "frame": 256,
+    "description": "Caixa retangular sobre suporte."
+  },
+  {
+    "id": "papel",
+    "name": "Papéis e contornos de objetos",
+    "category": "Objetos",
+    "t": 8.5,
+    "frame": 256,
+    "description": "Marcas amarelas na mesa."
+  },
+  {
+    "id": "planta",
+    "name": "Vaso pequeno",
+    "category": "Objetos",
+    "t": 8,
+    "frame": 241,
+    "description": "Vaso com folhas verdes."
+  },
+  {
+    "id": "porta-retrato",
+    "name": "Porta-retrato familiar",
+    "category": "Objetos",
+    "t": 26,
+    "frame": 781,
+    "description": "Moldura marrom e foto ilustrada."
+  },
+  {
+    "id": "caixas",
+    "name": "Caixas de papelão",
+    "category": "Objetos",
+    "t": 43,
+    "frame": 1291,
+    "description": "Caixas empilhadas."
+  },
+  {
+    "id": "bebida",
+    "name": "Copo com canudo e enfeite",
+    "category": "Objetos",
+    "t": 42,
+    "frame": 1261,
+    "description": "Copos coloridos e canudos."
+  },
+  {
+    "id": "luminaria",
+    "name": "Luminária de parede",
+    "category": "Objetos",
+    "t": 53,
+    "frame": 1591,
+    "description": "Arandela com luz quente."
+  },
+  {
+    "id": "alarme",
+    "name": "Alarme vermelho e acionador",
+    "category": "Objetos",
+    "t": 51,
+    "frame": 1531,
+    "description": "Luz circular, botão de incêndio e trava."
+  },
+  {
+    "id": "painel",
+    "name": "Painel elétrico",
+    "category": "Objetos",
+    "t": 55,
+    "frame": 1651,
+    "description": "Porta aberta e matriz de pequenos módulos."
+  },
+  {
+    "id": "mural",
+    "name": "Mural com papéis",
+    "category": "Objetos",
+    "t": 56.5,
+    "frame": 1696,
+    "description": "Quadro com avisos."
+  },
+  {
+    "id": "banco",
+    "name": "Banco do corredor",
+    "category": "Objetos",
+    "t": 51,
+    "frame": 1531,
+    "description": "Assento e estrutura escura."
+  },
+  {
+    "id": "marcas-copo",
+    "name": "Marcas circulares no tampo",
+    "category": "Objetos",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Duas manchas circulares visíveis."
+  },
+  {
+    "id": "pressionar",
+    "name": "Pressionar botão",
+    "category": "Movimentos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Braço aproxima a mão do botão; sequência inicial."
+  },
+  {
+    "id": "queda",
+    "name": "Queda/reação com braços elevados",
+    "category": "Movimentos",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Personagem aparece suspenso com braços levantados."
+  },
+  {
+    "id": "caminhar",
+    "name": "Caminhar lado a lado",
+    "category": "Movimentos",
+    "t": 5.5,
+    "frame": 166,
+    "description": "Chefe e funcionário avançam pelo escritório."
+  },
+  {
+    "id": "abrir-porta",
+    "name": "Abrir porta",
+    "category": "Movimentos",
+    "t": 7.5,
+    "frame": 226,
+    "description": "Porta muda de ângulo, revelando a sala."
+  },
+  {
+    "id": "relaxar",
+    "name": "Reclinar com pés sobre a mesa",
+    "category": "Movimentos",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Colega reclinado na cadeira."
+  },
+  {
+    "id": "rolar",
+    "name": "Usar celular",
+    "category": "Movimentos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Mãos próximas à tela."
+  },
+  {
+    "id": "presentear",
+    "name": "Entregar caixa",
+    "category": "Movimentos",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Chefe segura a caixa e move a tampa."
+  },
+  {
+    "id": "mostrar-celular",
+    "name": "Erguer celular",
+    "category": "Movimentos",
+    "t": 19,
+    "frame": 571,
+    "description": "Mão leva a tela para perto da câmera."
+  },
+  {
+    "id": "olhar",
+    "name": "Virar o olhar",
+    "category": "Movimentos",
+    "t": 23,
+    "frame": 691,
+    "description": "Colegas orientam cabeças em direção ao personagem."
+  },
+  {
+    "id": "apontar",
+    "name": "Apontar e gesticular",
+    "category": "Movimentos",
+    "t": 54,
+    "frame": 1621,
+    "description": "Braço do chefe se eleva em direção ao painel."
+  },
+  {
+    "id": "espiar",
+    "name": "Espiar pela porta",
+    "category": "Movimentos",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Chefe aparece parcialmente na abertura."
+  },
+  {
+    "id": "beber",
+    "name": "Levar copo à boca",
+    "category": "Movimentos",
+    "t": 41.5,
+    "frame": 1246,
+    "description": "Mão e canudo próximos à face."
+  },
+  {
+    "id": "inclinar",
+    "name": "Inclinar sobre mesa",
+    "category": "Movimentos",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Tronco inclinado à frente."
+  },
+  {
+    "id": "folhear",
+    "name": "Troca de páginas do calendário",
+    "category": "Movimentos",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Folhas mudam rapidamente."
+  },
+  {
+    "id": "abrir-painel",
+    "name": "Abrir painel técnico",
+    "category": "Movimentos",
+    "t": 54.5,
+    "frame": 1636,
+    "description": "Porta do painel gira revelando interior."
+  },
+  {
+    "id": "close",
+    "name": "Close-up de objeto",
+    "category": "Câmera e luz",
+    "t": 25,
+    "frame": 751,
+    "description": "Telefone ocupa a maior parte do quadro."
+  },
+  {
+    "id": "plano-geral",
+    "name": "Plano geral",
+    "category": "Câmera e luz",
+    "t": 22,
+    "frame": 661,
+    "description": "Várias estações e personagens no mesmo quadro."
+  },
+  {
+    "id": "plano-alto",
+    "name": "Plano alto oblíquo",
+    "category": "Câmera e luz",
+    "t": 20.5,
+    "frame": 616,
+    "description": "Vista inclinada da sala e dos personagens."
+  },
+  {
+    "id": "aproximar",
+    "name": "Aproximação",
+    "category": "Câmera e luz",
+    "t": 9.5,
+    "frame": 286,
+    "description": "Transição para relógio em destaque."
+  },
+  {
+    "id": "afastar",
+    "name": "Afastamento de fachada",
+    "category": "Câmera e luz",
+    "t": 37.5,
+    "frame": 1126,
+    "description": "Enquadramento revela múltiplos andares."
+  },
+  {
+    "id": "luz-quente",
+    "name": "Luz quente diagonal",
+    "category": "Câmera e luz",
+    "t": 11,
+    "frame": 331,
+    "description": "Faixa amarela atravessa a parede."
+  },
+  {
+    "id": "luz-fria",
+    "name": "Luz azul noturna",
+    "category": "Câmera e luz",
+    "t": 50,
+    "frame": 1501,
+    "description": "Ambiente azul saturado com contraste quente."
+  },
+  {
+    "id": "luz-local",
+    "name": "Luz localizada de arandela",
+    "category": "Câmera e luz",
+    "t": 53,
+    "frame": 1591,
+    "description": "Halo amarelado sobre parede."
+  },
+  {
+    "id": "dissolver",
+    "name": "Dissolução entre cenas",
+    "category": "Câmera e luz",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Sobreposição transitória de quadros."
+  },
+  {
+    "id": "legenda",
+    "name": "Legenda central inferior",
+    "category": "Câmera e luz",
+    "t": 27,
+    "frame": 811,
+    "description": "Texto branco com contorno escuro."
+  }
+]
