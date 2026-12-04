@@ -1,0 +1,3 @@
+# Referência visual enviada na conversa (imagem estática distinta do Short espacial)
+Observável: cabeça circular clara com contorno escuro, olhos curvos, boca mostrando dentes, capacete cinza, tronco de terno escuro com gravata vermelha, braços finos curvos e mãos esféricas, pernas finas e sapatos marrons, objeto amarelo semelhante a caixa aberta, parede de tijolos verdes, calendário, relógio parcial, abertura com gráfico, piso cinza azulado, sombras; composição externa escura com texto branco e painel vertical de cantos arredondados em perspectiva.
+Não observável: malha, rig original, materiais exatos, software, trajetória da câmera, timing e animações entre frames. O catálogo implementa propostas próprias, não cópias dos assets.

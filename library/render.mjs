@@ -1,0 +1,5 @@
+import {validate} from './catalog.mjs';
+import {pose,camera} from './motion.mjs';
+import {character} from './character.mjs';
+import {world,prop,effect} from './world.mjs';
+export function render(input={},t=0){const c=validate(input);const p=pose(c.motions,t);const [z,x,y]=camera(c.cameras,t);const light={soft:'#ffffff',dramatic:'#172337',warm:'#f9a95a',cool:'#58b5ec'}[c.lighting];return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="Cena animada original"><defs><radialGradient id="v"><stop offset=".35" stop-color="'+light+'" stop-opacity=".04"/><stop offset="1" stop-color="#101926" stop-opacity=".47"/></radialGradient></defs><g transform="translate('+x+' '+y+') translate(180 320) scale('+z+') translate(-180 -320)">'+world(c.scenes)+'<ellipse cx="180" cy="410" rx="49" ry="10" fill="#1b2535" opacity=".25"/>'+character(c,p)+prop(c.props,280,412,.9)+effect(c.effects,t)+'</g><rect width="360" height="640" fill="'+light+'" opacity="'+(c.lighting==='soft'?0:.13)+'"/><rect width="360" height="640" fill="url(#v)" pointer-events="none"/></svg>';}
