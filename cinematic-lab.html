@@ -17,7 +17,7 @@ import {motion,camera,project,transition,paletteBetween,PALETTES,SHOTS} from "./
 const $=id=>document.getElementById(id),stage=$("stage");
 const options={motion:["linear","ease","anticipate","bounce","impact","followThrough","reveal"],camera:Object.keys(SHOTS),color:Object.keys(PALETTES),transition:["cut","dissolve","slide","wipe"]};
 const notes={motion:"A pose usa deslocamento, rotação, escala e movimento secundário de um acessório.",camera:"Camadas com profundidades diferentes. Os presets são escalas; ângulos reais exigem composição própria.",color:"Transição de comfort para a paleta selecionada. O personagem mantém suas cores.",transition:"Duas composições opacas; máscaras e deslocamentos usam os parâmetros do helper."};
-let playing=false,progress=0,last=0;
+let playing=false,progress=0,last=0,raf=0;
 function scene(p,cam,palette,variant=0){
  const back=project({x:180,y:320},cam,{depth:.25}),mid=project({x:180,y:320},cam,{depth:1}),front=project({x:180,y:320},cam,{depth:1.25});
  const group=(v,body)=>'<g transform="translate('+v.x+' '+v.y+') scale('+v.scale+') translate(-180 -320)">'+body+'</g>';
@@ -34,7 +34,7 @@ function draw(){const m=$("mode").value,n=$("preset").value;const t=progress,neu
  if(m==="camera")art=scene(neutral,camera({from:"medium",to:n,start:{x:180,y:320},end:{x:170,y:370},progress:t}),p);
  if(m==="color"){colors=paletteBetween("comfort",n,t);art=scene(neutral,cam,colors);}
  if(m==="transition"){
- const v=transition(n,t),a=scene(neutral,cam,p),b=scene(neutral,cam,PALETTES.mystery,1);
+ const v=transition(n,t),wrap=s=>'<svg width="360" height="640" viewBox="0 0 360 640" overflow="hidden">'+s+'</svg>',a=wrap(scene(neutral,cam,p)),b=wrap(scene(neutral,cam,PALETTES.mystery,1));
  if(n==="wipe")art=a+'<defs><clipPath id="wipe"><rect width="'+(360*v.reveal)+'" height="640"/></clipPath></defs><g clip-path="url(#wipe)">'+b+'</g>';
  else if(n==="slide")art='<g transform="translate('+(360*v.outX)+' 0)">'+a+'</g><g transform="translate('+(360*v.inX)+' 0)">'+b+'</g>';
  else art=a+'<g opacity="'+v.inOpacity+'">'+b+'</g>';
@@ -42,12 +42,12 @@ function draw(){const m=$("mode").value,n=$("preset").value;const t=progress,neu
  stage.innerHTML=art;$("value").textContent=Math.round(t*100)+"%";$("time").value=Math.round(t*1000);
  $("swatches").replaceChildren(...colors.map(c=>{const s=document.createElement("span");s.style.background=c;return s;}));$("note").textContent=notes[m];
 }
-function stop(){playing=false;last=0;$("play").textContent="Reproduzir";}
+function stop(){cancelAnimationFrame(raf);raf=0;playing=false;last=0;$("play").textContent="Reproduzir";}
 function setup(){stop();progress=0;$("preset").replaceChildren(...options[$("mode").value].map(n=>new Option(n,n)));draw();}
 $("mode").onchange=setup;$("preset").onchange=()=>{stop();progress=0;draw();};
 $("time").oninput=()=>{stop();progress=Number($("time").value)/1000;draw();};
 $("reset").onclick=()=>{stop();progress=0;draw();};
-$("play").onclick=()=>{if(playing){stop();return;}if(progress>=1)progress=0;playing=true;last=0;$("play").textContent="Pausar";requestAnimationFrame(loop);};
-function loop(now){if(!playing)return;if(last)progress=Math.min(1,progress+(now-last)/2400);last=now;draw();if(progress>=1)stop();else requestAnimationFrame(loop);}
+$("play").onclick=()=>{if(playing){stop();return;}if(progress>=1)progress=0;playing=true;last=0;$("play").textContent="Pausar";raf=requestAnimationFrame(loop);};
+function loop(now){if(!playing)return;if(last)progress=Math.min(1,progress+(now-last)/2400);last=now;draw();if(progress>=1)stop();else raf=requestAnimationFrame(loop);}
 setup();
 </script></body></html>
