@@ -7,6 +7,15 @@ Para qualquer pedido de storyboard, direção, timeline, animação, edição ou
 3. [Pipeline de assets](docs/asset-pipeline.md): convenções para ampliar a biblioteca original.
 4. [Catálogo V6](library/v6/catalog.json) e [atlas](atlas.html): biblioteca atual; se houver versão posterior documentada, use a versão indicada pelo briefing.
 
+## Padrões cinematográficos complementares
+Antes de planejar e renderizar um vídeo, consultar os oito guias:
+- [Arte](docs/art-direction.md) e [cores](docs/color-and-emotion.md): model sheet, paleta por arco, acabamento e continuidade.
+- [Motion](docs/motion-design.md), [câmera](docs/camera-direction.md) e [transições](docs/transition-system.md): atuação por poses, âncoras, parallax, enquadramento e ligações motivadas.
+- [Densidade](docs/visual-density.md) e [som](docs/sound-design.md): alternância quiet/build/impact, voz mestre, SFX e licenças.
+- [Qualidade](docs/quality-control.md): revisar animatic e render; nenhum gate crítico pode ser compensado por nota subjetiva.
+
+Preferir os helpers determinísticos de [direction.mjs](library/cinematic/direction.mjs) quando adequados, com t derivado de frames. São recursos opcionais de composição; não impor presets se o desenho exigir uma solução original. Registrar density, intent, progress e holdReason por beat; executar reviewTimeline antes do render e scoreReview somente com evidências. A demonstração [cinematic-lab.html](cinematic-lab.html) não é o render final. Testar alterações ao módulo com node --test tests/cinematic.test.mjs; manter V6 compatível.
+
 Aplique o guia a todos os temas, respeitando requisitos explícitos do usuário. Não confunda catálogo de assets com storyboard, não limite a criatividade aos IDs existentes e não reproduza desenhos de terceiros. Priorize clareza, ritmo orientado a significado, gancho imediato, continuidade e payoff. As faixas de ritmo são heurísticas ajustáveis, não quotas.
 
 Se existir áudio final, sincronize com ele; caso contrário, marque timings como provisórios. Planeje beats antes de expandir para frames. Preserve estilo original, timbre e especificações de saída. Em produções divididas, registre estados entre partes. Não declare exportação, validação ou publicação sem execução real.
