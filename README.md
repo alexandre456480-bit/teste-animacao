@@ -14,6 +14,24 @@ Para qualquer tema de animação vertical sticker/stickman 2.5D, comece por aqui
 
 Fluxo: briefing → áudio final → beats visuais → assets/composição → animatic → timeline por frames → render → revisão. A direção é independente do tema e não exige um número fixo de cortes. O guia e o modelo são documentação de produção; não acrescentam um exportador de vídeo ao laboratório.
 
+## Sistema cinematográfico 2.5D (v1)
+A direção visual é complementada por oito guias, helpers determinísticos e um laboratório interativo. A biblioteca V6 permanece independente.
+
+| Pilar | Guia |
+| --- | --- |
+| Identidade e acabamento | [Direção artística](docs/art-direction.md) |
+| Atuação, easing e poses | [Motion design](docs/motion-design.md) |
+| Enquadramento, foco e profundidade | [Câmera](docs/camera-direction.md) |
+| Paleta e clima | [Cores e emoções](docs/color-and-emotion.md) |
+| Ligações narrativas | [Transições](docs/transition-system.md) |
+| Narração, música e SFX | [Sound design](docs/sound-design.md) |
+| Alternância de intensidade | [Densidade visual](docs/visual-density.md) |
+| Gates e autocrítica | [Controle de qualidade](docs/quality-control.md) |
+
+Código: [library/cinematic/direction.mjs](library/cinematic/direction.mjs), sem dependências. Inclui easing, keyframes, 7 movimentos, 7 escalas de câmera, parallax, 4 transições, 6 paletas, verificação de timeline e pontuação editorial. Use nos grupos de composição SVG, não como substituto da atuação ou da perspectiva desenhada.
+Laboratório: após iniciar o servidor abaixo, acesse [cinematic-lab.html](cinematic-lab.html) em http://localhost:8000/cinematic-lab.html para experimentar e avançar/retroceder no tempo. O laboratório não exporta MP4; a mixagem e a composição final continuam no pipeline de cada produção.
+Testes: `node --test tests/cinematic.test.mjs`; regressão V6: `node --test tests/v6.test.mjs`.
+
 ## Rodar
 ```sh
 python -m http.server 8000
