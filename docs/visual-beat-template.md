@@ -14,6 +14,13 @@ Copie este documento para cada produção. Preencha após o áudio final; se ain
 - Assets existentes (IDs reais do catálogo) / novos desenhos necessários:
 - Restrições de áudio, legendas e exportação:
 
+## Direção cinematográfica
+- Model sheet e continuidade de personagem ([arte](art-direction.md)):
+- Paletas de abertura, progressão, clímax e desfecho ([cor](color-and-emotion.md)):
+- Linguagem de atuação/poses e câmera ([motion](motion-design.md), [câmera](camera-direction.md)):
+- Áudio, música/SFX autorizados e intenção ([som](sound-design.md)):
+- Estratégia de contraste ([densidade](visual-density.md)) e [transições](transition-system.md):
+
 ## Mapa de beats
 
 Frames: intervalo [início, fim exclusivo). Timecode global para história em partes; local para cada arquivo. Excluir linhas de exemplo antes de produzir. Uma linha representa uma mudança de significado; subdividir se necessário.
@@ -22,6 +29,9 @@ Frames: intervalo [início, fim exclusivo). Timecode global para história em pa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B01 / 1 (exemplo) | 00:00–00:01,5; [0,45) a 30 fps | frase de abertura | gancho | personagem percebe objeto mudando | close no objeto | fundo leve, objeto em transformação | começa em ação; manter objeto na mão | texto real do áudio | verificar IDs |
 | B02 / 1 (exemplo) | 00:01,5–00:03; [45,90) | próxima frase | consequência | reação e mudança de estado | plano médio, recuo motivado | sombra e movimento secundário | match no objeto; manter direção do olhar | texto real do áudio | verificar IDs |
+
+## Registro técnico complementar
+Para cada ID do mapa: density (quiet/build/impact), intent, progress (true/false), holdReason (se pausa deliberada), pose-chave/âncora, preset ou desenho próprio, camada/pivô, câmera inicial/final, cor inicial/final, transição, eventos de som (frame, fonte/licença, ganho). Usar intervalos inteiros locais e validar com reviewTimeline do módulo [direction.mjs](../library/cinematic/direction.mjs). Não tratar alertas como erros automáticos.
 
 ## Revisão de ritmo
 - Primeiro quadro e instante em que a premissa fica clara:
@@ -45,5 +55,7 @@ Frames: intervalo [início, fim exclusivo). Timecode global para história em pa
 - [ ] Áudio real, timeline/frames e legendas conferidos.
 - [ ] Preview em celular e render integral revisados.
 - [ ] Propriedades técnicas e arquivos finais verificados.
+- Rubrica e gates do [controle de qualidade](quality-control.md), com nota e evidência por critério:
+- Correções realizadas e nova verificação do render:
 - Limitações / decisões criativas:
 - Versão e resultados de publicação (quando houver):
