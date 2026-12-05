@@ -1,0 +1,5655 @@
+[
+  {
+    "id": "chefe",
+    "name": "Chefe grisalho de terno",
+    "category": "Personagens",
+    "t": 4,
+    "frame": 121,
+    "description": "Cabeça circular, cabelo cinza penteado, terno e gravata vermelha.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "funcionario",
+    "name": "Funcionário de azul",
+    "category": "Personagens",
+    "t": 13,
+    "frame": 391,
+    "description": "Cabelo preto, camisa azul, crachá e membros finos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "colega",
+    "name": "Colega relaxado",
+    "category": "Personagens",
+    "t": 11,
+    "frame": 331,
+    "description": "Cabelo castanho, roupa verde e sapatos marrons.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "substituto",
+    "name": "Funcionário de gravata verde",
+    "category": "Personagens",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Camisa clara, gravata verde e cabelo castanho.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "grupo",
+    "name": "Colegas de escritório",
+    "category": "Personagens",
+    "t": 23,
+    "frame": 691,
+    "description": "Roupas roxa, amarela, verde e azul; variações de cabelo e óculos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "cabeca",
+    "name": "Cabeça circular clara",
+    "category": "Partes e roupas",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Contorno escuro e preenchimento claro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "cabelo-cinza",
+    "name": "Cabelo grisalho",
+    "category": "Partes e roupas",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Faixas curvas cinza e escuras.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "cabelo-preto",
+    "name": "Cabelo preto",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Mechas curvas e faixa lateral.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "cabelo-castanho",
+    "name": "Cabelo castanho",
+    "category": "Partes e roupas",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Silhueta arredondada, listras curvas.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "terno",
+    "name": "Terno azul-marinho",
+    "category": "Partes e roupas",
+    "t": 4.5,
+    "frame": 136,
+    "description": "Lapelas, camisa clara, gravata vermelha.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "camisa-azul",
+    "name": "Camisa azul e crachá",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Tronco oval, cordão e identificação.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "camisa-verde",
+    "name": "Camisa verde",
+    "category": "Partes e roupas",
+    "t": 11,
+    "frame": 331,
+    "description": "Tronco simples e contorno escuro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "gravata-verde",
+    "name": "Camisa e gravata verde",
+    "category": "Partes e roupas",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Camisa clara com gravata.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "roupas-coloridas",
+    "name": "Roupas de figurantes",
+    "category": "Partes e roupas",
+    "t": 22.5,
+    "frame": 676,
+    "description": "Paleta roxa, verde e amarela.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "maos",
+    "name": "Mãos esféricas",
+    "category": "Partes e roupas",
+    "t": 25,
+    "frame": 751,
+    "description": "Mãos sem dedos definidos nesta tomada.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "bracos",
+    "name": "Braços finos",
+    "category": "Partes e roupas",
+    "t": 18,
+    "frame": 541,
+    "description": "Segmentos escuros articulados.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "pernas",
+    "name": "Pernas finas e pés",
+    "category": "Partes e roupas",
+    "t": 7,
+    "frame": 211,
+    "description": "Silhueta simples, sapatos pequenos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sapatos",
+    "name": "Sapatos marrons",
+    "category": "Partes e roupas",
+    "t": 41.5,
+    "frame": 1246,
+    "description": "Formas alongadas com sola escura.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sorriso",
+    "name": "Sorriso de olhos fechados",
+    "category": "Expressões",
+    "t": 14,
+    "frame": 421,
+    "description": "Olhos em arco e boca sorridente.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "dentes",
+    "name": "Sorriso tenso com dentes",
+    "category": "Expressões",
+    "t": 15,
+    "frame": 451,
+    "description": "Boca retangular com grade dentária.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "surpresa",
+    "name": "Olhos arregalados",
+    "category": "Expressões",
+    "t": 58.5,
+    "frame": 1756,
+    "description": "Olhos circulares amplos e boca tensa.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "neutro",
+    "name": "Olhar neutro",
+    "category": "Expressões",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Olhos pequenos, sobrancelhas e boca curta.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "desanimo",
+    "name": "Desânimo",
+    "category": "Expressões",
+    "t": 6,
+    "frame": 181,
+    "description": "Sobrancelhas e boca curvada.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "fala",
+    "name": "Boca aberta durante fala",
+    "category": "Expressões",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Boca aberta, preenchimento escuro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sorriso-aberto",
+    "name": "Sorriso aberto",
+    "category": "Expressões",
+    "t": 20,
+    "frame": 601,
+    "description": "Boca curva e dentes claros.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sala-chefe",
+    "name": "Sala do chefe",
+    "category": "Cenários",
+    "t": 4,
+    "frame": 121,
+    "description": "Parede de madeira, mesa, cadeira e quadro vertical.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sala-azul",
+    "name": "Sala azul inicial",
+    "category": "Cenários",
+    "t": 2,
+    "frame": 61,
+    "description": "Painéis de parede, janela quadriculada, teto modular.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "escritorio",
+    "name": "Escritório coletivo",
+    "category": "Cenários",
+    "t": 23,
+    "frame": 691,
+    "description": "Divisórias, mesas, monitores, cadeiras, janelas e piso azul.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sala-verde",
+    "name": "Sala de desenvolvimento",
+    "category": "Cenários",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Tijolos verdes, luz diagonal amarela, piso quadriculado.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "corredor",
+    "name": "Corredor do escritório",
+    "category": "Cenários",
+    "t": 49.5,
+    "frame": 1486,
+    "description": "Parede clara, rodapé azul, porta e equipamentos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "predio",
+    "name": "Fachada noturna",
+    "category": "Cenários",
+    "t": 38,
+    "frame": 1141,
+    "description": "Edifício modular com janelas azuis e uma sala iluminada.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "corredor-noite",
+    "name": "Corredor em luz noturna",
+    "category": "Cenários",
+    "t": 54,
+    "frame": 1621,
+    "description": "Luz azul e laranja, paredes e painel técnico.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "sala-vazia",
+    "name": "Sala com posto vazio",
+    "category": "Cenários",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Mesa limpa, cadeira e estante.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "botao",
+    "name": "Botão vermelho FIRE",
+    "category": "Objetos",
+    "t": 1,
+    "frame": 31,
+    "description": "Botão luminoso, base e placa amarela.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "mesa-chefe",
+    "name": "Mesa do chefe",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Madeira alaranjada e superfície verde.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "cadeira-chefe",
+    "name": "Poltrona vermelha",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Encosto e braços em tons vermelhos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "quadro",
+    "name": "Quadro vertical com ideograma",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Moldura preta e fundo claro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "chave",
+    "name": "Chave e etiqueta vermelha",
+    "category": "Objetos",
+    "t": 4.5,
+    "frame": 136,
+    "description": "Argola e etiqueta comprida.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "mesa",
+    "name": "Mesa cinza com gavetas",
+    "category": "Objetos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Tampo cinza e gaveteiro lateral.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "cadeira",
+    "name": "Cadeira de escritório com rodas",
+    "category": "Objetos",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Encosto, assento e base com rodízios.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "monitor",
+    "name": "Monitor de escritório",
+    "category": "Objetos",
+    "t": 5.5,
+    "frame": 166,
+    "description": "Tela retangular com suporte.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "divisorias",
+    "name": "Divisórias de estações",
+    "category": "Objetos",
+    "t": 22,
+    "frame": 661,
+    "description": "Painéis alaranjados e azulados.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "livros",
+    "name": "Estante e livros",
+    "category": "Objetos",
+    "t": 45.5,
+    "frame": 1366,
+    "description": "Estrutura escura e lombadas coloridas.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "porta",
+    "name": "Porta azul com janela",
+    "category": "Objetos",
+    "t": 49,
+    "frame": 1471,
+    "description": "Moldura, janela retangular e maçaneta.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "placa",
+    "name": "Placa de identificação da sala",
+    "category": "Objetos",
+    "t": 49,
+    "frame": 1471,
+    "description": "Placa branca com texto azul/vermelho.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "relogio",
+    "name": "Relógio de parede",
+    "category": "Objetos",
+    "t": 10,
+    "frame": 301,
+    "description": "Aro vermelho, números, ponteiros.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "calendario",
+    "name": "Calendário de folhas",
+    "category": "Objetos",
+    "t": 29,
+    "frame": 871,
+    "description": "Cabeçalho vermelho e dia em preto.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "celular",
+    "name": "Smartphone",
+    "category": "Objetos",
+    "t": 19,
+    "frame": 571,
+    "description": "Tela vertical e corpo escuro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "caixa",
+    "name": "Caixa de presente",
+    "category": "Objetos",
+    "t": 15,
+    "frame": 451,
+    "description": "Caixa vermelha com fita amarela.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "bandeja",
+    "name": "Bandeja de documentos",
+    "category": "Objetos",
+    "t": 9,
+    "frame": 271,
+    "description": "Bandeja azul com marcações claras.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "caixa-arquivo",
+    "name": "Caixa de arquivo",
+    "category": "Objetos",
+    "t": 8.5,
+    "frame": 256,
+    "description": "Caixa retangular sobre suporte.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "papel",
+    "name": "Papéis e contornos de objetos",
+    "category": "Objetos",
+    "t": 8.5,
+    "frame": 256,
+    "description": "Marcas amarelas na mesa.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "planta",
+    "name": "Vaso pequeno",
+    "category": "Objetos",
+    "t": 8,
+    "frame": 241,
+    "description": "Vaso com folhas verdes.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "porta-retrato",
+    "name": "Porta-retrato familiar",
+    "category": "Objetos",
+    "t": 26,
+    "frame": 781,
+    "description": "Moldura marrom e foto ilustrada.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "caixas",
+    "name": "Caixas de papelão",
+    "category": "Objetos",
+    "t": 43,
+    "frame": 1291,
+    "description": "Caixas empilhadas.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "bebida",
+    "name": "Copo com canudo e enfeite",
+    "category": "Objetos",
+    "t": 42,
+    "frame": 1261,
+    "description": "Copos coloridos e canudos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "luminaria",
+    "name": "Luminária de parede",
+    "category": "Objetos",
+    "t": 53,
+    "frame": 1591,
+    "description": "Arandela com luz quente.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "alarme",
+    "name": "Alarme vermelho e acionador",
+    "category": "Objetos",
+    "t": 51,
+    "frame": 1531,
+    "description": "Luz circular, botão de incêndio e trava.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "painel",
+    "name": "Painel elétrico",
+    "category": "Objetos",
+    "t": 55,
+    "frame": 1651,
+    "description": "Porta aberta e matriz de pequenos módulos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "mural",
+    "name": "Mural com papéis",
+    "category": "Objetos",
+    "t": 56.5,
+    "frame": 1696,
+    "description": "Quadro com avisos.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "banco",
+    "name": "Banco do corredor",
+    "category": "Objetos",
+    "t": 51,
+    "frame": 1531,
+    "description": "Assento e estrutura escura.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "marcas-copo",
+    "name": "Marcas circulares no tampo",
+    "category": "Objetos",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Duas manchas circulares visíveis.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "pressionar",
+    "name": "Pressionar botão",
+    "category": "Movimentos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Braço aproxima a mão do botão; sequência inicial.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "queda",
+    "name": "Queda/reação com braços elevados",
+    "category": "Movimentos",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Personagem aparece suspenso com braços levantados.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "caminhar",
+    "name": "Caminhar lado a lado",
+    "category": "Movimentos",
+    "t": 5.5,
+    "frame": 166,
+    "description": "Chefe e funcionário avançam pelo escritório.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "abrir-porta",
+    "name": "Abrir porta",
+    "category": "Movimentos",
+    "t": 7.5,
+    "frame": 226,
+    "description": "Porta muda de ângulo, revelando a sala.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "relaxar",
+    "name": "Reclinar com pés sobre a mesa",
+    "category": "Movimentos",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Colega reclinado na cadeira.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "rolar",
+    "name": "Usar celular",
+    "category": "Movimentos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Mãos próximas à tela.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "presentear",
+    "name": "Entregar caixa",
+    "category": "Movimentos",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Chefe segura a caixa e move a tampa.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "mostrar-celular",
+    "name": "Erguer celular",
+    "category": "Movimentos",
+    "t": 19,
+    "frame": 571,
+    "description": "Mão leva a tela para perto da câmera.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "olhar",
+    "name": "Virar o olhar",
+    "category": "Movimentos",
+    "t": 23,
+    "frame": 691,
+    "description": "Colegas orientam cabeças em direção ao personagem.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "apontar",
+    "name": "Apontar e gesticular",
+    "category": "Movimentos",
+    "t": 54,
+    "frame": 1621,
+    "description": "Braço do chefe se eleva em direção ao painel.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "espiar",
+    "name": "Espiar pela porta",
+    "category": "Movimentos",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Chefe aparece parcialmente na abertura.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "beber",
+    "name": "Levar copo à boca",
+    "category": "Movimentos",
+    "t": 41.5,
+    "frame": 1246,
+    "description": "Mão e canudo próximos à face.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "inclinar",
+    "name": "Inclinar sobre mesa",
+    "category": "Movimentos",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Tronco inclinado à frente.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "folhear",
+    "name": "Troca de páginas do calendário",
+    "category": "Movimentos",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Folhas mudam rapidamente.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "abrir-painel",
+    "name": "Abrir painel técnico",
+    "category": "Movimentos",
+    "t": 54.5,
+    "frame": 1636,
+    "description": "Porta do painel gira revelando interior.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "close",
+    "name": "Close-up de objeto",
+    "category": "Câmera e luz",
+    "t": 25,
+    "frame": 751,
+    "description": "Telefone ocupa a maior parte do quadro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "plano-geral",
+    "name": "Plano geral",
+    "category": "Câmera e luz",
+    "t": 22,
+    "frame": 661,
+    "description": "Várias estações e personagens no mesmo quadro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "plano-alto",
+    "name": "Plano alto oblíquo",
+    "category": "Câmera e luz",
+    "t": 20.5,
+    "frame": 616,
+    "description": "Vista inclinada da sala e dos personagens.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "aproximar",
+    "name": "Aproximação",
+    "category": "Câmera e luz",
+    "t": 9.5,
+    "frame": 286,
+    "description": "Transição para relógio em destaque.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "afastar",
+    "name": "Afastamento de fachada",
+    "category": "Câmera e luz",
+    "t": 37.5,
+    "frame": 1126,
+    "description": "Enquadramento revela múltiplos andares.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "luz-quente",
+    "name": "Luz quente diagonal",
+    "category": "Câmera e luz",
+    "t": 11,
+    "frame": 331,
+    "description": "Faixa amarela atravessa a parede.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "luz-fria",
+    "name": "Luz azul noturna",
+    "category": "Câmera e luz",
+    "t": 50,
+    "frame": 1501,
+    "description": "Ambiente azul saturado com contraste quente.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "luz-local",
+    "name": "Luz localizada de arandela",
+    "category": "Câmera e luz",
+    "t": 53,
+    "frame": 1591,
+    "description": "Halo amarelado sobre parede.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "dissolver",
+    "name": "Dissolução entre cenas",
+    "category": "Câmera e luz",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Sobreposição transitória de quadros.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "legenda",
+    "name": "Legenda central inferior",
+    "category": "Câmera e luz",
+    "t": 27,
+    "frame": 811,
+    "description": "Texto branco com contorno escuro.",
+    "collection": "Escritório"
+  },
+  {
+    "id": "w-gunslinger",
+    "name": "Pistoleiro de vermelho",
+    "category": "Personagens",
+    "t": 0,
+    "frame": 1,
+    "description": "Cabeça clara, chapéu preto de faixa dourada, camisa vermelha com franjas.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-eddie",
+    "name": "Eddie de colete marrom",
+    "category": "Personagens",
+    "t": 9.5,
+    "frame": 286,
+    "description": "Chapéu creme largo, bigode escuro, colete marrom, camisa turquesa e pernas finas.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-purple",
+    "name": "Frequentador de roxo",
+    "category": "Personagens",
+    "t": 37.5,
+    "frame": 1126,
+    "description": "Chapéu marrom, camisa roxa, bigode curto.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-yellow",
+    "name": "Frequentador de amarelo",
+    "category": "Personagens",
+    "t": 38,
+    "frame": 1141,
+    "description": "Chapéu escuro com faixa vermelha e camisa amarela.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-bartender",
+    "name": "Funcionário do saloon",
+    "category": "Personagens",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Roupa verde e clara, personagem de fundo com caneca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-telegraph-clerk",
+    "name": "Operador com viseira verde",
+    "category": "Personagens",
+    "t": 47.5,
+    "frame": 1426,
+    "description": "Camisa vermelha, viseira verde e cabeça circular.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-riders",
+    "name": "Grupo de cavaleiros",
+    "category": "Personagens",
+    "t": 27,
+    "frame": 811,
+    "description": "Figuras com chapéus montadas a cavalo em contraluz.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-horse-character",
+    "name": "Cavalo castanho",
+    "category": "Personagens",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Silhueta castanha escura, crina, cauda e membros articuláveis.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-head",
+    "name": "Cabeça circular sem cabelo",
+    "category": "Partes e roupas",
+    "t": 17,
+    "frame": 511,
+    "description": "Cabeça clara com contorno escuro espesso.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-mustache",
+    "name": "Bigode de Eddie e palha",
+    "category": "Partes e roupas",
+    "t": 9.5,
+    "frame": 286,
+    "description": "Bigode com mechas verticais e pequeno talo na boca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-redshirt",
+    "name": "Camisa vermelha com franjas",
+    "category": "Partes e roupas",
+    "t": 14,
+    "frame": 421,
+    "description": "Camisa curta vermelha, costura clara e detalhes pendentes.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-vest",
+    "name": "Colete de couro e camisa turquesa",
+    "category": "Partes e roupas",
+    "t": 9,
+    "frame": 271,
+    "description": "Colete marrom aberto, botões dourados, faixa turquesa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-purple-shirt",
+    "name": "Camisa roxa",
+    "category": "Partes e roupas",
+    "t": 37.5,
+    "frame": 1126,
+    "description": "Tronco roxo de gola marcada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-yellow-shirt",
+    "name": "Camisa amarela",
+    "category": "Partes e roupas",
+    "t": 38,
+    "frame": 1141,
+    "description": "Tronco amarelo e detalhes escuros.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-bartender-shirt",
+    "name": "Camisa verde do saloon",
+    "category": "Partes e roupas",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Tronco verde com acabamento claro.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-boots",
+    "name": "Pernas e botas finas",
+    "category": "Partes e roupas",
+    "t": 10,
+    "frame": 301,
+    "description": "Pernas longas escuras, pés curtos.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-arms",
+    "name": "Braços curvos e mãos",
+    "category": "Partes e roupas",
+    "t": 14,
+    "frame": 421,
+    "description": "Membros finos escuros e mãos arredondadas.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-hat-cream",
+    "name": "Chapéu de cowboy creme",
+    "category": "Partes e roupas",
+    "t": 9.5,
+    "frame": 286,
+    "description": "Copa alta, aba muito larga e faixa marrom.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-hat-black",
+    "name": "Chapéu preto com faixa dourada",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Copa escura, aba plana e faixa dourada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-hat-brown",
+    "name": "Chapéu marrom",
+    "category": "Partes e roupas",
+    "t": 37.5,
+    "frame": 1126,
+    "description": "Chapéu marrom de aba aberta.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-hat-redband",
+    "name": "Chapéu escuro com faixa vermelha",
+    "category": "Partes e roupas",
+    "t": 38,
+    "frame": 1141,
+    "description": "Copa escura e faixa vermelha.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-visor",
+    "name": "Viseira verde",
+    "category": "Partes e roupas",
+    "t": 47.5,
+    "frame": 1426,
+    "description": "Faixa e aba verde translúcida estilizada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-belt",
+    "name": "Cinto com fivela dourada",
+    "category": "Partes e roupas",
+    "t": 9,
+    "frame": 271,
+    "description": "Cinto marrom com fivela oval dourada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-holster",
+    "name": "Coldre de couro decorativo",
+    "category": "Partes e roupas",
+    "t": 9,
+    "frame": 271,
+    "description": "Bolsa de couro marrom com costuras e cinta.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-stern",
+    "name": "Olhar sério e semicerrado",
+    "category": "Expressões",
+    "t": 10,
+    "frame": 301,
+    "description": "Pálpebras baixas e sobrancelhas escuras.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-smirk",
+    "name": "Sorriso confiante",
+    "category": "Expressões",
+    "t": 0,
+    "frame": 1,
+    "description": "Olhos semicerrados e boca curva.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-panic",
+    "name": "Pânico com dentes e suor",
+    "category": "Expressões",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Olhos redondos grandes, dentes em grade e gota de suor.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-shock",
+    "name": "Surpresa com boca aberta",
+    "category": "Expressões",
+    "t": 17,
+    "frame": 511,
+    "description": "Olhos arregalados e boca aberta.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-dizzy",
+    "name": "Expressão atordoada",
+    "category": "Expressões",
+    "t": 20,
+    "frame": 601,
+    "description": "Olhos redondos, boca irregular.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-curious",
+    "name": "Olhar curioso",
+    "category": "Expressões",
+    "t": 32,
+    "frame": 961,
+    "description": "Olhos circulares e sorriso curto.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-laugh",
+    "name": "Risada de olhos fechados",
+    "category": "Expressões",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Olhos curvados e boca aberta.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-talk",
+    "name": "Boca articulada de fala",
+    "category": "Expressões",
+    "t": 55,
+    "frame": 1651,
+    "description": "Variação procedural de abertura da boca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-mustached",
+    "name": "Expressão séria com bigode",
+    "category": "Expressões",
+    "t": 12,
+    "frame": 361,
+    "description": "Bigode escuro com olhar impassível.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-street-day",
+    "name": "Rua principal ao meio-dia",
+    "category": "Cenários",
+    "t": 5.5,
+    "frame": 166,
+    "description": "Rua de terra em perspectiva, comércio de madeira, céu azul.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-street-sunset",
+    "name": "Rua principal ao entardecer",
+    "category": "Cenários",
+    "t": 27,
+    "frame": 811,
+    "description": "Céu alaranjado e sombras azuladas compridas.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-street-night",
+    "name": "Rua principal à noite",
+    "category": "Cenários",
+    "t": 54.5,
+    "frame": 1636,
+    "description": "Fachadas escuras com luz azul intensa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-facade-saloon",
+    "name": "Fachada do saloon",
+    "category": "Cenários",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Madeira vermelha, portas de vaivém e varanda.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-facade-photo",
+    "name": "Estúdio de fotografia",
+    "category": "Cenários",
+    "t": 31.5,
+    "frame": 946,
+    "description": "Fachada azul e placa PHOTOGRAPHS.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-facade-bank",
+    "name": "Fachada do banco",
+    "category": "Cenários",
+    "t": 54.5,
+    "frame": 1636,
+    "description": "Prédio azul, letreiro FIRST BANK.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-facade-barber",
+    "name": "Barbearia",
+    "category": "Cenários",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Prédio azul e coluna listrada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-facade-feed",
+    "name": "Armazém de ração",
+    "category": "Cenários",
+    "t": 10,
+    "frame": 301,
+    "description": "Fachada de empena vermelha e letreiro.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-facade-store",
+    "name": "Comércio de madeira",
+    "category": "Cenários",
+    "t": 0,
+    "frame": 1,
+    "description": "Fachada de loja na rua principal.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-saloon-interior",
+    "name": "Interior do saloon",
+    "category": "Cenários",
+    "t": 38,
+    "frame": 1141,
+    "description": "Paredes avermelhadas, janelas, mesa redonda e luz quente.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-office-interior",
+    "name": "Sala de controle estilizada",
+    "category": "Cenários",
+    "t": 46,
+    "frame": 1381,
+    "description": "Paredes verdes, janelas circulares e mesa técnica.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-office-night",
+    "name": "Sala de controle azul",
+    "category": "Cenários",
+    "t": 52,
+    "frame": 1561,
+    "description": "Mesmo ambiente em iluminação noturna.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-desert",
+    "name": "Horizonte desértico",
+    "category": "Cenários",
+    "t": 8,
+    "frame": 241,
+    "description": "Elevações avermelhadas, terra e vegetação seca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-revolver",
+    "name": "Revólver cenográfico estilizado",
+    "category": "Objetos",
+    "t": 0,
+    "frame": 1,
+    "description": "Silhueta decorativa, metal escuro e cabo marrom; sem mecanismo funcional.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-bullet",
+    "name": "Projétil cenográfico estilizado",
+    "category": "Objetos",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Forma alongada cobre e dourado, representação visual.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-badge",
+    "name": "Distintivo dourado",
+    "category": "Objetos",
+    "t": 17.5,
+    "frame": 526,
+    "description": "Estrela decorativa dourada observada no figurino.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-straw",
+    "name": "Talo de palha",
+    "category": "Objetos",
+    "t": 10,
+    "frame": 301,
+    "description": "Linha curva amarelo-ocre junto à boca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-saddle",
+    "name": "Sela de cavalo",
+    "category": "Objetos",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Couro marrom sobre o dorso do animal.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-reins",
+    "name": "Rédeas",
+    "category": "Objetos",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Tiras curvas junto ao cavalo.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-tumbleweed",
+    "name": "Bola de vegetação seca",
+    "category": "Objetos",
+    "t": 7.5,
+    "frame": 226,
+    "description": "Ramos secos entrelaçados no chão.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-stones",
+    "name": "Pedrinhas de rua",
+    "category": "Objetos",
+    "t": 18,
+    "frame": 541,
+    "description": "Pedras pequenas em tons de terra.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-grass",
+    "name": "Tufo de capim seco",
+    "category": "Objetos",
+    "t": 18.5,
+    "frame": 556,
+    "description": "Hastes finas ocres.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-cactus",
+    "name": "Cacto de fundo",
+    "category": "Objetos",
+    "t": 16.5,
+    "frame": 496,
+    "description": "Vegetação verde no horizonte.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-telegraph",
+    "name": "Poste e fios aéreos",
+    "category": "Objetos",
+    "t": 6,
+    "frame": 181,
+    "description": "Poste escuro, travessas e fios.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-barber-pole",
+    "name": "Poste de barbearia",
+    "category": "Objetos",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Cilindro com faixas vermelhas, brancas e azuis.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-swing-doors",
+    "name": "Portas de vaivém",
+    "category": "Objetos",
+    "t": 25,
+    "frame": 751,
+    "description": "Duas folhas de madeira, abertura no centro.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-window",
+    "name": "Janela retangular de madeira",
+    "category": "Objetos",
+    "t": 23,
+    "frame": 691,
+    "description": "Moldura clara e vidro azul.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-sign",
+    "name": "Placa de cerveja",
+    "category": "Objetos",
+    "t": 23,
+    "frame": 691,
+    "description": "Placa escura pendurada com letras claras.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-post",
+    "name": "Coluna de varanda",
+    "category": "Objetos",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Pilar de madeira e suporte curvo.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-barrel",
+    "name": "Barril de madeira",
+    "category": "Objetos",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Recipiente de madeira junto à fachada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-mug",
+    "name": "Caneca de cerveja",
+    "category": "Objetos",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Caneca dourada com espuma.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-blue-mug",
+    "name": "Caneca azul",
+    "category": "Objetos",
+    "t": 38,
+    "frame": 1141,
+    "description": "Copo azul sobre a mesa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-plate",
+    "name": "Prato de comida",
+    "category": "Objetos",
+    "t": 37,
+    "frame": 1111,
+    "description": "Prato escuro com conteúdo alaranjado.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-spoon",
+    "name": "Colher",
+    "category": "Objetos",
+    "t": 37,
+    "frame": 1111,
+    "description": "Talher metálico na mão do personagem.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-cards",
+    "name": "Cartas de baralho",
+    "category": "Objetos",
+    "t": 38,
+    "frame": 1141,
+    "description": "Cartas claras espalhadas pela mesa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-chips",
+    "name": "Fichas de jogo",
+    "category": "Objetos",
+    "t": 38.5,
+    "frame": 1156,
+    "description": "Discos vermelhos e ocres.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-phone",
+    "name": "Celular com tela acesa",
+    "category": "Objetos",
+    "t": 39,
+    "frame": 1171,
+    "description": "Telefone escuro retangular, tela luminosa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-table",
+    "name": "Mesa redonda do saloon",
+    "category": "Objetos",
+    "t": 38,
+    "frame": 1141,
+    "description": "Tampo de madeira circular em perspectiva.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-chair",
+    "name": "Cadeira de madeira",
+    "category": "Objetos",
+    "t": 41,
+    "frame": 1231,
+    "description": "Encosto e assento marrons.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-pendant",
+    "name": "Luminária pendente",
+    "category": "Objetos",
+    "t": 41,
+    "frame": 1231,
+    "description": "Cúpula quente sobre a mesa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-round-window",
+    "name": "Janela circular com cortina",
+    "category": "Objetos",
+    "t": 45,
+    "frame": 1351,
+    "description": "Moldura circular marrom, cortina clara e argola.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-telegraph-machine",
+    "name": "Aparelho técnico de mesa",
+    "category": "Objetos",
+    "t": 47.5,
+    "frame": 1426,
+    "description": "Caixa escura, peças douradas e controles cenográficos.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-paper-note",
+    "name": "Folha manuscrita",
+    "category": "Objetos",
+    "t": 47.5,
+    "frame": 1426,
+    "description": "Papel creme com linhas de texto.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-poster",
+    "name": "Cartaz de parede",
+    "category": "Objetos",
+    "t": 49,
+    "frame": 1471,
+    "description": "Papel ocre fixado à parede.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-wood-planks",
+    "name": "Painel de tábuas",
+    "category": "Objetos",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Tábuas verticais com juntas e veios.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-cloud",
+    "name": "Nuvem branca estilizada",
+    "category": "Objetos",
+    "t": 5,
+    "frame": 151,
+    "description": "Nuvem branca arredondada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-dust-mark",
+    "name": "Marca facial na poeira",
+    "category": "Objetos",
+    "t": 20,
+    "frame": 601,
+    "description": "Contorno arredondado e marcas de olhos no chão.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-mesa-saloon",
+    "name": "Mesa posta com objetos",
+    "category": "Objetos",
+    "t": 38.5,
+    "frame": 1156,
+    "description": "Composição de mesa, prato, cartas, fichas e caneca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-horse-walk",
+    "name": "Cavalo em movimento",
+    "category": "Movimentos",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Oscilação procedural das pernas do cavalo e cavaleiro.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-walk",
+    "name": "Caminhada de Eddie",
+    "category": "Movimentos",
+    "t": 22,
+    "frame": 661,
+    "description": "Alternância de pernas e deslocamento.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-fall",
+    "name": "Perda de equilíbrio e queda",
+    "category": "Movimentos",
+    "t": 17,
+    "frame": 511,
+    "description": "Rotação corporal e deslocamento vertical estilizado.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-wave",
+    "name": "Gesticular com uma mão",
+    "category": "Movimentos",
+    "t": 33.5,
+    "frame": 1006,
+    "description": "Braço curvo sobe e desce.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-action-talk",
+    "name": "Conversa entre personagens",
+    "category": "Movimentos",
+    "t": 34,
+    "frame": 1021,
+    "description": "Boca e braços animados.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-stare",
+    "name": "Encarar outro personagem",
+    "category": "Movimentos",
+    "t": 12,
+    "frame": 361,
+    "description": "Pose estática de confronto visual.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-head-turn",
+    "name": "Inclinação da cabeça",
+    "category": "Movimentos",
+    "t": 35,
+    "frame": 1051,
+    "description": "Pequena oscilação da cabeça.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-hat-drop",
+    "name": "Chapéu se desprendendo",
+    "category": "Movimentos",
+    "t": 17,
+    "frame": 511,
+    "description": "Trajetória curva com rotação.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-tumbleweed-roll",
+    "name": "Vegetação rolando",
+    "category": "Movimentos",
+    "t": 7.5,
+    "frame": 226,
+    "description": "Rotação e deslocamento da bola seca.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-carry-mug",
+    "name": "Caminhar com caneca",
+    "category": "Movimentos",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Personagem e objeto deslocam-se juntos.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-eat",
+    "name": "Levar colher à boca",
+    "category": "Movimentos",
+    "t": 37,
+    "frame": 1111,
+    "description": "Movimento aproximado de talher.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-catch-phone",
+    "name": "Segurar celular",
+    "category": "Movimentos",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Objeto se desloca em direção à mão, aproximação visual.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-slide-phone",
+    "name": "Celular deslizando",
+    "category": "Movimentos",
+    "t": 38.5,
+    "frame": 1156,
+    "description": "Deslocamento sobre a mesa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-telegraph-tap",
+    "name": "Operador mexendo no aparelho",
+    "category": "Movimentos",
+    "t": 48,
+    "frame": 1441,
+    "description": "Braço faz pequena oscilação sobre aparelho fictício.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-desk-slump",
+    "name": "Inclinar-se sobre a mesa",
+    "category": "Movimentos",
+    "t": 50,
+    "frame": 1501,
+    "description": "Inclinação corporal aproximada.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-dust-reaction",
+    "name": "Reação com poeira",
+    "category": "Movimentos",
+    "t": 18,
+    "frame": 541,
+    "description": "Pose de surpresa e partículas em expansão.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-dust",
+    "name": "Nuvem de poeira",
+    "category": "Câmera e luz",
+    "t": 18,
+    "frame": 541,
+    "description": "Partículas translúcidas em expansão.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-sparks",
+    "name": "Faíscas estilizadas",
+    "category": "Câmera e luz",
+    "t": 14.5,
+    "frame": 436,
+    "description": "Traços luminosos dourados decorativos.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-speedlines",
+    "name": "Linhas de velocidade",
+    "category": "Câmera e luz",
+    "t": 14,
+    "frame": 421,
+    "description": "Linhas radiais finas.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-glow",
+    "name": "Brilho dourado",
+    "category": "Câmera e luz",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Halo luminoso amarelado.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-hat-flight",
+    "name": "Trajetória do chapéu",
+    "category": "Câmera e luz",
+    "t": 17,
+    "frame": 511,
+    "description": "Arco de movimento rotativo.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-warm-light",
+    "name": "Luz do pôr do sol",
+    "category": "Câmera e luz",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Paleta quente e céu alaranjado.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-blue-light",
+    "name": "Luz noturna azul",
+    "category": "Câmera e luz",
+    "t": 52,
+    "frame": 1561,
+    "description": "Paleta azul escura.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-long-shadow",
+    "name": "Sombras longas",
+    "category": "Câmera e luz",
+    "t": 27,
+    "frame": 811,
+    "description": "Sombra alongada sobre solo.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-street-zoom",
+    "name": "Aproximação da rua",
+    "category": "Câmera e luz",
+    "t": 5.5,
+    "frame": 166,
+    "description": "Zoom procedural da composição.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-eye-zoom",
+    "name": "Close nos olhos",
+    "category": "Câmera e luz",
+    "t": 44,
+    "frame": 1321,
+    "description": "Ampliação do rosto e olhos.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-pov-window",
+    "name": "Enquadramento circular",
+    "category": "Câmera e luz",
+    "t": 45,
+    "frame": 1351,
+    "description": "Composição através de uma janela circular.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-overhead",
+    "name": "Plano alto oblíquo",
+    "category": "Câmera e luz",
+    "t": 41,
+    "frame": 1231,
+    "description": "Inclinação da composição da mesa.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "w-dissolve",
+    "name": "Dissolução dia-noite",
+    "category": "Câmera e luz",
+    "t": 51.5,
+    "frame": 1546,
+    "description": "Interpolação de opacidade entre cenas.",
+    "collection": "Velho Oeste"
+  },
+  {
+    "id": "v-holt",
+    "name": "Homem ruivo de terno preto",
+    "category": "Personagens",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Cabelo alaranjado penteado, bigode e terno escuro.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-wife",
+    "name": "Mulher de vestido ameixa",
+    "category": "Personagens",
+    "t": 32,
+    "frame": 961,
+    "description": "Coque escuro, vestido longo abotoado e expressão contida.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-doctor",
+    "name": "Médico de óculos redondos",
+    "category": "Personagens",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Camisa cinza azulada listrada, óculos redondos.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-sleeper",
+    "name": "Homem de touca de dormir",
+    "category": "Personagens",
+    "t": 14,
+    "frame": 421,
+    "description": "Touca listrada vermelha, óculos e pijama claro.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-neighbor",
+    "name": "Vizinho de casaco vermelho",
+    "category": "Personagens",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Bigode escuro, casaco vermelho e pernas finas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-woman",
+    "name": "Vizinha de vestido coral",
+    "category": "Personagens",
+    "t": 20,
+    "frame": 601,
+    "description": "Vestido comprido coral, lenço verde e cabelo escuro.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-gravedigger",
+    "name": "Coveiro de chapéu marrom",
+    "category": "Personagens",
+    "t": 0,
+    "frame": 1,
+    "description": "Chapéu aba curva e colete listrado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-watchman",
+    "name": "Vizinho de gorro de lã",
+    "category": "Personagens",
+    "t": 20,
+    "frame": 601,
+    "description": "Gorro bege, casaco esverdeado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-creditor",
+    "name": "Credor de cartola",
+    "category": "Personagens",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Cartola e traje escuro; figura da multidão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-hair-orange",
+    "name": "Cabelo ruivo penteado",
+    "category": "Partes e roupas",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Mechas curvas alaranjadas com contorno escuro.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-hair-bun",
+    "name": "Cabelo preto em coque",
+    "category": "Partes e roupas",
+    "t": 32,
+    "frame": 961,
+    "description": "Coque alto, franja lateral e mechas curvas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-mustache-orange",
+    "name": "Bigode ruivo em W",
+    "category": "Partes e roupas",
+    "t": 40.5,
+    "frame": 1216,
+    "description": "Bigode espesso com duas pontas curvas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-mustache-dark",
+    "name": "Bigode escuro",
+    "category": "Partes e roupas",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Bigode curvo de vizinho.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-glasses-round",
+    "name": "Óculos circulares",
+    "category": "Partes e roupas",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Armação fina com ponte.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-nightcap",
+    "name": "Touca listrada de dormir",
+    "category": "Partes e roupas",
+    "t": 14,
+    "frame": 421,
+    "description": "Listras creme e vermelhas, ponta com pompom.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bowler",
+    "name": "Chapéu marrom",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Copa arredondada e aba larga.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-top",
+    "name": "Cartola histórica",
+    "category": "Partes e roupas",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Copa alta escura e fita.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-knit",
+    "name": "Gorro de lã bege",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Gorro com nervuras.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-black-suit",
+    "name": "Terno preto de época",
+    "category": "Partes e roupas",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Lapelas claras, camisa e gravata escura.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-plum-dress",
+    "name": "Vestido ameixa abotoado",
+    "category": "Partes e roupas",
+    "t": 32,
+    "frame": 961,
+    "description": "Corpete, saia longa e botões centrais.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-coral-dress",
+    "name": "Vestido coral e lenço",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Saia longa coral e lenço azul esverdeado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-doctor-shirt",
+    "name": "Camisa listrada do médico",
+    "category": "Partes e roupas",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Listras verticais azul acinzentadas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-pyjama",
+    "name": "Pijama creme listrado",
+    "category": "Partes e roupas",
+    "t": 14,
+    "frame": 421,
+    "description": "Camisa de dormir clara.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-red-coat",
+    "name": "Casaco vermelho abotoado",
+    "category": "Partes e roupas",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Casaco comprido com botões.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-work-vest",
+    "name": "Colete de trabalho listrado",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Tronco oval verde azulado listrado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-green-coat",
+    "name": "Casaco verde apagado",
+    "category": "Partes e roupas",
+    "t": 20,
+    "frame": 601,
+    "description": "Roupa de vizinho ao fundo.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-half",
+    "name": "Olhar semicerrado",
+    "category": "Expressões",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Pálpebras baixas e boca discreta.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-skeptic",
+    "name": "Olhar desconfiado",
+    "category": "Expressões",
+    "t": 14.5,
+    "frame": 436,
+    "description": "Sobrancelha assimétrica e olhar semicerrado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-closed",
+    "name": "Olhos fechados",
+    "category": "Expressões",
+    "t": 51,
+    "frame": 1531,
+    "description": "Pálpebras curvas relaxadas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-sleep",
+    "name": "Sono",
+    "category": "Expressões",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Olhos fechados e boca pequena.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-pleased",
+    "name": "Satisfação contida",
+    "category": "Expressões",
+    "t": 15,
+    "frame": 451,
+    "description": "Olhos curvos e sorriso.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-angry",
+    "name": "Irritação",
+    "category": "Expressões",
+    "t": 20.5,
+    "frame": 616,
+    "description": "Sobrancelhas inclinadas e boca reta.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-shock",
+    "name": "Espanto",
+    "category": "Expressões",
+    "t": 5,
+    "frame": 151,
+    "description": "Olhos largos e boca aberta.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-panic",
+    "name": "Pânico",
+    "category": "Expressões",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Sobrancelhas erguidas e pupilas pequenas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-talk",
+    "name": "Fala com visema aberto",
+    "category": "Expressões",
+    "t": 33.5,
+    "frame": 1006,
+    "description": "Abertura de boca procedural.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-grin",
+    "name": "Sorriso sob bigode",
+    "category": "Expressões",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Boca larga e dentes visíveis.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-smug",
+    "name": "Sorriso presunçoso",
+    "category": "Expressões",
+    "t": 40.5,
+    "frame": 1216,
+    "description": "Pálpebras baixas e bigode ruivo.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-grave",
+    "name": "Sepultura aberta vista de cima",
+    "category": "Cenários",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Terra alaranjada e caixão com tampa lateral.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-grave-cutaway",
+    "name": "Corte transversal subterrâneo",
+    "category": "Cenários",
+    "t": 7,
+    "frame": 211,
+    "description": "Camadas de solo, caixão e cordão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-cemetery",
+    "name": "Cemitério ao entardecer",
+    "category": "Cenários",
+    "t": 0,
+    "frame": 1,
+    "description": "Postes de sinos, grama e cerca.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-cemetery-night",
+    "name": "Cemitério nevado à noite",
+    "category": "Cenários",
+    "t": 11,
+    "frame": 331,
+    "description": "Postes com neve e fundo azul.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-street-night",
+    "name": "Rua nevada noturna",
+    "category": "Cenários",
+    "t": 18,
+    "frame": 541,
+    "description": "Vila em perspectiva, janelas acesas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-street-day",
+    "name": "Rua histórica diurna",
+    "category": "Cenários",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Casas de madeira e vegetação.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-street-snow",
+    "name": "Rua nevada ao amanhecer",
+    "category": "Cenários",
+    "t": 54,
+    "frame": 1621,
+    "description": "Perspectiva com chão claro.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-yard",
+    "name": "Quintal da casa roxa",
+    "category": "Cenários",
+    "t": 42,
+    "frame": 1261,
+    "description": "Cerca, casa de madeira e terra escavada.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-yard-snow",
+    "name": "Quintal nevado",
+    "category": "Cenários",
+    "t": 56,
+    "frame": 1681,
+    "description": "Montículo de neve, casa e poste.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-garden",
+    "name": "Horta e caminho",
+    "category": "Cenários",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Canteiros verdes e cercas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-porch-night",
+    "name": "Varanda noturna",
+    "category": "Cenários",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Tábuas, pilares e lanternas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bedroom",
+    "name": "Quarto com telhado inclinado",
+    "category": "Cenários",
+    "t": 14,
+    "frame": 421,
+    "description": "Cama de madeira e colcha colorida.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bedroom-night",
+    "name": "Quarto iluminado por vela",
+    "category": "Cenários",
+    "t": 15,
+    "frame": 451,
+    "description": "Vela, janela azul e madeira.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-parlor",
+    "name": "Sala residencial diurna",
+    "category": "Cenários",
+    "t": 38,
+    "frame": 1141,
+    "description": "Papel de parede, tapete circular e janela.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-parlor-night",
+    "name": "Sala de espera noturna",
+    "category": "Cenários",
+    "t": 32,
+    "frame": 961,
+    "description": "Cadeira de balanço, porta, luz azul.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-parlor-dawn",
+    "name": "Sala ao amanhecer",
+    "category": "Cenários",
+    "t": 52.5,
+    "frame": 1576,
+    "description": "Interior com transição de luz quente.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-coffin-open",
+    "name": "Caixão aberto",
+    "category": "Objetos",
+    "t": 1,
+    "frame": 31,
+    "description": "Contorno poligonal, interior lilás e tampa lateral.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-coffin-closed",
+    "name": "Tampa de caixão",
+    "category": "Objetos",
+    "t": 1,
+    "frame": 31,
+    "description": "Painel de madeira; variante fechada reconstruída.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-coffin-lining",
+    "name": "Forro de caixão",
+    "category": "Objetos",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Interior acolchoado claro.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bell",
+    "name": "Sino de latão",
+    "category": "Objetos",
+    "t": 3,
+    "frame": 91,
+    "description": "Corpo dourado, borda e badalo.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bell-wall",
+    "name": "Sino interno de parede",
+    "category": "Objetos",
+    "t": 37,
+    "frame": 1111,
+    "description": "Sino pequeno preso ao suporte.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bell-post",
+    "name": "Poste de sino com telhado",
+    "category": "Objetos",
+    "t": 3.5,
+    "frame": 106,
+    "description": "Madeira, telhas e cordão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bell-post-snow",
+    "name": "Poste de sino coberto de neve",
+    "category": "Objetos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Telhado com neve.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-rope",
+    "name": "Cordão do sino",
+    "category": "Objetos",
+    "t": 8.5,
+    "frame": 256,
+    "description": "Cordão fino ligado à mão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-rope-striped",
+    "name": "Cordão vermelho e branco",
+    "category": "Objetos",
+    "t": 41.5,
+    "frame": 1246,
+    "description": "Listras alternadas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-shovel",
+    "name": "Pá de escavação",
+    "category": "Objetos",
+    "t": 43.5,
+    "frame": 1306,
+    "description": "Cabo marrom e lâmina azul acinzentada.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-lantern",
+    "name": "Lanterna portátil",
+    "category": "Objetos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Vidro amarelo e alça escura.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-candle",
+    "name": "Vela acesa",
+    "category": "Objetos",
+    "t": 14,
+    "frame": 421,
+    "description": "Cera creme, base e chama.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bed",
+    "name": "Cama de madeira",
+    "category": "Objetos",
+    "t": 14,
+    "frame": 421,
+    "description": "Cabeceira curva, colchão e colcha.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-quilt",
+    "name": "Colcha de retalhos",
+    "category": "Objetos",
+    "t": 15,
+    "frame": 451,
+    "description": "Retalhos em vermelho, amarelo, verde e azul.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-rocking-chair",
+    "name": "Cadeira de balanço",
+    "category": "Objetos",
+    "t": 49.5,
+    "frame": 1486,
+    "description": "Estrutura de madeira e base curva.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-window",
+    "name": "Janela de quatro painéis",
+    "category": "Objetos",
+    "t": 17,
+    "frame": 511,
+    "description": "Moldura clara, vidraça e cortinas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-curtain",
+    "name": "Cortina estampada",
+    "category": "Objetos",
+    "t": 35,
+    "frame": 1051,
+    "description": "Cortina clara com motivos florais.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-porch",
+    "name": "Varanda modular",
+    "category": "Objetos",
+    "t": 19,
+    "frame": 571,
+    "description": "Pilares e plataforma de madeira.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-house-purple",
+    "name": "Casa de madeira roxa",
+    "category": "Objetos",
+    "t": 42,
+    "frame": 1261,
+    "description": "Fachada roxa, varanda e molduras claras.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-house-green",
+    "name": "Casa de madeira verde",
+    "category": "Objetos",
+    "t": 54,
+    "frame": 1621,
+    "description": "Fachada verde e telhado inclinado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-house-snow",
+    "name": "Casa com telhado nevado",
+    "category": "Objetos",
+    "t": 28,
+    "frame": 841,
+    "description": "Neve e janelas azuis.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-fence",
+    "name": "Cerca de estacas brancas",
+    "category": "Objetos",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Estacas pontudas e travessas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-tombstone",
+    "name": "Lápide arredondada",
+    "category": "Objetos",
+    "t": 59,
+    "frame": 1771,
+    "description": "Pedra clara com inscrição ilustrativa.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-certificate",
+    "name": "Certificado de óbito fictício",
+    "category": "Objetos",
+    "t": 40.5,
+    "frame": 1216,
+    "description": "Papel creme e tipografia histórica.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-debt",
+    "name": "Aviso de dívida fictício",
+    "category": "Objetos",
+    "t": 39,
+    "frame": 1171,
+    "description": "Papel com linhas e carimbo ilustrativo.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-paper-stack",
+    "name": "Pilha de documentos",
+    "category": "Objetos",
+    "t": 39,
+    "frame": 1171,
+    "description": "Documentos sobrepostos.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-clipboard",
+    "name": "Prancheta de certificado",
+    "category": "Objetos",
+    "t": 40.5,
+    "frame": 1216,
+    "description": "Moldura de madeira e presilha.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-teacup",
+    "name": "Xícara e pires",
+    "category": "Objetos",
+    "t": 32,
+    "frame": 961,
+    "description": "Xícara clara sobre pires.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-bottle",
+    "name": "Garrafa da mesa",
+    "category": "Objetos",
+    "t": 49.5,
+    "frame": 1486,
+    "description": "Garrafa azulada pequena.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-round-table",
+    "name": "Mesa lateral redonda",
+    "category": "Objetos",
+    "t": 49.5,
+    "frame": 1486,
+    "description": "Tampo circular e pés de madeira.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-rug",
+    "name": "Tapete circular multicolorido",
+    "category": "Objetos",
+    "t": 38,
+    "frame": 1141,
+    "description": "Anéis concêntricos.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-firewood",
+    "name": "Lenha empilhada",
+    "category": "Objetos",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Peças de madeira; aproximação de detalhe de interior.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-cabbage",
+    "name": "Repolho verde",
+    "category": "Objetos",
+    "t": 43,
+    "frame": 1291,
+    "description": "Folhas arredondadas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-vegetable-bed",
+    "name": "Canteiro de hortaliças",
+    "category": "Objetos",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Terra cercada e plantas verdes.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-pine",
+    "name": "Pinheiro nevado",
+    "category": "Objetos",
+    "t": 18,
+    "frame": 541,
+    "description": "Silhueta em camadas e neve.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-earth",
+    "name": "Solo com pedras e raízes",
+    "category": "Objetos",
+    "t": 2.5,
+    "frame": 76,
+    "description": "Terra marrom alaranjada.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-snow-mound",
+    "name": "Montículo de neve",
+    "category": "Objetos",
+    "t": 57,
+    "frame": 1711,
+    "description": "Volume claro com contorno lilás.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-road-sign",
+    "name": "Placa de direção WEST",
+    "category": "Objetos",
+    "t": 45.5,
+    "frame": 1366,
+    "description": "Placa de madeira com seta.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-door",
+    "name": "Porta com janela",
+    "category": "Objetos",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Madeira escura e vidro azul.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-wallpaper",
+    "name": "Papel de parede floral",
+    "category": "Objetos",
+    "t": 35,
+    "frame": 1051,
+    "description": "Padrão lilás repetitivo.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-frame-photo",
+    "name": "Retrato emoldurado",
+    "category": "Objetos",
+    "t": 14,
+    "frame": 421,
+    "description": "Moldura marrom e retrato oval.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-floorboards",
+    "name": "Tábuas de piso",
+    "category": "Objetos",
+    "t": 52.5,
+    "frame": 1576,
+    "description": "Tábuas em perspectiva.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-notes-signal",
+    "name": "Anotação de sinais de sino",
+    "category": "Objetos",
+    "t": 36,
+    "frame": 1081,
+    "description": "Pontos e traços em papel.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-ring-bell",
+    "name": "Balanço de sino",
+    "category": "Movimentos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Oscilação em torno do suporte.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-pull-rope",
+    "name": "Puxar o cordão",
+    "category": "Movimentos",
+    "t": 8.5,
+    "frame": 256,
+    "description": "Trajetória aproximada do cordão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-lie-coffin",
+    "name": "Reação dentro do caixão",
+    "category": "Movimentos",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Expressão animada dentro do caixão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-sleep-turn",
+    "name": "Virar na cama",
+    "category": "Movimentos",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Cabeça e expressão em movimento.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-walk-snow",
+    "name": "Caminhar na neve",
+    "category": "Movimentos",
+    "t": 22.5,
+    "frame": 676,
+    "description": "Ciclo de pernas e deslocamento.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-carry-lantern",
+    "name": "Caminhar com lanterna",
+    "category": "Movimentos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Lanterna oscilante e ciclo corporal.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-argue",
+    "name": "Discussão de vizinhos",
+    "category": "Movimentos",
+    "t": 20.5,
+    "frame": 616,
+    "description": "Gestos de braços e fala.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-drag",
+    "name": "Arrastar personagem",
+    "category": "Movimentos",
+    "t": 22.5,
+    "frame": 676,
+    "description": "Deslocamento e pose inclinada aproximados.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-show-certificate",
+    "name": "Mostrar certificado",
+    "category": "Movimentos",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Elevação do papel.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-rock",
+    "name": "Balançar na cadeira",
+    "category": "Movimentos",
+    "t": 49.5,
+    "frame": 1486,
+    "description": "Oscilação procedural aproximada.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-listen",
+    "name": "Escutar atentamente",
+    "category": "Movimentos",
+    "t": 48.5,
+    "frame": 1456,
+    "description": "Movimento sutil da cabeça.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-dig",
+    "name": "Movimento com pá",
+    "category": "Movimentos",
+    "t": 44,
+    "frame": 1321,
+    "description": "Rotação da pá e gesto do braço.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-climb-out",
+    "name": "Elevar personagem da sepultura",
+    "category": "Movimentos",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Deslocamento vertical.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-throw-dirt",
+    "name": "Mover terra ou neve com pá",
+    "category": "Movimentos",
+    "t": 57,
+    "frame": 1711,
+    "description": "Arco procedural de partículas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-hold-shovel",
+    "name": "Segurar pá em pé",
+    "category": "Movimentos",
+    "t": 54.5,
+    "frame": 1636,
+    "description": "Pose com ferramenta.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-head-nod",
+    "name": "Inclinar cabeça",
+    "category": "Movimentos",
+    "t": 33,
+    "frame": 991,
+    "description": "Rotação sutil.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-blink",
+    "name": "Piscar os olhos",
+    "category": "Movimentos",
+    "t": 51,
+    "frame": 1531,
+    "description": "Mudança de expressão.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-crowd",
+    "name": "Movimento de multidão",
+    "category": "Movimentos",
+    "t": 40,
+    "frame": 1201,
+    "description": "Variação de personagens em caminhada.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-snowfall",
+    "name": "Neve caindo",
+    "category": "Câmera e luz",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Partículas claras em movimento.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-frost",
+    "name": "Neblina de frio",
+    "category": "Câmera e luz",
+    "t": 12,
+    "frame": 361,
+    "description": "Manchas de névoa translúcidas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-moonbeam",
+    "name": "Feixe de luz lunar",
+    "category": "Câmera e luz",
+    "t": 32,
+    "frame": 961,
+    "description": "Luz diagonal azulada.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-candle-glow",
+    "name": "Brilho pulsante da vela",
+    "category": "Câmera e luz",
+    "t": 14,
+    "frame": 421,
+    "description": "Gradiente radial quente.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-dawn",
+    "name": "Transição para amanhecer",
+    "category": "Câmera e luz",
+    "t": 52.5,
+    "frame": 1576,
+    "description": "Mistura de tons rosados e dourados.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-light-windows",
+    "name": "Janelas acendendo",
+    "category": "Câmera e luz",
+    "t": 18.5,
+    "frame": 556,
+    "description": "Brilhos localizados.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-zoom-bell",
+    "name": "Aproximação do sino",
+    "category": "Câmera e luz",
+    "t": 53,
+    "frame": 1591,
+    "description": "Zoom de câmera procedural.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-zoom-window",
+    "name": "Aproximação da janela",
+    "category": "Câmera e luz",
+    "t": 17,
+    "frame": 511,
+    "description": "Zoom na moldura.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-top-down",
+    "name": "Plano alto do interior",
+    "category": "Câmera e luz",
+    "t": 51.5,
+    "frame": 1546,
+    "description": "Enquadramento oblíquo aproximado.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-dissolve",
+    "name": "Dissolução entre luzes",
+    "category": "Câmera e luz",
+    "t": 49,
+    "frame": 1471,
+    "description": "Transição por opacidade.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-cutaway",
+    "name": "Visualização em corte",
+    "category": "Câmera e luz",
+    "t": 7,
+    "frame": 211,
+    "description": "Composição de camadas.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "v-ringing-lines",
+    "name": "Indicação visual do toque",
+    "category": "Câmera e luz",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Linhas gráficas de movimento.",
+    "collection": "Vila Histórica"
+  },
+  {
+    "id": "r-tow",
+    "name": "Motorista de reboque",
+    "category": "Personagens",
+    "t": 0,
+    "frame": 1,
+    "description": "Boné vermelho e branco, camisa turquesa e pernas finas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-worker-char",
+    "name": "Operário de capacete laranja",
+    "category": "Personagens",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Capacete laranja e camisa verde, junto à escada.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "worker"
+  },
+  {
+    "id": "r-sheriff-char",
+    "name": "Xerife de chapéu marrom",
+    "category": "Personagens",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Chapéu castanho, bigode escuro e uniforme bege.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "sheriff"
+  },
+  {
+    "id": "r-pedestrian",
+    "name": "Pedestre de camisa roxa",
+    "category": "Personagens",
+    "t": 25.5,
+    "frame": 766,
+    "description": "Viseira verde-água e camisa roxa.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-cap",
+    "name": "Boné vermelho e creme",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Copa creme, painel e aba vermelhos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-worker-part",
+    "name": "Capacete laranja",
+    "category": "Partes e roupas",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Copa baixa laranja com aba.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "worker"
+  },
+  {
+    "id": "r-sheriff-part",
+    "name": "Chapéu de xerife",
+    "category": "Partes e roupas",
+    "t": 26,
+    "frame": 781,
+    "description": "Copa marrom, aba ampla e ornamento dourado.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "sheriff"
+  },
+  {
+    "id": "r-visor",
+    "name": "Viseira verde-água",
+    "category": "Partes e roupas",
+    "t": 25.5,
+    "frame": 766,
+    "description": "Viseira curva verde-água.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-tow-shirt",
+    "name": "Camisa turquesa",
+    "category": "Partes e roupas",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Camisa curta de botões e bolso.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-worker-shirt",
+    "name": "Camisa verde do operário",
+    "category": "Partes e roupas",
+    "t": 13,
+    "frame": 391,
+    "description": "Tronco verde arredondado.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-sheriff-shirt",
+    "name": "Uniforme bege do xerife",
+    "category": "Partes e roupas",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Bolsos, botões, cinto e distintivo.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-purple-shirt",
+    "name": "Camisa roxa do pedestre",
+    "category": "Partes e roupas",
+    "t": 25.5,
+    "frame": 766,
+    "description": "Tronco roxo estreito.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-mustache",
+    "name": "Bigode escuro do xerife",
+    "category": "Partes e roupas",
+    "t": 26,
+    "frame": 781,
+    "description": "Duas mechas curvas escuras.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-arms",
+    "name": "Braços e mãos esféricas",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Braços finos e mãos escuras.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-boots",
+    "name": "Calçados marrons",
+    "category": "Partes e roupas",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Pés ovais castanhos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-badge-part",
+    "name": "Distintivo dourado",
+    "category": "Partes e roupas",
+    "t": 26,
+    "frame": 781,
+    "description": "Estrela dourada no uniforme e na porta do carro.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "badge"
+  },
+  {
+    "id": "r-belt",
+    "name": "Cinto do uniforme",
+    "category": "Partes e roupas",
+    "t": 30,
+    "frame": 901,
+    "description": "Faixa marrom do traje.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-neutral",
+    "name": "Olhar neutro",
+    "category": "Expressões",
+    "t": 0,
+    "frame": 1,
+    "description": "Olhos simples e boca pequena.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-smile",
+    "name": "Sorriso de olhos fechados",
+    "category": "Expressões",
+    "t": 21,
+    "frame": 631,
+    "description": "Olhos curvos e sorriso.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-laugh",
+    "name": "Risada aberta",
+    "category": "Expressões",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Boca aberta e olhos curvos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-angry",
+    "name": "Raiva com sobrancelhas inclinadas",
+    "category": "Expressões",
+    "t": 29.5,
+    "frame": 886,
+    "description": "Sobrancelhas oblíquas e boca tensa.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-rage",
+    "name": "Raiva exagerada",
+    "category": "Expressões",
+    "t": 30,
+    "frame": 901,
+    "description": "Olhos avermelhados e expressão intensa.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-shock",
+    "name": "Surpresa do xerife",
+    "category": "Expressões",
+    "t": 26.5,
+    "frame": 796,
+    "description": "Olhos grandes e boca aberta.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-fixated",
+    "name": "Olhar fixo iluminado",
+    "category": "Expressões",
+    "t": 53.5,
+    "frame": 1606,
+    "description": "Pupilas quentes em olhos arregalados.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-squint",
+    "name": "Olhar semicerrado",
+    "category": "Expressões",
+    "t": 54,
+    "frame": 1621,
+    "description": "Pálpebras baixas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-dismay",
+    "name": "Desânimo do motorista",
+    "category": "Expressões",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Boca curvada e sobrancelhas elevadas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-sleep",
+    "name": "Olhos fechados",
+    "category": "Expressões",
+    "t": 34,
+    "frame": 1021,
+    "description": "Pálpebras fechadas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-talk",
+    "name": "Boca animada de fala",
+    "category": "Expressões",
+    "t": 43,
+    "frame": 1291,
+    "description": "Visema aberto e fechado.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-side-road",
+    "name": "Margem gramada de estrada",
+    "category": "Cenários",
+    "t": 0,
+    "frame": 1,
+    "description": "Cerca rural e estrada lateral.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-tree-road",
+    "name": "Estrada junto à árvore e placa",
+    "category": "Cenários",
+    "t": 14,
+    "frame": 421,
+    "description": "Árvore grande, asfalto e sinal luminoso.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-aerial",
+    "name": "Estrada rural em perspectiva aérea",
+    "category": "Cenários",
+    "t": 6,
+    "frame": 181,
+    "description": "Campos de cultivo e estrada reta.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-empty-road",
+    "name": "Rodovia rural vazia",
+    "category": "Cenários",
+    "t": 39.5,
+    "frame": 1186,
+    "description": "Asfalto, campos e horizonte.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-crash-site",
+    "name": "Área junto à árvore com carro",
+    "category": "Cenários",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Carro azul, árvore e acostamento.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-towing-site",
+    "name": "Ponto do reboque",
+    "category": "Cenários",
+    "t": 18,
+    "frame": 541,
+    "description": "Caminhão vermelho na margem.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-city",
+    "name": "Rua comercial",
+    "category": "Cenários",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Fachadas, asfalto e chaminé ao fundo.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-office-exterior",
+    "name": "Exterior do escritório do xerife",
+    "category": "Cenários",
+    "t": 22,
+    "frame": 661,
+    "description": "Rua com sinalização verde.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-garage",
+    "name": "Oficina com portão vermelho",
+    "category": "Cenários",
+    "t": 36.5,
+    "frame": 1096,
+    "description": "Portão, iluminação interna, carro e macaco.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-stump-road",
+    "name": "Estrada com toco de árvore",
+    "category": "Cenários",
+    "t": 40.5,
+    "frame": 1216,
+    "description": "Toco, sinal e acostamento.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-aerial-night",
+    "name": "Rodovia noturna aérea",
+    "category": "Cenários",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Carro de costas, estrada escura e campos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-fog-scene",
+    "name": "Estrada com neblina",
+    "category": "Cenários",
+    "t": 47.5,
+    "frame": 1426,
+    "description": "Horizonte escurecido e névoa.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "fog"
+  },
+  {
+    "id": "r-rain-scene",
+    "name": "Rodovia sob chuva",
+    "category": "Cenários",
+    "t": 58.5,
+    "frame": 1756,
+    "description": "Estrada e chuva noturnas.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "rain"
+  },
+  {
+    "id": "r-cabin",
+    "name": "Interior de veículo à noite",
+    "category": "Cenários",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Volante, painel e para-brisa.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-rain-cabin",
+    "name": "Cabine sob chuva",
+    "category": "Cenários",
+    "t": 50,
+    "frame": 1501,
+    "description": "Visão do motorista com chuva e luzes.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-day-cabin",
+    "name": "Cabine iluminada",
+    "category": "Cenários",
+    "t": 26,
+    "frame": 781,
+    "description": "Variação diurna do painel e para-brisa.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-sign-night",
+    "name": "Sinal luminoso ao entardecer",
+    "category": "Cenários",
+    "t": 16,
+    "frame": 481,
+    "description": "Seta de lâmpadas e ambiente escuro.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-storm-road",
+    "name": "Estrada em tempestade",
+    "category": "Cenários",
+    "t": 31,
+    "frame": 931,
+    "description": "Céu escuro e partículas de chuva.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-tree",
+    "name": "Árvore de copa larga",
+    "category": "Objetos",
+    "t": 2,
+    "frame": 61,
+    "description": "Tronco texturizado, galhos e folhas verdes.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-stump",
+    "name": "Toco com anéis de madeira",
+    "category": "Objetos",
+    "t": 41,
+    "frame": 1231,
+    "description": "Tronco baixo e superfície serrada.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-grass",
+    "name": "Grama alta",
+    "category": "Objetos",
+    "t": 4.5,
+    "frame": 136,
+    "description": "Folhas finas verdes e amarelas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-fence",
+    "name": "Cerca de arame rural",
+    "category": "Objetos",
+    "t": 0,
+    "frame": 1,
+    "description": "Postes escuros e fios horizontais.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-cloud",
+    "name": "Nuvem volumétrica estilizada",
+    "category": "Objetos",
+    "t": 6,
+    "frame": 181,
+    "description": "Silhueta branca e sombra azulada.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-wheel",
+    "name": "Pneu com roda metálica",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Pneu preto, aro e cubo.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-police",
+    "name": "Viatura branca e verde",
+    "category": "Objetos",
+    "t": 27.5,
+    "frame": 826,
+    "description": "SUV com faixa verde, estrela e giroflex.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-blue",
+    "name": "Automóvel azul",
+    "category": "Objetos",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Carro azul de janelas escuras.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-yellow",
+    "name": "Automóvel amarelo",
+    "category": "Objetos",
+    "t": 16,
+    "frame": 481,
+    "description": "Carro amarelo em vista lateral.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-towtruck",
+    "name": "Caminhão de reboque vermelho",
+    "category": "Objetos",
+    "t": 18,
+    "frame": 541,
+    "description": "Cabine vermelha, carroceria clara e braço.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-damaged",
+    "name": "Viatura amassada",
+    "category": "Objetos",
+    "t": 36,
+    "frame": 1081,
+    "description": "Capô e vidro com linhas de dano.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-rear",
+    "name": "Traseira da viatura",
+    "category": "Objetos",
+    "t": 23,
+    "frame": 691,
+    "description": "Vidro, luzes traseiras e faixa verde.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-counter",
+    "name": "Placa de dias sem acidente 7",
+    "category": "Objetos",
+    "t": 9.5,
+    "frame": 286,
+    "description": "Cabeçalho vermelho e numeral branco.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-counter0",
+    "name": "Placa de dias sem acidente 0",
+    "category": "Objetos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Variação do numeral após impacto.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-speed",
+    "name": "Radar educativo 15",
+    "category": "Objetos",
+    "t": 25,
+    "frame": 751,
+    "description": "Placa eletrônica escura de velocidade.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-fixation",
+    "name": "Placa Target Fixation",
+    "category": "Objetos",
+    "t": 45,
+    "frame": 1351,
+    "description": "Placa verde com texto amarelo-claro.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-sheriff-obj",
+    "name": "Placa Sheriff’s Office",
+    "category": "Objetos",
+    "t": 22,
+    "frame": 661,
+    "description": "Letreiro verde com letras douradas.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "sheriff"
+  },
+  {
+    "id": "r-towing",
+    "name": "Letreiro Tree Towing",
+    "category": "Objetos",
+    "t": 17.5,
+    "frame": 526,
+    "description": "Placa creme, letras vermelhas e verdes.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-arrow",
+    "name": "Seta luminosa curva",
+    "category": "Objetos",
+    "t": 14,
+    "frame": 421,
+    "description": "Seta vermelha com lâmpadas e aviso central.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-steering",
+    "name": "Volante preto",
+    "category": "Objetos",
+    "t": 55,
+    "frame": 1651,
+    "description": "Aro circular e raios centrais.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-dashboard",
+    "name": "Painel de automóvel",
+    "category": "Objetos",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Instrumentos, console e volante.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-lightbar",
+    "name": "Giroflex vermelho e azul",
+    "category": "Objetos",
+    "t": 37.5,
+    "frame": 1126,
+    "description": "Barra de iluminação no teto.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-headlight",
+    "name": "Farol retangular",
+    "category": "Objetos",
+    "t": 42.5,
+    "frame": 1276,
+    "description": "Lente clara e divisões.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-grille",
+    "name": "Grade frontal de SUV",
+    "category": "Objetos",
+    "t": 36.5,
+    "frame": 1096,
+    "description": "Grade escura com barras metálicas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-window",
+    "name": "Vidro de cabine",
+    "category": "Objetos",
+    "t": 26,
+    "frame": 781,
+    "description": "Moldura escura e reflexos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-wiper-obj",
+    "name": "Limpador de para-brisa",
+    "category": "Objetos",
+    "t": 51.5,
+    "frame": 1546,
+    "description": "Haste e palheta preta.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "wiper"
+  },
+  {
+    "id": "r-badge-obj",
+    "name": "Estrela na porta da viatura",
+    "category": "Objetos",
+    "t": 26,
+    "frame": 781,
+    "description": "Distintivo de cinco pontas.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "badge"
+  },
+  {
+    "id": "r-chair",
+    "name": "Cadeira dobrável verde",
+    "category": "Objetos",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Estrutura metálica cruzada e tecido verde.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-shovel",
+    "name": "Pá de jardinagem",
+    "category": "Objetos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Cabo de madeira e lâmina metálica.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-ladder",
+    "name": "Escada de apoio",
+    "category": "Objetos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Degraus e montantes cinza.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-hammer-obj",
+    "name": "Martelo",
+    "category": "Objetos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Cabo de madeira e cabeça metálica.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "hammer"
+  },
+  {
+    "id": "r-axe",
+    "name": "Machado",
+    "category": "Objetos",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Cabo longo e lâmina metálica.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-jack",
+    "name": "Macaco hidráulico vermelho",
+    "category": "Objetos",
+    "t": 36.5,
+    "frame": 1096,
+    "description": "Estrutura baixa e alavanca.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-rope",
+    "name": "Corda na árvore",
+    "category": "Objetos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Fibras marrons enroladas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-gravel",
+    "name": "Acostamento de cascalho",
+    "category": "Objetos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Pedras pequenas em tons cinzentos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-dirt",
+    "name": "Terra revolvida",
+    "category": "Objetos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Montículo de terra marrom.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-road-markings",
+    "name": "Faixas de rodovia",
+    "category": "Objetos",
+    "t": 2,
+    "frame": 61,
+    "description": "Linhas amarelas duplas e bordas brancas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-worklight",
+    "name": "Luminária da oficina",
+    "category": "Objetos",
+    "t": 36,
+    "frame": 1081,
+    "description": "Luz retangular quente.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-garage-door",
+    "name": "Portão de oficina",
+    "category": "Objetos",
+    "t": 36,
+    "frame": 1081,
+    "description": "Moldura vermelha e porta cinza.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-smoke",
+    "name": "Coluna de fumaça",
+    "category": "Objetos",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Fumaça cinzenta da chaminé.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-crop-field",
+    "name": "Campo cultivado",
+    "category": "Objetos",
+    "t": 6,
+    "frame": 181,
+    "description": "Linhas convergentes sobre solo amarelo.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-crack",
+    "name": "Rachaduras de asfalto",
+    "category": "Objetos",
+    "t": 30,
+    "frame": 901,
+    "description": "Linhas de fissura escuras.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-debris",
+    "name": "Fragmentos e pedras",
+    "category": "Objetos",
+    "t": 31,
+    "frame": 931,
+    "description": "Pedaços de solo e asfalto.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-bank-building",
+    "name": "Fachada comercial de tijolos",
+    "category": "Objetos",
+    "t": 23,
+    "frame": 691,
+    "description": "Edifício baixo, janelas alinhadas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-factory",
+    "name": "Prédio industrial e chaminé",
+    "category": "Objetos",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Volume cinza e chaminés.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-plant",
+    "name": "Plantar e mexer na terra",
+    "category": "Movimentos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Pose de alcance com pá e terra.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-walk",
+    "name": "Caminhar pela margem",
+    "category": "Movimentos",
+    "t": 19,
+    "frame": 571,
+    "description": "Ciclo de pernas e deslocamento.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-hammer-motion",
+    "name": "Martelar sinalização",
+    "category": "Movimentos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Braço oscilante com martelo.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "hammer"
+  },
+  {
+    "id": "r-climb",
+    "name": "Subir a escada",
+    "category": "Movimentos",
+    "t": 13,
+    "frame": 391,
+    "description": "Deslocamento vertical do operário.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-chair-fall",
+    "name": "Tombar da cadeira",
+    "category": "Movimentos",
+    "t": 35.5,
+    "frame": 1066,
+    "description": "Rotação do corpo e cadeira.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-chair-sit",
+    "name": "Descansar na cadeira",
+    "category": "Movimentos",
+    "t": 34.5,
+    "frame": 1036,
+    "description": "Postura de repouso aproximada.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-car-pass",
+    "name": "Carro atravessando a estrada",
+    "category": "Movimentos",
+    "t": 3,
+    "frame": 91,
+    "description": "Deslocamento horizontal.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-tow-arrive",
+    "name": "Chegada do caminhão",
+    "category": "Movimentos",
+    "t": 18,
+    "frame": 541,
+    "description": "Deslocamento do reboque.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-car-turn",
+    "name": "Curva da viatura",
+    "category": "Movimentos",
+    "t": 38.5,
+    "frame": 1156,
+    "description": "Translação e rotação do carro.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-car-bounce",
+    "name": "Salto e inclinação do carro",
+    "category": "Movimentos",
+    "t": 41.5,
+    "frame": 1246,
+    "description": "Movimento de rotação e elevação.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-wheel-roll",
+    "name": "Pneu rolando",
+    "category": "Movimentos",
+    "t": 4.5,
+    "frame": 136,
+    "description": "Rotação e translação da roda.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-chop",
+    "name": "Golpe de machado na árvore",
+    "category": "Movimentos",
+    "t": 32,
+    "frame": 961,
+    "description": "Movimento procedural do braço e ferramenta.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-fix-car",
+    "name": "Reparo da viatura",
+    "category": "Movimentos",
+    "t": 36.5,
+    "frame": 1096,
+    "description": "Gesto com ferramenta na oficina.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-steer",
+    "name": "Girar o volante",
+    "category": "Movimentos",
+    "t": 56.5,
+    "frame": 1696,
+    "description": "Rotação do volante.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-wiper-motion",
+    "name": "Limpador oscilante",
+    "category": "Movimentos",
+    "t": 51.5,
+    "frame": 1546,
+    "description": "Movimento angular da haste.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "wiper"
+  },
+  {
+    "id": "r-blink",
+    "name": "Piscar do xerife",
+    "category": "Movimentos",
+    "t": 54,
+    "frame": 1621,
+    "description": "Alternância de pálpebras.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-head-turn",
+    "name": "Inclinar cabeça",
+    "category": "Movimentos",
+    "t": 52.5,
+    "frame": 1576,
+    "description": "Rotação leve da cabeça.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-gesture",
+    "name": "Gesticular irritado",
+    "category": "Movimentos",
+    "t": 30,
+    "frame": 901,
+    "description": "Movimento de braço e expressão.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-counter-flip",
+    "name": "Mudança do contador",
+    "category": "Movimentos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Alternância dos números 7 e 0.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-rain-fx",
+    "name": "Chuva em movimento",
+    "category": "Câmera e luz",
+    "t": 50,
+    "frame": 1501,
+    "description": "Traços diagonais animados.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "rain"
+  },
+  {
+    "id": "r-fog-fx",
+    "name": "Neblina de estrada",
+    "category": "Câmera e luz",
+    "t": 47,
+    "frame": 1411,
+    "description": "Camadas translúcidas no horizonte.",
+    "collection": "Estradas e Veículos",
+    "assetKey": "fog"
+  },
+  {
+    "id": "r-headlights",
+    "name": "Feixe de faróis",
+    "category": "Câmera e luz",
+    "t": 48,
+    "frame": 1441,
+    "description": "Cone luminoso sobre o asfalto.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-taillights",
+    "name": "Brilho de lanternas traseiras",
+    "category": "Câmera e luz",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Halos vermelhos.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-flashing",
+    "name": "Lâmpadas piscantes da seta",
+    "category": "Câmera e luz",
+    "t": 14,
+    "frame": 421,
+    "description": "Luzes alternadas em percurso curvo.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-dust",
+    "name": "Nuvem de poeira",
+    "category": "Câmera e luz",
+    "t": 3.5,
+    "frame": 106,
+    "description": "Partículas de poeira expansivas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-lightning",
+    "name": "Relâmpago estilizado",
+    "category": "Câmera e luz",
+    "t": 31,
+    "frame": 931,
+    "description": "Traço luminoso com opacidade variável.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-particles",
+    "name": "Fragmentos no ar",
+    "category": "Câmera e luz",
+    "t": 32.5,
+    "frame": 976,
+    "description": "Partículas escuras animadas.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-zoom-out",
+    "name": "Afastamento aéreo",
+    "category": "Câmera e luz",
+    "t": 6,
+    "frame": 181,
+    "description": "Zoom sobre a rodovia.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-driver-close",
+    "name": "Close do rosto do motorista",
+    "category": "Câmera e luz",
+    "t": 53,
+    "frame": 1591,
+    "description": "Composição aproximada de cabine e rosto.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-vignette",
+    "name": "Transição circular escura",
+    "category": "Câmera e luz",
+    "t": 43.5,
+    "frame": 1306,
+    "description": "Máscara de vinheta.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-pan",
+    "name": "Deslocamento de câmera lateral",
+    "category": "Câmera e luz",
+    "t": 10,
+    "frame": 301,
+    "description": "Panorama sobre árvore e estrada.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-sun-rays",
+    "name": "Raios de luz no céu",
+    "category": "Câmera e luz",
+    "t": 33,
+    "frame": 991,
+    "description": "Feixes radiais estilizados.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-glare",
+    "name": "Halo quente de sinal",
+    "category": "Câmera e luz",
+    "t": 50.5,
+    "frame": 1516,
+    "description": "Halo de luz sobre a placa.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "r-shadow",
+    "name": "Sombra alongada da árvore",
+    "category": "Câmera e luz",
+    "t": 2.5,
+    "frame": 76,
+    "description": "Projeção escura sobre o asfalto.",
+    "collection": "Estradas e Veículos"
+  },
+  {
+    "id": "m-chef",
+    "name": "Cozinheiro de bordo",
+    "category": "Personagens",
+    "t": 0,
+    "frame": 1,
+    "description": "Toque alto branco, avental e lenço vermelho.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-captain",
+    "name": "Capitão de azul",
+    "category": "Personagens",
+    "t": 6.5,
+    "frame": 196,
+    "description": "Bicorne azul com distintivo, bigode e botões dourados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pirate",
+    "name": "Capitão pirata de vermelho",
+    "category": "Personagens",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Casaco vermelho, frisos dourados e chapéu de pluma branca.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-orange",
+    "name": "Pirata de bandana azul",
+    "category": "Personagens",
+    "t": 23,
+    "frame": 691,
+    "description": "Bandana azul pontilhada, túnica laranja e cinto.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-black",
+    "name": "Pirata de cabelo escuro",
+    "category": "Personagens",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Cabelo preto e roupa escura.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-feather",
+    "name": "Pirata com pena verde",
+    "category": "Personagens",
+    "t": 25,
+    "frame": 751,
+    "description": "Chapéu marrom de pena verde e traje castanho.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-redband",
+    "name": "Marinheiro de bandana vermelha",
+    "category": "Personagens",
+    "t": 30,
+    "frame": 901,
+    "description": "Roupa verde-azulada e bandana vermelha.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-yellow",
+    "name": "Marinheiro de amarelo",
+    "category": "Personagens",
+    "t": 31.5,
+    "frame": 946,
+    "description": "Chapéu amarelo e túnica ocre.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-chef",
+    "name": "Toque branco de cozinheiro",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Coroa volumosa e pregas verticais.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-chef-tilt",
+    "name": "Toque inclinado pelo vento",
+    "category": "Partes e roupas",
+    "t": 15,
+    "frame": 451,
+    "description": "Variação inclinada do chapéu.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-captain",
+    "name": "Bicorne azul com distintivo",
+    "category": "Partes e roupas",
+    "t": 7,
+    "frame": 211,
+    "description": "Chapéu com borda dourada e roseta vermelha.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-pirate",
+    "name": "Chapéu pirata com pluma",
+    "category": "Partes e roupas",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Chapéu escuro ornamentado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-bandana-blue",
+    "name": "Bandana azul estampada",
+    "category": "Partes e roupas",
+    "t": 23,
+    "frame": 691,
+    "description": "Tecido azul com pontos claros.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-bandana-red",
+    "name": "Bandana vermelha estampada",
+    "category": "Partes e roupas",
+    "t": 30,
+    "frame": 901,
+    "description": "Tecido vermelho e nó lateral.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-feather",
+    "name": "Chapéu marrom com pena",
+    "category": "Partes e roupas",
+    "t": 25,
+    "frame": 751,
+    "description": "Pena verde vertical.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-yellow",
+    "name": "Chapéu amarelo",
+    "category": "Partes e roupas",
+    "t": 31.5,
+    "frame": 946,
+    "description": "Aba curta e copa arredondada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hat-black",
+    "name": "Cabelo preto de pirata",
+    "category": "Partes e roupas",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Silhueta escura curva.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-chef",
+    "name": "Avental e uniforme branco",
+    "category": "Partes e roupas",
+    "t": 11,
+    "frame": 331,
+    "description": "Avental frontal, bolso e lenço.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-captain",
+    "name": "Uniforme naval azul",
+    "category": "Partes e roupas",
+    "t": 7,
+    "frame": 211,
+    "description": "Fileiras de botões e acabamento vermelho.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-pirate",
+    "name": "Casaco vermelho com ouro",
+    "category": "Partes e roupas",
+    "t": 25,
+    "frame": 751,
+    "description": "Bordas douradas, cinto e botões.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-orange",
+    "name": "Túnica laranja",
+    "category": "Partes e roupas",
+    "t": 23,
+    "frame": 691,
+    "description": "Roupa laranja com cinto.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-black",
+    "name": "Traje escuro",
+    "category": "Partes e roupas",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Túnica escura.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-brown",
+    "name": "Traje castanho",
+    "category": "Partes e roupas",
+    "t": 25,
+    "frame": 751,
+    "description": "Roupa marrom de tripulante.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-teal",
+    "name": "Camisa verde-azulada",
+    "category": "Partes e roupas",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Roupa verde-azulada de marinheiro.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wear-yellow",
+    "name": "Túnica amarela",
+    "category": "Partes e roupas",
+    "t": 31.5,
+    "frame": 946,
+    "description": "Traje amarelo.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-head",
+    "name": "Cabeça branca circular",
+    "category": "Partes e roupas",
+    "t": 11,
+    "frame": 331,
+    "description": "Contorno escuro e sombreamento suave.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-mustache",
+    "name": "Bigode do capitão",
+    "category": "Partes e roupas",
+    "t": 13.5,
+    "frame": 406,
+    "description": "Bigode castanho curvo.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hand",
+    "name": "Mãos esféricas escuras",
+    "category": "Partes e roupas",
+    "t": 0,
+    "frame": 1,
+    "description": "Mãos simples com volume.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-limbs",
+    "name": "Membros finos e flexíveis",
+    "category": "Partes e roupas",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Braços e pernas com extremidades simples.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-feather-white",
+    "name": "Pluma branca ornamental",
+    "category": "Partes e roupas",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Pena curva de chapéu.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-feather-green",
+    "name": "Pena verde ornamental",
+    "category": "Partes e roupas",
+    "t": 25,
+    "frame": 751,
+    "description": "Pena verde com nervura.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-badge",
+    "name": "Distintivo circular naval",
+    "category": "Partes e roupas",
+    "t": 10.5,
+    "frame": 316,
+    "description": "Roseta vermelha com centro claro.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-calm",
+    "name": "Calma concentrada",
+    "category": "Expressões",
+    "t": 0,
+    "frame": 1,
+    "description": "Sobrancelhas horizontais e olhos pontuais.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-closed",
+    "name": "Olhos fechados",
+    "category": "Expressões",
+    "t": 15,
+    "frame": 451,
+    "description": "Expressão tranquila de olhos fechados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-grin",
+    "name": "Sorriso aberto",
+    "category": "Expressões",
+    "t": 23,
+    "frame": 691,
+    "description": "Olhos curvos e boca aberta.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-teeth",
+    "name": "Sorriso com dentes",
+    "category": "Expressões",
+    "t": 5,
+    "frame": 151,
+    "description": "Dentes em grade e olhos curvos.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-panic",
+    "name": "Pânico",
+    "category": "Expressões",
+    "t": 38.5,
+    "frame": 1156,
+    "description": "Olhos arregalados e boca ampla.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-shock",
+    "name": "Surpresa",
+    "category": "Expressões",
+    "t": 13.5,
+    "frame": 406,
+    "description": "Olhos abertos e boca arredondada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-angry",
+    "name": "Irritação",
+    "category": "Expressões",
+    "t": 8,
+    "frame": 241,
+    "description": "Sobrancelhas inclinadas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-smirk",
+    "name": "Sorriso de confiança",
+    "category": "Expressões",
+    "t": 14,
+    "frame": 421,
+    "description": "Boca assimétrica.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-talk",
+    "name": "Fala animada",
+    "category": "Expressões",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Abertura de boca procedural.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-worried",
+    "name": "Preocupação",
+    "category": "Expressões",
+    "t": 30,
+    "frame": 901,
+    "description": "Sobrancelhas tensas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-laugh",
+    "name": "Risada",
+    "category": "Expressões",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Olhos fechados e boca aberta.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-merchant",
+    "name": "Navio mercante de velas listradas",
+    "category": "Objetos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Casco vermelho e branco, mastros e velas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pirate-ship",
+    "name": "Navio pirata de velas laranja",
+    "category": "Objetos",
+    "t": 3,
+    "frame": 91,
+    "description": "Casco escuro e velas ornamentadas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hull",
+    "name": "Casco vermelho e branco",
+    "category": "Objetos",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Tábuas, friso branco e escotilhas douradas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-black-hull",
+    "name": "Casco pirata escuro",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Casco escuro com frisos dourados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-mast",
+    "name": "Mastro de madeira",
+    "category": "Objetos",
+    "t": 0,
+    "frame": 1,
+    "description": "Mastro vertical com cintas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-sail-striped",
+    "name": "Vela branca e vermelha",
+    "category": "Objetos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Vela quadrada listrada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-sail-orange",
+    "name": "Vela laranja pirata",
+    "category": "Objetos",
+    "t": 3.5,
+    "frame": 106,
+    "description": "Vela laranja marcada e emblema.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-triangle-sail",
+    "name": "Vela triangular de proa",
+    "category": "Objetos",
+    "t": 59,
+    "frame": 1771,
+    "description": "Vela triangular clara e vermelha.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pennant",
+    "name": "Flâmula de mastro",
+    "category": "Objetos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Bandeira curta vermelha.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-yard",
+    "name": "Verga horizontal",
+    "category": "Objetos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Barra horizontal de madeira e cordas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-rigging",
+    "name": "Cordame de sustentação",
+    "category": "Objetos",
+    "t": 37,
+    "frame": 1111,
+    "description": "Conjunto de cordas diagonais.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-ladder",
+    "name": "Escada de corda",
+    "category": "Objetos",
+    "t": 37,
+    "frame": 1111,
+    "description": "Degraus e cordas verticais.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-rope-coil",
+    "name": "Corda enrolada",
+    "category": "Objetos",
+    "t": 31,
+    "frame": 931,
+    "description": "Espiral de corda sobre o convés.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-rail",
+    "name": "Guarda-corpo verde-azulado",
+    "category": "Objetos",
+    "t": 20.5,
+    "frame": 616,
+    "description": "Painéis e travessas de madeira.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-deck-planks",
+    "name": "Tábuas do convés",
+    "category": "Objetos",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Piso de madeira segmentado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wheel",
+    "name": "Timão de madeira",
+    "category": "Objetos",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Roda com oito raios e cubo central.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-porthole",
+    "name": "Escotilha redonda dourada",
+    "category": "Objetos",
+    "t": 43,
+    "frame": 1291,
+    "description": "Aro dourado com rebites e vidro azul.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-ladder-hatch",
+    "name": "Escotilha e degraus",
+    "category": "Objetos",
+    "t": 32,
+    "frame": 961,
+    "description": "Abertura de convés com degraus.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-lifebuoy",
+    "name": "Boia circular listrada",
+    "category": "Objetos",
+    "t": 31,
+    "frame": 931,
+    "description": "Anel vermelho e branco.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-lantern",
+    "name": "Lanterna marítima",
+    "category": "Objetos",
+    "t": 30,
+    "frame": 901,
+    "description": "Lanterna metálica de luz quente.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pot-oil",
+    "name": "Caldeirão de óleo inclinado",
+    "category": "Objetos",
+    "t": 0,
+    "frame": 1,
+    "description": "Recipiente cobre e líquido amarelo-verde.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pot-soup",
+    "name": "Panela de cobre com caldo",
+    "category": "Objetos",
+    "t": 43.5,
+    "frame": 1306,
+    "description": "Recipiente redondo com caldo.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pot-side",
+    "name": "Panela de alças laterais",
+    "category": "Objetos",
+    "t": 44,
+    "frame": 1321,
+    "description": "Variante do recipiente de cozinha.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-bowl",
+    "name": "Tigela de caldo dourado",
+    "category": "Objetos",
+    "t": 50,
+    "frame": 1501,
+    "description": "Tigela clara, líquido dourado e manchas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-bowl-ripple",
+    "name": "Tigela com ondulações",
+    "category": "Objetos",
+    "t": 51.5,
+    "frame": 1546,
+    "description": "Anéis animados na superfície.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-oil-can",
+    "name": "Lata de óleo STORM OIL",
+    "category": "Objetos",
+    "t": 47,
+    "frame": 1411,
+    "description": "Recipiente retangular com rótulo vermelho.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-kettle",
+    "name": "Chaleira de cobre",
+    "category": "Objetos",
+    "t": 43,
+    "frame": 1291,
+    "description": "Chaleira com alça e bico.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-ladle",
+    "name": "Colher longa de cozinha",
+    "category": "Objetos",
+    "t": 43.5,
+    "frame": 1306,
+    "description": "Utensílio com cabo longo.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-counter",
+    "name": "Balcão de cozinha de bordo",
+    "category": "Objetos",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Armários em madeira e puxadores.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-crate",
+    "name": "Caixote de madeira",
+    "category": "Objetos",
+    "t": 30,
+    "frame": 901,
+    "description": "Caixa com painéis em perspectiva.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-blue-chest",
+    "name": "Baú azul",
+    "category": "Objetos",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Baú azul com bordas marrons.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-barrel",
+    "name": "Barril de madeira",
+    "category": "Objetos",
+    "t": 30,
+    "frame": 901,
+    "description": "Barril com cintas e tábuas curvas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-sack",
+    "name": "Saco amarelo de suprimentos",
+    "category": "Objetos",
+    "t": 30.5,
+    "frame": 916,
+    "description": "Saco de tecido amarrado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-cup",
+    "name": "Caneca de tripulante",
+    "category": "Objetos",
+    "t": 23,
+    "frame": 691,
+    "description": "Caneca cinza de alça.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-cannonballs",
+    "name": "Bolas escuras empilhadas",
+    "category": "Objetos",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Esferas escuras em conjunto.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-cannon",
+    "name": "Canhão de bordo estilizado",
+    "category": "Objetos",
+    "t": 25.5,
+    "frame": 766,
+    "description": "Interpretação do objeto de bordo, detalhes parcialmente oclusos.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-hook",
+    "name": "Gancho de corda",
+    "category": "Objetos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Gancho curvo em cabo.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-anchor",
+    "name": "Âncora decorativa",
+    "category": "Objetos",
+    "t": 19.5,
+    "frame": 586,
+    "description": "Variante marítima interpretativa; geometria inferida.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-skull",
+    "name": "Emblema de caveira",
+    "category": "Objetos",
+    "t": 3.5,
+    "frame": 106,
+    "description": "Símbolo claro com ossos cruzados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-figurehead",
+    "name": "Ornamento de proa animal",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Cabeça animal estilizada com olhos verdes.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-cloud",
+    "name": "Nuvem diurna",
+    "category": "Objetos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Volumes claros arredondados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-storm-cloud",
+    "name": "Nuvens de tempestade",
+    "category": "Objetos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Volumes azul-escuros.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-foam",
+    "name": "Espuma marítima",
+    "category": "Objetos",
+    "t": 2,
+    "frame": 61,
+    "description": "Manchas e respingos claros.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-oil-patch",
+    "name": "Mancha dourada na água",
+    "category": "Objetos",
+    "t": 35.5,
+    "frame": 1066,
+    "description": "Área de óleo representada visualmente.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-water-drop",
+    "name": "Gota de água",
+    "category": "Objetos",
+    "t": 2,
+    "frame": 61,
+    "description": "Forma vetorial de gota; interpretação de respingos.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-island",
+    "name": "Ilha rochosa distante",
+    "category": "Objetos",
+    "t": 12,
+    "frame": 361,
+    "description": "Silhueta de ilha e vegetação.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-cabin-wall",
+    "name": "Parede de cabine com janela",
+    "category": "Objetos",
+    "t": 43,
+    "frame": 1291,
+    "description": "Tábuas e escotilha.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-bench",
+    "name": "Banco de madeira",
+    "category": "Objetos",
+    "t": 23,
+    "frame": 691,
+    "description": "Estrutura de madeira no convés.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-gold-trim",
+    "name": "Friso dourado do casco",
+    "category": "Objetos",
+    "t": 4,
+    "frame": 121,
+    "description": "Ornamento curvo de embarcação.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-blue-sea",
+    "name": "Mar azul em dia claro",
+    "category": "Cenários",
+    "t": 2.5,
+    "frame": 76,
+    "description": "Horizonte, nuvens e reflexos.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-storm-sea",
+    "name": "Alto-mar em tempestade",
+    "category": "Cenários",
+    "t": 27.5,
+    "frame": 826,
+    "description": "Água azul escura, nuvens e chuva.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-merchant-side",
+    "name": "Vista lateral do mercante",
+    "category": "Cenários",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Casco próximo, mastro e cordas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pirate-front",
+    "name": "Vista do navio pirata",
+    "category": "Cenários",
+    "t": 3.5,
+    "frame": 106,
+    "description": "Velas laranja e ornamento de proa.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-deck-day",
+    "name": "Convés em luz diurna",
+    "category": "Cenários",
+    "t": 7,
+    "frame": 211,
+    "description": "Tábuas em perspectiva, guarda-corpo e cordame.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-night-deck",
+    "name": "Convés durante tempestade",
+    "category": "Cenários",
+    "t": 31,
+    "frame": 931,
+    "description": "Convés em luz azul e chuva.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-helm",
+    "name": "Convés com timão",
+    "category": "Cenários",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Timão, mastros e lanternas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-storm-stern",
+    "name": "Popa em tempestade",
+    "category": "Cenários",
+    "t": 30,
+    "frame": 901,
+    "description": "Timão e lanternas em céu escuro.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-galley",
+    "name": "Cozinha de bordo",
+    "category": "Cenários",
+    "t": 44,
+    "frame": 1321,
+    "description": "Parede de madeira, armários e luz quente.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-galley-overhead",
+    "name": "Mesa vista de cima",
+    "category": "Cenários",
+    "t": 50,
+    "frame": 1501,
+    "description": "Madeira e tigela dourada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-giant-wave",
+    "name": "Onda gigante no mar",
+    "category": "Cenários",
+    "t": 41,
+    "frame": 1231,
+    "description": "Onda volumosa em luz azul.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wave-rise",
+    "name": "Onda curvando sobre navios",
+    "category": "Cenários",
+    "t": 61,
+    "frame": 1831,
+    "description": "Crista alta estilizada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-wave-side",
+    "name": "Navio sobre onda",
+    "category": "Cenários",
+    "t": 59,
+    "frame": 1771,
+    "description": "Navio em perspectiva lateral e mar agitado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-night-ships",
+    "name": "Dois navios distantes",
+    "category": "Cenários",
+    "t": 40,
+    "frame": 1201,
+    "description": "Embarcações sob chuva e luz azul.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pirate-swing",
+    "name": "Navio pirata com corda suspensa",
+    "category": "Cenários",
+    "t": 38,
+    "frame": 1141,
+    "description": "Convés escuro e tripulante pendurado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-oil-wake",
+    "name": "Rastro dourado no mar",
+    "category": "Cenários",
+    "t": 35.5,
+    "frame": 1066,
+    "description": "Rastro alongado atrás do navio.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-island-horizon",
+    "name": "Horizonte com ilha",
+    "category": "Cenários",
+    "t": 12,
+    "frame": 361,
+    "description": "Mar com ilha distante.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-ship-overhead",
+    "name": "Navio visto de cima",
+    "category": "Cenários",
+    "t": 35,
+    "frame": 1051,
+    "description": "Composição esquemática de convés.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pirate-deck",
+    "name": "Convés pirata",
+    "category": "Cenários",
+    "t": 24.5,
+    "frame": 736,
+    "description": "Guarda-corpo vermelho e objetos de bordo.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-rail-close",
+    "name": "Guarda-corpo em primeiro plano",
+    "category": "Cenários",
+    "t": 20,
+    "frame": 601,
+    "description": "Perspectiva próxima do convés.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "redrawn_svg"
+  },
+  {
+    "id": "m-pour-oil",
+    "name": "Derramar óleo pela lateral",
+    "category": "Movimentos",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Inclinação da panela e fluxo animado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-grab-collar",
+    "name": "Capitão agarrando o colarinho",
+    "category": "Movimentos",
+    "t": 7,
+    "frame": 211,
+    "description": "Aproximação do braço, pose procedural.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-point-storm",
+    "name": "Apontar para o horizonte",
+    "category": "Movimentos",
+    "t": 11.5,
+    "frame": 346,
+    "description": "Gesto de braço e reação.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-laugh-crew",
+    "name": "Tripulação rindo",
+    "category": "Movimentos",
+    "t": 23.5,
+    "frame": 706,
+    "description": "Movimento corporal e expressões.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-steer",
+    "name": "Girar timão",
+    "category": "Movimentos",
+    "t": 22,
+    "frame": 661,
+    "description": "Rotação procedural da roda.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-brace-rail",
+    "name": "Segurar-se no convés",
+    "category": "Movimentos",
+    "t": 31.5,
+    "frame": 946,
+    "description": "Pose com braços abertos e balanço.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-ship-rock",
+    "name": "Navio balançando",
+    "category": "Movimentos",
+    "t": 28.5,
+    "frame": 856,
+    "description": "Inclinação e deslocamento vertical.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-wave-crash",
+    "name": "Onda e respingos",
+    "category": "Movimentos",
+    "t": 63,
+    "frame": 1891,
+    "description": "Partículas e crista animadas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-swing-rope",
+    "name": "Balançar em corda",
+    "category": "Movimentos",
+    "t": 38.5,
+    "frame": 1156,
+    "description": "Rotação pendular aproximada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-cook-stir",
+    "name": "Mexer panela na cozinha",
+    "category": "Movimentos",
+    "t": 43.5,
+    "frame": 1306,
+    "description": "Movimento de braço e colher.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-show-can",
+    "name": "Mostrar lata de óleo",
+    "category": "Movimentos",
+    "t": 46.5,
+    "frame": 1396,
+    "description": "Elevação procedural do recipiente.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-walk-deck",
+    "name": "Caminhar pelo convés",
+    "category": "Movimentos",
+    "t": 30,
+    "frame": 901,
+    "description": "Ciclo de pernas e deslocamento.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-look-horizon",
+    "name": "Olhar para o horizonte",
+    "category": "Movimentos",
+    "t": 13,
+    "frame": 391,
+    "description": "Inclinação suave da cabeça.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-talk-captain",
+    "name": "Capitão falando",
+    "category": "Movimentos",
+    "t": 15.5,
+    "frame": 466,
+    "description": "Boca animada e gesto.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-oil-ripples",
+    "name": "Ondulações no caldo",
+    "category": "Movimentos",
+    "t": 51.5,
+    "frame": 1546,
+    "description": "Anéis concêntricos animados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-sail-flutter",
+    "name": "Vela e flâmula ao vento",
+    "category": "Movimentos",
+    "t": 12.5,
+    "frame": 376,
+    "description": "Rotação procedural do tecido.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-rain-fall",
+    "name": "Chuva diagonal",
+    "category": "Movimentos",
+    "t": 27.5,
+    "frame": 826,
+    "description": "Partículas de chuva contínuas.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-oil-splash",
+    "name": "Respingos sobre o mar",
+    "category": "Movimentos",
+    "t": 2,
+    "frame": 61,
+    "description": "Partículas e expansão circular.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-ship-glide",
+    "name": "Navio deslizando no mar",
+    "category": "Movimentos",
+    "t": 60,
+    "frame": 1801,
+    "description": "Deslocamento lateral aproximado.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-close-pot",
+    "name": "Close no caldeirão",
+    "category": "Câmera e luz",
+    "t": 0.5,
+    "frame": 16,
+    "description": "Aproximação de objeto.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-push-ship",
+    "name": "Aproximação dos navios",
+    "category": "Câmera e luz",
+    "t": 3,
+    "frame": 91,
+    "description": "Zoom sobre embarcações.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-pull-deck",
+    "name": "Afastamento do convés",
+    "category": "Câmera e luz",
+    "t": 21.5,
+    "frame": 646,
+    "description": "Zoom reverso.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-overhead",
+    "name": "Câmera aérea",
+    "category": "Câmera e luz",
+    "t": 35.5,
+    "frame": 1066,
+    "description": "Composição de cima.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-low-angle",
+    "name": "Câmera junto ao casco",
+    "category": "Câmera e luz",
+    "t": 1.5,
+    "frame": 46,
+    "description": "Enquadramento inferior.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-storm-blue",
+    "name": "Luz azul de tempestade",
+    "category": "Câmera e luz",
+    "t": 32,
+    "frame": 961,
+    "description": "Tonalidade azul intensa.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-galley-warm",
+    "name": "Luz quente da cozinha",
+    "category": "Câmera e luz",
+    "t": 44.5,
+    "frame": 1336,
+    "description": "Iluminação dourada.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-light-rays",
+    "name": "Feixes de luz na tempestade",
+    "category": "Câmera e luz",
+    "t": 60,
+    "frame": 1801,
+    "description": "Raios diagonais.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-lantern-glow",
+    "name": "Halo de lanterna",
+    "category": "Câmera e luz",
+    "t": 40,
+    "frame": 1201,
+    "description": "Brilho radial quente.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-foam-spray",
+    "name": "Espuma e partículas",
+    "category": "Câmera e luz",
+    "t": 2,
+    "frame": 61,
+    "description": "Reflexos e respingos.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-wake-glow",
+    "name": "Rastro luminoso dourado",
+    "category": "Câmera e luz",
+    "t": 54,
+    "frame": 1621,
+    "description": "Brilho ao longo do rastro.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-dissolve",
+    "name": "Dissolução entre cozinha e mar",
+    "category": "Câmera e luz",
+    "t": 52.5,
+    "frame": 1576,
+    "description": "Transição de opacidade.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-pan-deck",
+    "name": "Panorâmica do convés",
+    "category": "Câmera e luz",
+    "t": 20.5,
+    "frame": 616,
+    "description": "Deslocamento lateral.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "interpretive",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-subtitle",
+    "name": "Legenda branca com contorno",
+    "category": "Câmera e luz",
+    "t": 24,
+    "frame": 721,
+    "description": "Estilo de texto inferior.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  },
+  {
+    "id": "m-smoke-burst",
+    "name": "Nuvem de impacto cartunesca",
+    "category": "Câmera e luz",
+    "t": 63.5,
+    "frame": 1906,
+    "description": "Fumaça e volumes coloridos animados.",
+    "collection": "Aventuras Marítimas",
+    "referenceStatus": "observed_sample",
+    "implementationStatus": "procedural_approximation"
+  }
+]

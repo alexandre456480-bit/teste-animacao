@@ -1,0 +1,3 @@
+# Aventuras Marítimas — V6
+
+594 registros cumulativos, 146 novos SVGs. Vídeo 576×1024, 30 fps, 1937 frames decodificados e diferenças computadas, 130 amostras revisadas visualmente. Não foi realizada inspeção semântica de todos os frames. Timestamps aproximados, variantes interpretativas identificadas no catálogo. Sem imagens rasterizadas, captura de movimento ou modelos 3D reais. Abra atlas.html diretamente no navegador. O módulo engine.mjs inclui os motores anteriores e exporta os componentes marítimos. Validação local: 2376 renderizações, 594 SVGs XML válidos; galeria Chromium carregou 594 itens, filtro 146, busca e modal funcionando.
