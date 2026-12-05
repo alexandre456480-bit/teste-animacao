@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Que Rolê é Esse? — Laboratório cinematográfico</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141820;color:#f5f3eb;font:15px/1.5 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:30px 20px 60px}a{color:#c8e5a0}h1{font-size:clamp(28px,5vw,52px);line-height:1.05;letter-spacing:-.04em;margin:8px 0}p{color:#b8c1cc}small{color:#b8c1cc}.layout{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:24px;align-items:start}.stage{background:#232b37;border-radius:18px;overflow:hidden;border:1px solid #3c4856}.stage svg{display:block;width:100%;aspect-ratio:9/16}.controls{border:1px solid #39434e;border-radius:16px;padding:20px;background:#202631;display:grid;gap:14px}label{display:grid;gap:6px;font-weight:600}select,button,input{font:inherit}select,button{color:inherit;background:#303b48;border:1px solid #526070;border-radius:8px;padding:9px}button{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #c8e5a0;outline-offset:3px}input[type=range]{width:100%;accent-color:#c8e5a0}.buttons{display:flex;flex-wrap:wrap;gap:8px}.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.swatches span{height:28px;border-radius:6px;border:1px solid #ffffff25}.tag{color:#c8e5a0;font-size:12px;letter-spacing:.12em;text-transform:uppercase}#error{color:#ffb3a5}@media(max-width:660px){.layout{grid-template-columns:1fr}.stage{width:min(100%,340px);margin:auto}}
+</style></head><body><main>
+<a href="atlas.html">← Biblioteca V6</a><p class="tag">Que Rolê é Esse? / Cinematic Lab 1.0</p>
+<h1>Movimento com intenção.</h1><p>Experimente os helpers de animação, câmera, cor e transição em uma cena original de demonstração. Não é um editor de vídeo nem exportador de MP4.</p>
+<div class="layout"><div class="stage"><svg id="stage" viewBox="0 0 360 640" role="img" aria-label="Cena animada de demonstração com stickman"></svg></div>
+<section class="controls"><label>Modo<select id="mode"><option value="motion">Atuação e movimento</option><option value="camera">Câmera e parallax</option><option value="color">Roteiro cromático</option><option value="transition">Transições</option></select></label>
+<label>Preset<select id="preset"></select></label><label>Progresso <output id="value">0%</output><input id="time" type="range" min="0" max="1000" value="0"></label>
+<div class="buttons"><button id="play">Reproduzir</button><button id="reset">Reiniciar</button></div><div class="swatches" id="swatches" aria-hidden="true"></div>
+<small id="note"></small><small>O tempo é normalizado em 0–1. A mesma amostra pode ser usada em uma timeline por frames. O preview começa pausado.</small><div id="error" role="alert"></div>
+<a href="docs/motion-design.md">Guia de movimento</a><a href="docs/camera-direction.md">Guia de câmera</a><a href="docs/transition-system.md">Guia de transições</a></section></div>
+</main><script type="module">
+import {motion,camera,project,transition,paletteBetween,PALETTES,SHOTS} from "./library/cinematic/direction.mjs";
+const $=id=>document.getElementById(id),stage=$("stage");
+const options={motion:["linear","ease","anticipate","bounce","impact","followThrough","reveal"],camera:Object.keys(SHOTS),color:Object.keys(PALETTES),transition:["cut","dissolve","slide","wipe"]};
+const notes={motion:"A pose usa deslocamento, rotação, escala e movimento secundário de um acessório.",camera:"Camadas com profundidades diferentes. Os presets são escalas; ângulos reais exigem composição própria.",color:"Transição de comfort para a paleta selecionada. O personagem mantém suas cores.",transition:"Duas composições opacas; máscaras e deslocamentos usam os parâmetros do helper."};
+let playing=false,progress=0,last=0;
+function scene(p,cam,palette,variant=0){
+ const back=project({x:180,y:320},cam,{depth:.25}),mid=project({x:180,y:320},cam,{depth:1}),front=project({x:180,y:320},cam,{depth:1.25});
+ const group=(v,body)=>'<g transform="translate('+v.x+' '+v.y+') scale('+v.scale+') translate(-180 -320)">'+body+'</g>';
+ const [dark,base,accent,light]=palette;
+ const sky='<rect x="-300" y="-500" width="960" height="1600" fill="'+base+'"/><circle cx="265" cy="135" r="53" fill="'+light+'" opacity=".9"/><path d="M-300 375 L35 205 125 350 220 230 660 410 V950 H-300Z" fill="'+dark+'" opacity=".65"/>';
+ const ground='<path d="M-300 427 Q180 350 660 430 V1200 H-300Z" fill="'+dark+'"/><path d="M-300 499 Q180 385 660 520" stroke="'+accent+'" stroke-width="2" opacity=".5" fill="none"/><ellipse cx="140" cy="465" rx="46" ry="12" fill="#111827" opacity=".45"/>';
+ const actor='<g transform="translate('+(140+p.x)+' '+(455+p.y)+') rotate('+p.rotation+') scale('+p.scaleX+' '+p.scaleY+')"><path d="M-12 -45 L-24 -4 M12 -45 L24 -4 M-19 -92 L-37 -60 M19 -92 L36 -70" fill="none" stroke="#262630" stroke-width="7" stroke-linecap="round"/><ellipse cx="-25" cy="-2" rx="11" ry="5" fill="#262630"/><ellipse cx="25" cy="-2" rx="11" ry="5" fill="#262630"/><rect x="-24" y="-108" width="48" height="67" rx="15" fill="#54a9bd" stroke="#262630" stroke-width="3"/><circle cy="-143" r="39" fill="#fff9ed" stroke="#262630" stroke-width="3"/><path d="M-34 -129 Q0 -108 34 -129 Q24 -104 0 -104 Q-24 -104 -34 -129Z" fill="#dedce0"/><circle cx="-12" cy="-146" r="3.5" fill="#262630"/><circle cx="13" cy="-146" r="3.5" fill="#262630"/><path d="M-7 -129 Q0 -125 7 -129" stroke="#262630" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(17 -96) rotate('+p.secondary+')"><path d="M0 0 L31 12 19 25Z" fill="#f3bf65" stroke="#262630" stroke-width="2"/></g></g>';
+ const object='<g transform="translate(260 404)"><circle r="'+(variant?43:25)+'" fill="'+accent+'" stroke="'+light+'" stroke-width="3"/><circle cx="-7" cy="-8" r="6" fill="'+light+'" opacity=".8"/></g>';
+ const fg='<path d="M-250 680 Q-35 560 50 570 L85 720 H-250Z M310 720 L332 562 Q405 535 600 625 V720Z" fill="'+dark+'"/>';
+ return '<rect width="360" height="640" fill="'+dark+'"/>'+group(back,sky)+group(mid,ground+object+actor)+group(front,fg);
+}
+function draw(){const m=$("mode").value,n=$("preset").value;const t=progress,neutral=motion("linear",0),cam=camera(),p=PALETTES.comfort;let art="",colors=p;
+ if(m==="motion")art=scene(motion(n,t),cam,p);
+ if(m==="camera")art=scene(neutral,camera({from:"medium",to:n,start:{x:180,y:320},end:{x:170,y:370},progress:t}),p);
+ if(m==="color"){colors=paletteBetween("comfort",n,t);art=scene(neutral,cam,colors);}
+ if(m==="transition"){
+ const v=transition(n,t),a=scene(neutral,cam,p),b=scene(neutral,cam,PALETTES.mystery,1);
+ if(n==="wipe")art=a+'<defs><clipPath id="wipe"><rect width="'+(360*v.reveal)+'" height="640"/></clipPath></defs><g clip-path="url(#wipe)">'+b+'</g>';
+ else if(n==="slide")art='<g transform="translate('+(360*v.outX)+' 0)">'+a+'</g><g transform="translate('+(360*v.inX)+' 0)">'+b+'</g>';
+ else art=a+'<g opacity="'+v.inOpacity+'">'+b+'</g>';
+ }
+ stage.innerHTML=art;$("value").textContent=Math.round(t*100)+"%";$("time").value=Math.round(t*1000);
+ $("swatches").replaceChildren(...colors.map(c=>{const s=document.createElement("span");s.style.background=c;return s;}));$("note").textContent=notes[m];
+}
+function stop(){playing=false;last=0;$("play").textContent="Reproduzir";}
+function setup(){stop();progress=0;$("preset").replaceChildren(...options[$("mode").value].map(n=>new Option(n,n)));draw();}
+$("mode").onchange=setup;$("preset").onchange=()=>{stop();progress=0;draw();};
+$("time").oninput=()=>{stop();progress=Number($("time").value)/1000;draw();};
+$("reset").onclick=()=>{stop();progress=0;draw();};
+$("play").onclick=()=>{if(playing){stop();return;}if(progress>=1)progress=0;playing=true;last=0;$("play").textContent="Pausar";requestAnimationFrame(loop);};
+function loop(now){if(!playing)return;if(last)progress=Math.min(1,progress+(now-last)/2400);last=now;draw();if(progress>=1)stop();else requestAnimationFrame(loop);}
+setup();
+</script></body></html>
