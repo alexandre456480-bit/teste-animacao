@@ -1,0 +1,1247 @@
+{
+  "study": 5,
+  "source": "Download (6)(1).mp4",
+  "sha256": "f7f300e5aa0a96ffe8999ea9dd2d4ea96eb25d5ec4509a178bf4764b40182c3b",
+  "decodedFrames": 1903,
+  "fps": 30,
+  "width": 576,
+  "height": 1024,
+  "durationSeconds": 63.433333,
+  "visualSamples": 127,
+  "sampleIntervalSeconds": 0.5,
+  "semanticReviewOfEveryFrame": false,
+  "observations": [
+    {
+      "id": "r-tow",
+      "name": "Motorista de reboque",
+      "category": "Personagens",
+      "t": 0,
+      "frame": 1,
+      "description": "Boné vermelho e branco, camisa turquesa e pernas finas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-worker-char",
+      "name": "Operário de capacete laranja",
+      "category": "Personagens",
+      "t": 12.5,
+      "frame": 376,
+      "description": "Capacete laranja e camisa verde, junto à escada.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "worker"
+    },
+    {
+      "id": "r-sheriff-char",
+      "name": "Xerife de chapéu marrom",
+      "category": "Personagens",
+      "t": 29.5,
+      "frame": 886,
+      "description": "Chapéu castanho, bigode escuro e uniforme bege.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "sheriff"
+    },
+    {
+      "id": "r-pedestrian",
+      "name": "Pedestre de camisa roxa",
+      "category": "Personagens",
+      "t": 25.5,
+      "frame": 766,
+      "description": "Viseira verde-água e camisa roxa.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-cap",
+      "name": "Boné vermelho e creme",
+      "category": "Partes e roupas",
+      "t": 0,
+      "frame": 1,
+      "description": "Copa creme, painel e aba vermelhos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-worker-part",
+      "name": "Capacete laranja",
+      "category": "Partes e roupas",
+      "t": 12.5,
+      "frame": 376,
+      "description": "Copa baixa laranja com aba.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "worker"
+    },
+    {
+      "id": "r-sheriff-part",
+      "name": "Chapéu de xerife",
+      "category": "Partes e roupas",
+      "t": 26,
+      "frame": 781,
+      "description": "Copa marrom, aba ampla e ornamento dourado.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "sheriff"
+    },
+    {
+      "id": "r-visor",
+      "name": "Viseira verde-água",
+      "category": "Partes e roupas",
+      "t": 25.5,
+      "frame": 766,
+      "description": "Viseira curva verde-água.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-tow-shirt",
+      "name": "Camisa turquesa",
+      "category": "Partes e roupas",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Camisa curta de botões e bolso.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-worker-shirt",
+      "name": "Camisa verde do operário",
+      "category": "Partes e roupas",
+      "t": 13,
+      "frame": 391,
+      "description": "Tronco verde arredondado.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-sheriff-shirt",
+      "name": "Uniforme bege do xerife",
+      "category": "Partes e roupas",
+      "t": 29.5,
+      "frame": 886,
+      "description": "Bolsos, botões, cinto e distintivo.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-purple-shirt",
+      "name": "Camisa roxa do pedestre",
+      "category": "Partes e roupas",
+      "t": 25.5,
+      "frame": 766,
+      "description": "Tronco roxo estreito.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-mustache",
+      "name": "Bigode escuro do xerife",
+      "category": "Partes e roupas",
+      "t": 26,
+      "frame": 781,
+      "description": "Duas mechas curvas escuras.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-arms",
+      "name": "Braços e mãos esféricas",
+      "category": "Partes e roupas",
+      "t": 0,
+      "frame": 1,
+      "description": "Braços finos e mãos escuras.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-boots",
+      "name": "Calçados marrons",
+      "category": "Partes e roupas",
+      "t": 29.5,
+      "frame": 886,
+      "description": "Pés ovais castanhos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-badge-part",
+      "name": "Distintivo dourado",
+      "category": "Partes e roupas",
+      "t": 26,
+      "frame": 781,
+      "description": "Estrela dourada no uniforme e na porta do carro.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "badge"
+    },
+    {
+      "id": "r-belt",
+      "name": "Cinto do uniforme",
+      "category": "Partes e roupas",
+      "t": 30,
+      "frame": 901,
+      "description": "Faixa marrom do traje.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-neutral",
+      "name": "Olhar neutro",
+      "category": "Expressões",
+      "t": 0,
+      "frame": 1,
+      "description": "Olhos simples e boca pequena.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-smile",
+      "name": "Sorriso de olhos fechados",
+      "category": "Expressões",
+      "t": 21,
+      "frame": 631,
+      "description": "Olhos curvos e sorriso.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-laugh",
+      "name": "Risada aberta",
+      "category": "Expressões",
+      "t": 21.5,
+      "frame": 646,
+      "description": "Boca aberta e olhos curvos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-angry",
+      "name": "Raiva com sobrancelhas inclinadas",
+      "category": "Expressões",
+      "t": 29.5,
+      "frame": 886,
+      "description": "Sobrancelhas oblíquas e boca tensa.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-rage",
+      "name": "Raiva exagerada",
+      "category": "Expressões",
+      "t": 30,
+      "frame": 901,
+      "description": "Olhos avermelhados e expressão intensa.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-shock",
+      "name": "Surpresa do xerife",
+      "category": "Expressões",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Olhos grandes e boca aberta.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-fixated",
+      "name": "Olhar fixo iluminado",
+      "category": "Expressões",
+      "t": 53.5,
+      "frame": 1606,
+      "description": "Pupilas quentes em olhos arregalados.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-squint",
+      "name": "Olhar semicerrado",
+      "category": "Expressões",
+      "t": 54,
+      "frame": 1621,
+      "description": "Pálpebras baixas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-dismay",
+      "name": "Desânimo do motorista",
+      "category": "Expressões",
+      "t": 34.5,
+      "frame": 1036,
+      "description": "Boca curvada e sobrancelhas elevadas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-sleep",
+      "name": "Olhos fechados",
+      "category": "Expressões",
+      "t": 34,
+      "frame": 1021,
+      "description": "Pálpebras fechadas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-talk",
+      "name": "Boca animada de fala",
+      "category": "Expressões",
+      "t": 43,
+      "frame": 1291,
+      "description": "Visema aberto e fechado.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-side-road",
+      "name": "Margem gramada de estrada",
+      "category": "Cenários",
+      "t": 0,
+      "frame": 1,
+      "description": "Cerca rural e estrada lateral.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-tree-road",
+      "name": "Estrada junto à árvore e placa",
+      "category": "Cenários",
+      "t": 14,
+      "frame": 421,
+      "description": "Árvore grande, asfalto e sinal luminoso.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-aerial",
+      "name": "Estrada rural em perspectiva aérea",
+      "category": "Cenários",
+      "t": 6,
+      "frame": 181,
+      "description": "Campos de cultivo e estrada reta.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-empty-road",
+      "name": "Rodovia rural vazia",
+      "category": "Cenários",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Asfalto, campos e horizonte.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-crash-site",
+      "name": "Área junto à árvore com carro",
+      "category": "Cenários",
+      "t": 10.5,
+      "frame": 316,
+      "description": "Carro azul, árvore e acostamento.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-towing-site",
+      "name": "Ponto do reboque",
+      "category": "Cenários",
+      "t": 18,
+      "frame": 541,
+      "description": "Caminhão vermelho na margem.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-city",
+      "name": "Rua comercial",
+      "category": "Cenários",
+      "t": 23.5,
+      "frame": 706,
+      "description": "Fachadas, asfalto e chaminé ao fundo.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-office-exterior",
+      "name": "Exterior do escritório do xerife",
+      "category": "Cenários",
+      "t": 22,
+      "frame": 661,
+      "description": "Rua com sinalização verde.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-garage",
+      "name": "Oficina com portão vermelho",
+      "category": "Cenários",
+      "t": 36.5,
+      "frame": 1096,
+      "description": "Portão, iluminação interna, carro e macaco.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-stump-road",
+      "name": "Estrada com toco de árvore",
+      "category": "Cenários",
+      "t": 40.5,
+      "frame": 1216,
+      "description": "Toco, sinal e acostamento.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-aerial-night",
+      "name": "Rodovia noturna aérea",
+      "category": "Cenários",
+      "t": 46.5,
+      "frame": 1396,
+      "description": "Carro de costas, estrada escura e campos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-fog-scene",
+      "name": "Estrada com neblina",
+      "category": "Cenários",
+      "t": 47.5,
+      "frame": 1426,
+      "description": "Horizonte escurecido e névoa.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "fog"
+    },
+    {
+      "id": "r-rain-scene",
+      "name": "Rodovia sob chuva",
+      "category": "Cenários",
+      "t": 58.5,
+      "frame": 1756,
+      "description": "Estrada e chuva noturnas.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "rain"
+    },
+    {
+      "id": "r-cabin",
+      "name": "Interior de veículo à noite",
+      "category": "Cenários",
+      "t": 44.5,
+      "frame": 1336,
+      "description": "Volante, painel e para-brisa.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-rain-cabin",
+      "name": "Cabine sob chuva",
+      "category": "Cenários",
+      "t": 50,
+      "frame": 1501,
+      "description": "Visão do motorista com chuva e luzes.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-day-cabin",
+      "name": "Cabine iluminada",
+      "category": "Cenários",
+      "t": 26,
+      "frame": 781,
+      "description": "Variação diurna do painel e para-brisa.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-sign-night",
+      "name": "Sinal luminoso ao entardecer",
+      "category": "Cenários",
+      "t": 16,
+      "frame": 481,
+      "description": "Seta de lâmpadas e ambiente escuro.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-storm-road",
+      "name": "Estrada em tempestade",
+      "category": "Cenários",
+      "t": 31,
+      "frame": 931,
+      "description": "Céu escuro e partículas de chuva.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-tree",
+      "name": "Árvore de copa larga",
+      "category": "Objetos",
+      "t": 2,
+      "frame": 61,
+      "description": "Tronco texturizado, galhos e folhas verdes.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-stump",
+      "name": "Toco com anéis de madeira",
+      "category": "Objetos",
+      "t": 41,
+      "frame": 1231,
+      "description": "Tronco baixo e superfície serrada.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-grass",
+      "name": "Grama alta",
+      "category": "Objetos",
+      "t": 4.5,
+      "frame": 136,
+      "description": "Folhas finas verdes e amarelas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-fence",
+      "name": "Cerca de arame rural",
+      "category": "Objetos",
+      "t": 0,
+      "frame": 1,
+      "description": "Postes escuros e fios horizontais.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-cloud",
+      "name": "Nuvem volumétrica estilizada",
+      "category": "Objetos",
+      "t": 6,
+      "frame": 181,
+      "description": "Silhueta branca e sombra azulada.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-wheel",
+      "name": "Pneu com roda metálica",
+      "category": "Objetos",
+      "t": 4,
+      "frame": 121,
+      "description": "Pneu preto, aro e cubo.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-police",
+      "name": "Viatura branca e verde",
+      "category": "Objetos",
+      "t": 27.5,
+      "frame": 826,
+      "description": "SUV com faixa verde, estrela e giroflex.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-blue",
+      "name": "Automóvel azul",
+      "category": "Objetos",
+      "t": 10.5,
+      "frame": 316,
+      "description": "Carro azul de janelas escuras.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-yellow",
+      "name": "Automóvel amarelo",
+      "category": "Objetos",
+      "t": 16,
+      "frame": 481,
+      "description": "Carro amarelo em vista lateral.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-towtruck",
+      "name": "Caminhão de reboque vermelho",
+      "category": "Objetos",
+      "t": 18,
+      "frame": 541,
+      "description": "Cabine vermelha, carroceria clara e braço.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-damaged",
+      "name": "Viatura amassada",
+      "category": "Objetos",
+      "t": 36,
+      "frame": 1081,
+      "description": "Capô e vidro com linhas de dano.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-rear",
+      "name": "Traseira da viatura",
+      "category": "Objetos",
+      "t": 23,
+      "frame": 691,
+      "description": "Vidro, luzes traseiras e faixa verde.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-counter",
+      "name": "Placa de dias sem acidente 7",
+      "category": "Objetos",
+      "t": 9.5,
+      "frame": 286,
+      "description": "Cabeçalho vermelho e numeral branco.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-counter0",
+      "name": "Placa de dias sem acidente 0",
+      "category": "Objetos",
+      "t": 11.5,
+      "frame": 346,
+      "description": "Variação do numeral após impacto.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-speed",
+      "name": "Radar educativo 15",
+      "category": "Objetos",
+      "t": 25,
+      "frame": 751,
+      "description": "Placa eletrônica escura de velocidade.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-fixation",
+      "name": "Placa Target Fixation",
+      "category": "Objetos",
+      "t": 45,
+      "frame": 1351,
+      "description": "Placa verde com texto amarelo-claro.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-sheriff-obj",
+      "name": "Placa Sheriff’s Office",
+      "category": "Objetos",
+      "t": 22,
+      "frame": 661,
+      "description": "Letreiro verde com letras douradas.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "sheriff"
+    },
+    {
+      "id": "r-towing",
+      "name": "Letreiro Tree Towing",
+      "category": "Objetos",
+      "t": 17.5,
+      "frame": 526,
+      "description": "Placa creme, letras vermelhas e verdes.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-arrow",
+      "name": "Seta luminosa curva",
+      "category": "Objetos",
+      "t": 14,
+      "frame": 421,
+      "description": "Seta vermelha com lâmpadas e aviso central.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-steering",
+      "name": "Volante preto",
+      "category": "Objetos",
+      "t": 55,
+      "frame": 1651,
+      "description": "Aro circular e raios centrais.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-dashboard",
+      "name": "Painel de automóvel",
+      "category": "Objetos",
+      "t": 44.5,
+      "frame": 1336,
+      "description": "Instrumentos, console e volante.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-lightbar",
+      "name": "Giroflex vermelho e azul",
+      "category": "Objetos",
+      "t": 37.5,
+      "frame": 1126,
+      "description": "Barra de iluminação no teto.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-headlight",
+      "name": "Farol retangular",
+      "category": "Objetos",
+      "t": 42.5,
+      "frame": 1276,
+      "description": "Lente clara e divisões.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-grille",
+      "name": "Grade frontal de SUV",
+      "category": "Objetos",
+      "t": 36.5,
+      "frame": 1096,
+      "description": "Grade escura com barras metálicas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-window",
+      "name": "Vidro de cabine",
+      "category": "Objetos",
+      "t": 26,
+      "frame": 781,
+      "description": "Moldura escura e reflexos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-wiper-obj",
+      "name": "Limpador de para-brisa",
+      "category": "Objetos",
+      "t": 51.5,
+      "frame": 1546,
+      "description": "Haste e palheta preta.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "wiper"
+    },
+    {
+      "id": "r-badge-obj",
+      "name": "Estrela na porta da viatura",
+      "category": "Objetos",
+      "t": 26,
+      "frame": 781,
+      "description": "Distintivo de cinco pontas.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "badge"
+    },
+    {
+      "id": "r-chair",
+      "name": "Cadeira dobrável verde",
+      "category": "Objetos",
+      "t": 34.5,
+      "frame": 1036,
+      "description": "Estrutura metálica cruzada e tecido verde.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-shovel",
+      "name": "Pá de jardinagem",
+      "category": "Objetos",
+      "t": 0.5,
+      "frame": 16,
+      "description": "Cabo de madeira e lâmina metálica.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-ladder",
+      "name": "Escada de apoio",
+      "category": "Objetos",
+      "t": 12.5,
+      "frame": 376,
+      "description": "Degraus e montantes cinza.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-hammer-obj",
+      "name": "Martelo",
+      "category": "Objetos",
+      "t": 12.5,
+      "frame": 376,
+      "description": "Cabo de madeira e cabeça metálica.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "hammer"
+    },
+    {
+      "id": "r-axe",
+      "name": "Machado",
+      "category": "Objetos",
+      "t": 30.5,
+      "frame": 916,
+      "description": "Cabo longo e lâmina metálica.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-jack",
+      "name": "Macaco hidráulico vermelho",
+      "category": "Objetos",
+      "t": 36.5,
+      "frame": 1096,
+      "description": "Estrutura baixa e alavanca.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-rope",
+      "name": "Corda na árvore",
+      "category": "Objetos",
+      "t": 12.5,
+      "frame": 376,
+      "description": "Fibras marrons enroladas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-gravel",
+      "name": "Acostamento de cascalho",
+      "category": "Objetos",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Pedras pequenas em tons cinzentos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-dirt",
+      "name": "Terra revolvida",
+      "category": "Objetos",
+      "t": 0.5,
+      "frame": 16,
+      "description": "Montículo de terra marrom.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-road-markings",
+      "name": "Faixas de rodovia",
+      "category": "Objetos",
+      "t": 2,
+      "frame": 61,
+      "description": "Linhas amarelas duplas e bordas brancas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-worklight",
+      "name": "Luminária da oficina",
+      "category": "Objetos",
+      "t": 36,
+      "frame": 1081,
+      "description": "Luz retangular quente.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-garage-door",
+      "name": "Portão de oficina",
+      "category": "Objetos",
+      "t": 36,
+      "frame": 1081,
+      "description": "Moldura vermelha e porta cinza.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-smoke",
+      "name": "Coluna de fumaça",
+      "category": "Objetos",
+      "t": 23.5,
+      "frame": 706,
+      "description": "Fumaça cinzenta da chaminé.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-crop-field",
+      "name": "Campo cultivado",
+      "category": "Objetos",
+      "t": 6,
+      "frame": 181,
+      "description": "Linhas convergentes sobre solo amarelo.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-crack",
+      "name": "Rachaduras de asfalto",
+      "category": "Objetos",
+      "t": 30,
+      "frame": 901,
+      "description": "Linhas de fissura escuras.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-debris",
+      "name": "Fragmentos e pedras",
+      "category": "Objetos",
+      "t": 31,
+      "frame": 931,
+      "description": "Pedaços de solo e asfalto.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-bank-building",
+      "name": "Fachada comercial de tijolos",
+      "category": "Objetos",
+      "t": 23,
+      "frame": 691,
+      "description": "Edifício baixo, janelas alinhadas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-factory",
+      "name": "Prédio industrial e chaminé",
+      "category": "Objetos",
+      "t": 23.5,
+      "frame": 706,
+      "description": "Volume cinza e chaminés.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-plant",
+      "name": "Plantar e mexer na terra",
+      "category": "Movimentos",
+      "t": 0.5,
+      "frame": 16,
+      "description": "Pose de alcance com pá e terra.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-walk",
+      "name": "Caminhar pela margem",
+      "category": "Movimentos",
+      "t": 19,
+      "frame": 571,
+      "description": "Ciclo de pernas e deslocamento.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-hammer-motion",
+      "name": "Martelar sinalização",
+      "category": "Movimentos",
+      "t": 12.5,
+      "frame": 376,
+      "description": "Braço oscilante com martelo.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "hammer"
+    },
+    {
+      "id": "r-climb",
+      "name": "Subir a escada",
+      "category": "Movimentos",
+      "t": 13,
+      "frame": 391,
+      "description": "Deslocamento vertical do operário.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-chair-fall",
+      "name": "Tombar da cadeira",
+      "category": "Movimentos",
+      "t": 35.5,
+      "frame": 1066,
+      "description": "Rotação do corpo e cadeira.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-chair-sit",
+      "name": "Descansar na cadeira",
+      "category": "Movimentos",
+      "t": 34.5,
+      "frame": 1036,
+      "description": "Postura de repouso aproximada.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-car-pass",
+      "name": "Carro atravessando a estrada",
+      "category": "Movimentos",
+      "t": 3,
+      "frame": 91,
+      "description": "Deslocamento horizontal.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-tow-arrive",
+      "name": "Chegada do caminhão",
+      "category": "Movimentos",
+      "t": 18,
+      "frame": 541,
+      "description": "Deslocamento do reboque.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-car-turn",
+      "name": "Curva da viatura",
+      "category": "Movimentos",
+      "t": 38.5,
+      "frame": 1156,
+      "description": "Translação e rotação do carro.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-car-bounce",
+      "name": "Salto e inclinação do carro",
+      "category": "Movimentos",
+      "t": 41.5,
+      "frame": 1246,
+      "description": "Movimento de rotação e elevação.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-wheel-roll",
+      "name": "Pneu rolando",
+      "category": "Movimentos",
+      "t": 4.5,
+      "frame": 136,
+      "description": "Rotação e translação da roda.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-chop",
+      "name": "Golpe de machado na árvore",
+      "category": "Movimentos",
+      "t": 32,
+      "frame": 961,
+      "description": "Movimento procedural do braço e ferramenta.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-fix-car",
+      "name": "Reparo da viatura",
+      "category": "Movimentos",
+      "t": 36.5,
+      "frame": 1096,
+      "description": "Gesto com ferramenta na oficina.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-steer",
+      "name": "Girar o volante",
+      "category": "Movimentos",
+      "t": 56.5,
+      "frame": 1696,
+      "description": "Rotação do volante.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-wiper-motion",
+      "name": "Limpador oscilante",
+      "category": "Movimentos",
+      "t": 51.5,
+      "frame": 1546,
+      "description": "Movimento angular da haste.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "wiper"
+    },
+    {
+      "id": "r-blink",
+      "name": "Piscar do xerife",
+      "category": "Movimentos",
+      "t": 54,
+      "frame": 1621,
+      "description": "Alternância de pálpebras.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-head-turn",
+      "name": "Inclinar cabeça",
+      "category": "Movimentos",
+      "t": 52.5,
+      "frame": 1576,
+      "description": "Rotação leve da cabeça.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-gesture",
+      "name": "Gesticular irritado",
+      "category": "Movimentos",
+      "t": 30,
+      "frame": 901,
+      "description": "Movimento de braço e expressão.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-counter-flip",
+      "name": "Mudança do contador",
+      "category": "Movimentos",
+      "t": 11.5,
+      "frame": 346,
+      "description": "Alternância dos números 7 e 0.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-rain-fx",
+      "name": "Chuva em movimento",
+      "category": "Câmera e luz",
+      "t": 50,
+      "frame": 1501,
+      "description": "Traços diagonais animados.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "rain"
+    },
+    {
+      "id": "r-fog-fx",
+      "name": "Neblina de estrada",
+      "category": "Câmera e luz",
+      "t": 47,
+      "frame": 1411,
+      "description": "Camadas translúcidas no horizonte.",
+      "collection": "Estradas e Veículos",
+      "assetKey": "fog"
+    },
+    {
+      "id": "r-headlights",
+      "name": "Feixe de faróis",
+      "category": "Câmera e luz",
+      "t": 48,
+      "frame": 1441,
+      "description": "Cone luminoso sobre o asfalto.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-taillights",
+      "name": "Brilho de lanternas traseiras",
+      "category": "Câmera e luz",
+      "t": 46.5,
+      "frame": 1396,
+      "description": "Halos vermelhos.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-flashing",
+      "name": "Lâmpadas piscantes da seta",
+      "category": "Câmera e luz",
+      "t": 14,
+      "frame": 421,
+      "description": "Luzes alternadas em percurso curvo.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-dust",
+      "name": "Nuvem de poeira",
+      "category": "Câmera e luz",
+      "t": 3.5,
+      "frame": 106,
+      "description": "Partículas de poeira expansivas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-lightning",
+      "name": "Relâmpago estilizado",
+      "category": "Câmera e luz",
+      "t": 31,
+      "frame": 931,
+      "description": "Traço luminoso com opacidade variável.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-particles",
+      "name": "Fragmentos no ar",
+      "category": "Câmera e luz",
+      "t": 32.5,
+      "frame": 976,
+      "description": "Partículas escuras animadas.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-zoom-out",
+      "name": "Afastamento aéreo",
+      "category": "Câmera e luz",
+      "t": 6,
+      "frame": 181,
+      "description": "Zoom sobre a rodovia.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-driver-close",
+      "name": "Close do rosto do motorista",
+      "category": "Câmera e luz",
+      "t": 53,
+      "frame": 1591,
+      "description": "Composição aproximada de cabine e rosto.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-vignette",
+      "name": "Transição circular escura",
+      "category": "Câmera e luz",
+      "t": 43.5,
+      "frame": 1306,
+      "description": "Máscara de vinheta.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-pan",
+      "name": "Deslocamento de câmera lateral",
+      "category": "Câmera e luz",
+      "t": 10,
+      "frame": 301,
+      "description": "Panorama sobre árvore e estrada.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-sun-rays",
+      "name": "Raios de luz no céu",
+      "category": "Câmera e luz",
+      "t": 33,
+      "frame": 991,
+      "description": "Feixes radiais estilizados.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-glare",
+      "name": "Halo quente de sinal",
+      "category": "Câmera e luz",
+      "t": 50.5,
+      "frame": 1516,
+      "description": "Halo de luz sobre a placa.",
+      "collection": "Estradas e Veículos"
+    },
+    {
+      "id": "r-shadow",
+      "name": "Sombra alongada da árvore",
+      "category": "Câmera e luz",
+      "t": 2.5,
+      "frame": 76,
+      "description": "Projeção escura sobre o asfalto.",
+      "collection": "Estradas e Veículos"
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 1.5,
+      "description": "Plantio"
+    },
+    {
+      "start": 1.5,
+      "end": 5.5,
+      "description": "Árvore e estrada"
+    },
+    {
+      "start": 5.5,
+      "end": 9.5,
+      "description": "Vista aérea"
+    },
+    {
+      "start": 9.5,
+      "end": 12.5,
+      "description": "Contador e automóvel"
+    },
+    {
+      "start": 12.5,
+      "end": 17.5,
+      "description": "Sinal luminoso"
+    },
+    {
+      "start": 17.5,
+      "end": 22,
+      "description": "Reboque"
+    },
+    {
+      "start": 22,
+      "end": 24.4,
+      "description": "Rua comercial"
+    },
+    {
+      "start": 24.4,
+      "end": 27.17,
+      "description": "Radar e viatura"
+    },
+    {
+      "start": 27.17,
+      "end": 32.5,
+      "description": "Árvore e reação"
+    },
+    {
+      "start": 32.5,
+      "end": 35.63,
+      "description": "Motorista na cadeira"
+    },
+    {
+      "start": 35.63,
+      "end": 37.4,
+      "description": "Oficina"
+    },
+    {
+      "start": 37.4,
+      "end": 43.5,
+      "description": "Rodovia e toco"
+    },
+    {
+      "start": 43.5,
+      "end": 46,
+      "description": "Interior e sinal"
+    },
+    {
+      "start": 46,
+      "end": 49.1,
+      "description": "Rodovia noturna"
+    },
+    {
+      "start": 49.1,
+      "end": 51.73,
+      "description": "Cabine com chuva"
+    },
+    {
+      "start": 51.73,
+      "end": 55,
+      "description": "Close"
+    },
+    {
+      "start": 55,
+      "end": 59.43,
+      "description": "Volante"
+    },
+    {
+      "start": 59.43,
+      "end": 63.433333,
+      "description": "Encerramento"
+    }
+  ]
+}
