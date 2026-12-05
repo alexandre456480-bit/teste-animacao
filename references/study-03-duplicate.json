@@ -1,0 +1,23 @@
+{
+  "study": 3,
+  "status": "duplicate_verified",
+  "source": "Download (4)(2).mp4",
+  "duplicateOf": {
+    "study": 1,
+    "source": "Download (4)(1).mp4",
+    "inventory": "references/office-study.json"
+  },
+  "sha256": "20f5adcfd44584d73845581ff8c4465880faedbee7723b6a4e73e48340e4d9eb",
+  "width": 576,
+  "height": 1024,
+  "fps": 30,
+  "durationSeconds": 64.5,
+  "decodedFrames": 1935,
+  "frameDifferenceMetrics": 1935,
+  "visualSamplesGenerated": 129,
+  "semanticReviewOfEveryFrame": false,
+  "existingAssets": 87,
+  "newAssets": 0,
+  "totalAssets": 197,
+  "reason": "Exact SHA-256 match with original study; reuse existing reference and SVG collection."
+}
