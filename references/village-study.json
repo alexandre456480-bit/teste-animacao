@@ -1,0 +1,1220 @@
+{
+  "study": 4,
+  "source": "Download (3)(1).mp4",
+  "sha256": "7b8630f36b856b96891afa056929ce04d61dbe5b994f83ebb931e4d8ca161b59",
+  "decodedFrames": 1905,
+  "durationSeconds": 63.5,
+  "fps": 30,
+  "width": 576,
+  "height": 1024,
+  "visualSamples": 127,
+  "semanticReviewOfEveryFrame": false,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.5,
+      "description": "Cemitério e caixão"
+    },
+    {
+      "start": 4.5,
+      "end": 10.5,
+      "description": "Corte subterrâneo"
+    },
+    {
+      "start": 10.5,
+      "end": 13.5,
+      "description": "Sino na neve"
+    },
+    {
+      "start": 13.5,
+      "end": 17.5,
+      "description": "Quarto"
+    },
+    {
+      "start": 17.5,
+      "end": 19,
+      "description": "Rua nevada"
+    },
+    {
+      "start": 19,
+      "end": 22,
+      "description": "Varanda e vizinhos"
+    },
+    {
+      "start": 22,
+      "end": 27.5,
+      "description": "Médico e documento"
+    },
+    {
+      "start": 27.5,
+      "end": 32,
+      "description": "Fachada e sala"
+    },
+    {
+      "start": 32,
+      "end": 37.5,
+      "description": "Mulher e sino interno"
+    },
+    {
+      "start": 37.5,
+      "end": 41.5,
+      "description": "Documentos e lembrança diurna"
+    },
+    {
+      "start": 41.5,
+      "end": 46.5,
+      "description": "Quintal e escavação"
+    },
+    {
+      "start": 46.5,
+      "end": 53,
+      "description": "Sala noturna até amanhecer"
+    },
+    {
+      "start": 53,
+      "end": 59.5,
+      "description": "Cemitério ao amanhecer"
+    },
+    {
+      "start": 59.5,
+      "end": 63.5,
+      "description": "Encerramento da plataforma"
+    }
+  ],
+  "observations": [
+    {
+      "id": "v-holt",
+      "name": "Homem ruivo de terno preto",
+      "category": "Personagens",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Cabelo alaranjado penteado, bigode e terno escuro.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-wife",
+      "name": "Mulher de vestido ameixa",
+      "category": "Personagens",
+      "t": 32,
+      "frame": 961,
+      "description": "Coque escuro, vestido longo abotoado e expressão contida.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-doctor",
+      "name": "Médico de óculos redondos",
+      "category": "Personagens",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Camisa cinza azulada listrada, óculos redondos.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-sleeper",
+      "name": "Homem de touca de dormir",
+      "category": "Personagens",
+      "t": 14,
+      "frame": 421,
+      "description": "Touca listrada vermelha, óculos e pijama claro.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-neighbor",
+      "name": "Vizinho de casaco vermelho",
+      "category": "Personagens",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Bigode escuro, casaco vermelho e pernas finas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-woman",
+      "name": "Vizinha de vestido coral",
+      "category": "Personagens",
+      "t": 20,
+      "frame": 601,
+      "description": "Vestido comprido coral, lenço verde e cabelo escuro.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-gravedigger",
+      "name": "Coveiro de chapéu marrom",
+      "category": "Personagens",
+      "t": 0,
+      "frame": 1,
+      "description": "Chapéu aba curva e colete listrado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-watchman",
+      "name": "Vizinho de gorro de lã",
+      "category": "Personagens",
+      "t": 20,
+      "frame": 601,
+      "description": "Gorro bege, casaco esverdeado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-creditor",
+      "name": "Credor de cartola",
+      "category": "Personagens",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Cartola e traje escuro; figura da multidão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-hair-orange",
+      "name": "Cabelo ruivo penteado",
+      "category": "Partes e roupas",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Mechas curvas alaranjadas com contorno escuro.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-hair-bun",
+      "name": "Cabelo preto em coque",
+      "category": "Partes e roupas",
+      "t": 32,
+      "frame": 961,
+      "description": "Coque alto, franja lateral e mechas curvas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-mustache-orange",
+      "name": "Bigode ruivo em W",
+      "category": "Partes e roupas",
+      "t": 40.5,
+      "frame": 1216,
+      "description": "Bigode espesso com duas pontas curvas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-mustache-dark",
+      "name": "Bigode escuro",
+      "category": "Partes e roupas",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Bigode curvo de vizinho.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-glasses-round",
+      "name": "Óculos circulares",
+      "category": "Partes e roupas",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Armação fina com ponte.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-nightcap",
+      "name": "Touca listrada de dormir",
+      "category": "Partes e roupas",
+      "t": 14,
+      "frame": 421,
+      "description": "Listras creme e vermelhas, ponta com pompom.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bowler",
+      "name": "Chapéu marrom",
+      "category": "Partes e roupas",
+      "t": 0,
+      "frame": 1,
+      "description": "Copa arredondada e aba larga.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-top",
+      "name": "Cartola histórica",
+      "category": "Partes e roupas",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Copa alta escura e fita.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-knit",
+      "name": "Gorro de lã bege",
+      "category": "Partes e roupas",
+      "t": 20,
+      "frame": 601,
+      "description": "Gorro com nervuras.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-black-suit",
+      "name": "Terno preto de época",
+      "category": "Partes e roupas",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Lapelas claras, camisa e gravata escura.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-plum-dress",
+      "name": "Vestido ameixa abotoado",
+      "category": "Partes e roupas",
+      "t": 32,
+      "frame": 961,
+      "description": "Corpete, saia longa e botões centrais.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-coral-dress",
+      "name": "Vestido coral e lenço",
+      "category": "Partes e roupas",
+      "t": 20,
+      "frame": 601,
+      "description": "Saia longa coral e lenço azul esverdeado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-doctor-shirt",
+      "name": "Camisa listrada do médico",
+      "category": "Partes e roupas",
+      "t": 24.5,
+      "frame": 736,
+      "description": "Listras verticais azul acinzentadas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-pyjama",
+      "name": "Pijama creme listrado",
+      "category": "Partes e roupas",
+      "t": 14,
+      "frame": 421,
+      "description": "Camisa de dormir clara.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-red-coat",
+      "name": "Casaco vermelho abotoado",
+      "category": "Partes e roupas",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Casaco comprido com botões.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-work-vest",
+      "name": "Colete de trabalho listrado",
+      "category": "Partes e roupas",
+      "t": 0,
+      "frame": 1,
+      "description": "Tronco oval verde azulado listrado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-green-coat",
+      "name": "Casaco verde apagado",
+      "category": "Partes e roupas",
+      "t": 20,
+      "frame": 601,
+      "description": "Roupa de vizinho ao fundo.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-half",
+      "name": "Olhar semicerrado",
+      "category": "Expressões",
+      "t": 32.5,
+      "frame": 976,
+      "description": "Pálpebras baixas e boca discreta.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-skeptic",
+      "name": "Olhar desconfiado",
+      "category": "Expressões",
+      "t": 14.5,
+      "frame": 436,
+      "description": "Sobrancelha assimétrica e olhar semicerrado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-closed",
+      "name": "Olhos fechados",
+      "category": "Expressões",
+      "t": 51,
+      "frame": 1531,
+      "description": "Pálpebras curvas relaxadas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-sleep",
+      "name": "Sono",
+      "category": "Expressões",
+      "t": 15.5,
+      "frame": 466,
+      "description": "Olhos fechados e boca pequena.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-pleased",
+      "name": "Satisfação contida",
+      "category": "Expressões",
+      "t": 15,
+      "frame": 451,
+      "description": "Olhos curvos e sorriso.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-angry",
+      "name": "Irritação",
+      "category": "Expressões",
+      "t": 20.5,
+      "frame": 616,
+      "description": "Sobrancelhas inclinadas e boca reta.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-shock",
+      "name": "Espanto",
+      "category": "Expressões",
+      "t": 5,
+      "frame": 151,
+      "description": "Olhos largos e boca aberta.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-panic",
+      "name": "Pânico",
+      "category": "Expressões",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Sobrancelhas erguidas e pupilas pequenas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-talk",
+      "name": "Fala com visema aberto",
+      "category": "Expressões",
+      "t": 33.5,
+      "frame": 1006,
+      "description": "Abertura de boca procedural.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-grin",
+      "name": "Sorriso sob bigode",
+      "category": "Expressões",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Boca larga e dentes visíveis.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-smug",
+      "name": "Sorriso presunçoso",
+      "category": "Expressões",
+      "t": 40.5,
+      "frame": 1216,
+      "description": "Pálpebras baixas e bigode ruivo.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-grave",
+      "name": "Sepultura aberta vista de cima",
+      "category": "Cenários",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Terra alaranjada e caixão com tampa lateral.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-grave-cutaway",
+      "name": "Corte transversal subterrâneo",
+      "category": "Cenários",
+      "t": 7,
+      "frame": 211,
+      "description": "Camadas de solo, caixão e cordão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-cemetery",
+      "name": "Cemitério ao entardecer",
+      "category": "Cenários",
+      "t": 0,
+      "frame": 1,
+      "description": "Postes de sinos, grama e cerca.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-cemetery-night",
+      "name": "Cemitério nevado à noite",
+      "category": "Cenários",
+      "t": 11,
+      "frame": 331,
+      "description": "Postes com neve e fundo azul.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-street-night",
+      "name": "Rua nevada noturna",
+      "category": "Cenários",
+      "t": 18,
+      "frame": 541,
+      "description": "Vila em perspectiva, janelas acesas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-street-day",
+      "name": "Rua histórica diurna",
+      "category": "Cenários",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Casas de madeira e vegetação.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-street-snow",
+      "name": "Rua nevada ao amanhecer",
+      "category": "Cenários",
+      "t": 54,
+      "frame": 1621,
+      "description": "Perspectiva com chão claro.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-yard",
+      "name": "Quintal da casa roxa",
+      "category": "Cenários",
+      "t": 42,
+      "frame": 1261,
+      "description": "Cerca, casa de madeira e terra escavada.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-yard-snow",
+      "name": "Quintal nevado",
+      "category": "Cenários",
+      "t": 56,
+      "frame": 1681,
+      "description": "Montículo de neve, casa e poste.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-garden",
+      "name": "Horta e caminho",
+      "category": "Cenários",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Canteiros verdes e cercas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-porch-night",
+      "name": "Varanda noturna",
+      "category": "Cenários",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Tábuas, pilares e lanternas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bedroom",
+      "name": "Quarto com telhado inclinado",
+      "category": "Cenários",
+      "t": 14,
+      "frame": 421,
+      "description": "Cama de madeira e colcha colorida.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bedroom-night",
+      "name": "Quarto iluminado por vela",
+      "category": "Cenários",
+      "t": 15,
+      "frame": 451,
+      "description": "Vela, janela azul e madeira.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-parlor",
+      "name": "Sala residencial diurna",
+      "category": "Cenários",
+      "t": 38,
+      "frame": 1141,
+      "description": "Papel de parede, tapete circular e janela.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-parlor-night",
+      "name": "Sala de espera noturna",
+      "category": "Cenários",
+      "t": 32,
+      "frame": 961,
+      "description": "Cadeira de balanço, porta, luz azul.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-parlor-dawn",
+      "name": "Sala ao amanhecer",
+      "category": "Cenários",
+      "t": 52.5,
+      "frame": 1576,
+      "description": "Interior com transição de luz quente.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-coffin-open",
+      "name": "Caixão aberto",
+      "category": "Objetos",
+      "t": 1,
+      "frame": 31,
+      "description": "Contorno poligonal, interior lilás e tampa lateral.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-coffin-closed",
+      "name": "Tampa de caixão",
+      "category": "Objetos",
+      "t": 1,
+      "frame": 31,
+      "description": "Painel de madeira; variante fechada reconstruída.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-coffin-lining",
+      "name": "Forro de caixão",
+      "category": "Objetos",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Interior acolchoado claro.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bell",
+      "name": "Sino de latão",
+      "category": "Objetos",
+      "t": 3,
+      "frame": 91,
+      "description": "Corpo dourado, borda e badalo.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bell-wall",
+      "name": "Sino interno de parede",
+      "category": "Objetos",
+      "t": 37,
+      "frame": 1111,
+      "description": "Sino pequeno preso ao suporte.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bell-post",
+      "name": "Poste de sino com telhado",
+      "category": "Objetos",
+      "t": 3.5,
+      "frame": 106,
+      "description": "Madeira, telhas e cordão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bell-post-snow",
+      "name": "Poste de sino coberto de neve",
+      "category": "Objetos",
+      "t": 11.5,
+      "frame": 346,
+      "description": "Telhado com neve.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-rope",
+      "name": "Cordão do sino",
+      "category": "Objetos",
+      "t": 8.5,
+      "frame": 256,
+      "description": "Cordão fino ligado à mão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-rope-striped",
+      "name": "Cordão vermelho e branco",
+      "category": "Objetos",
+      "t": 41.5,
+      "frame": 1246,
+      "description": "Listras alternadas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-shovel",
+      "name": "Pá de escavação",
+      "category": "Objetos",
+      "t": 43.5,
+      "frame": 1306,
+      "description": "Cabo marrom e lâmina azul acinzentada.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-lantern",
+      "name": "Lanterna portátil",
+      "category": "Objetos",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Vidro amarelo e alça escura.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-candle",
+      "name": "Vela acesa",
+      "category": "Objetos",
+      "t": 14,
+      "frame": 421,
+      "description": "Cera creme, base e chama.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bed",
+      "name": "Cama de madeira",
+      "category": "Objetos",
+      "t": 14,
+      "frame": 421,
+      "description": "Cabeceira curva, colchão e colcha.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-quilt",
+      "name": "Colcha de retalhos",
+      "category": "Objetos",
+      "t": 15,
+      "frame": 451,
+      "description": "Retalhos em vermelho, amarelo, verde e azul.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-rocking-chair",
+      "name": "Cadeira de balanço",
+      "category": "Objetos",
+      "t": 49.5,
+      "frame": 1486,
+      "description": "Estrutura de madeira e base curva.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-window",
+      "name": "Janela de quatro painéis",
+      "category": "Objetos",
+      "t": 17,
+      "frame": 511,
+      "description": "Moldura clara, vidraça e cortinas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-curtain",
+      "name": "Cortina estampada",
+      "category": "Objetos",
+      "t": 35,
+      "frame": 1051,
+      "description": "Cortina clara com motivos florais.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-porch",
+      "name": "Varanda modular",
+      "category": "Objetos",
+      "t": 19,
+      "frame": 571,
+      "description": "Pilares e plataforma de madeira.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-house-purple",
+      "name": "Casa de madeira roxa",
+      "category": "Objetos",
+      "t": 42,
+      "frame": 1261,
+      "description": "Fachada roxa, varanda e molduras claras.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-house-green",
+      "name": "Casa de madeira verde",
+      "category": "Objetos",
+      "t": 54,
+      "frame": 1621,
+      "description": "Fachada verde e telhado inclinado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-house-snow",
+      "name": "Casa com telhado nevado",
+      "category": "Objetos",
+      "t": 28,
+      "frame": 841,
+      "description": "Neve e janelas azuis.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-fence",
+      "name": "Cerca de estacas brancas",
+      "category": "Objetos",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Estacas pontudas e travessas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-tombstone",
+      "name": "Lápide arredondada",
+      "category": "Objetos",
+      "t": 59,
+      "frame": 1771,
+      "description": "Pedra clara com inscrição ilustrativa.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-certificate",
+      "name": "Certificado de óbito fictício",
+      "category": "Objetos",
+      "t": 40.5,
+      "frame": 1216,
+      "description": "Papel creme e tipografia histórica.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-debt",
+      "name": "Aviso de dívida fictício",
+      "category": "Objetos",
+      "t": 39,
+      "frame": 1171,
+      "description": "Papel com linhas e carimbo ilustrativo.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-paper-stack",
+      "name": "Pilha de documentos",
+      "category": "Objetos",
+      "t": 39,
+      "frame": 1171,
+      "description": "Documentos sobrepostos.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-clipboard",
+      "name": "Prancheta de certificado",
+      "category": "Objetos",
+      "t": 40.5,
+      "frame": 1216,
+      "description": "Moldura de madeira e presilha.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-teacup",
+      "name": "Xícara e pires",
+      "category": "Objetos",
+      "t": 32,
+      "frame": 961,
+      "description": "Xícara clara sobre pires.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-bottle",
+      "name": "Garrafa da mesa",
+      "category": "Objetos",
+      "t": 49.5,
+      "frame": 1486,
+      "description": "Garrafa azulada pequena.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-round-table",
+      "name": "Mesa lateral redonda",
+      "category": "Objetos",
+      "t": 49.5,
+      "frame": 1486,
+      "description": "Tampo circular e pés de madeira.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-rug",
+      "name": "Tapete circular multicolorido",
+      "category": "Objetos",
+      "t": 38,
+      "frame": 1141,
+      "description": "Anéis concêntricos.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-firewood",
+      "name": "Lenha empilhada",
+      "category": "Objetos",
+      "t": 29.5,
+      "frame": 886,
+      "description": "Peças de madeira; aproximação de detalhe de interior.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-cabbage",
+      "name": "Repolho verde",
+      "category": "Objetos",
+      "t": 43,
+      "frame": 1291,
+      "description": "Folhas arredondadas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-vegetable-bed",
+      "name": "Canteiro de hortaliças",
+      "category": "Objetos",
+      "t": 39.5,
+      "frame": 1186,
+      "description": "Terra cercada e plantas verdes.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-pine",
+      "name": "Pinheiro nevado",
+      "category": "Objetos",
+      "t": 18,
+      "frame": 541,
+      "description": "Silhueta em camadas e neve.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-earth",
+      "name": "Solo com pedras e raízes",
+      "category": "Objetos",
+      "t": 2.5,
+      "frame": 76,
+      "description": "Terra marrom alaranjada.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-snow-mound",
+      "name": "Montículo de neve",
+      "category": "Objetos",
+      "t": 57,
+      "frame": 1711,
+      "description": "Volume claro com contorno lilás.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-road-sign",
+      "name": "Placa de direção WEST",
+      "category": "Objetos",
+      "t": 45.5,
+      "frame": 1366,
+      "description": "Placa de madeira com seta.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-door",
+      "name": "Porta com janela",
+      "category": "Objetos",
+      "t": 30.5,
+      "frame": 916,
+      "description": "Madeira escura e vidro azul.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-wallpaper",
+      "name": "Papel de parede floral",
+      "category": "Objetos",
+      "t": 35,
+      "frame": 1051,
+      "description": "Padrão lilás repetitivo.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-frame-photo",
+      "name": "Retrato emoldurado",
+      "category": "Objetos",
+      "t": 14,
+      "frame": 421,
+      "description": "Moldura marrom e retrato oval.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-floorboards",
+      "name": "Tábuas de piso",
+      "category": "Objetos",
+      "t": 52.5,
+      "frame": 1576,
+      "description": "Tábuas em perspectiva.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-notes-signal",
+      "name": "Anotação de sinais de sino",
+      "category": "Objetos",
+      "t": 36,
+      "frame": 1081,
+      "description": "Pontos e traços em papel.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-ring-bell",
+      "name": "Balanço de sino",
+      "category": "Movimentos",
+      "t": 11.5,
+      "frame": 346,
+      "description": "Oscilação em torno do suporte.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-pull-rope",
+      "name": "Puxar o cordão",
+      "category": "Movimentos",
+      "t": 8.5,
+      "frame": 256,
+      "description": "Trajetória aproximada do cordão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-lie-coffin",
+      "name": "Reação dentro do caixão",
+      "category": "Movimentos",
+      "t": 1.5,
+      "frame": 46,
+      "description": "Expressão animada dentro do caixão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-sleep-turn",
+      "name": "Virar na cama",
+      "category": "Movimentos",
+      "t": 15.5,
+      "frame": 466,
+      "description": "Cabeça e expressão em movimento.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-walk-snow",
+      "name": "Caminhar na neve",
+      "category": "Movimentos",
+      "t": 22.5,
+      "frame": 676,
+      "description": "Ciclo de pernas e deslocamento.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-carry-lantern",
+      "name": "Caminhar com lanterna",
+      "category": "Movimentos",
+      "t": 19.5,
+      "frame": 586,
+      "description": "Lanterna oscilante e ciclo corporal.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-argue",
+      "name": "Discussão de vizinhos",
+      "category": "Movimentos",
+      "t": 20.5,
+      "frame": 616,
+      "description": "Gestos de braços e fala.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-drag",
+      "name": "Arrastar personagem",
+      "category": "Movimentos",
+      "t": 22.5,
+      "frame": 676,
+      "description": "Deslocamento e pose inclinada aproximados.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-show-certificate",
+      "name": "Mostrar certificado",
+      "category": "Movimentos",
+      "t": 26.5,
+      "frame": 796,
+      "description": "Elevação do papel.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-rock",
+      "name": "Balançar na cadeira",
+      "category": "Movimentos",
+      "t": 49.5,
+      "frame": 1486,
+      "description": "Oscilação procedural aproximada.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-listen",
+      "name": "Escutar atentamente",
+      "category": "Movimentos",
+      "t": 48.5,
+      "frame": 1456,
+      "description": "Movimento sutil da cabeça.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-dig",
+      "name": "Movimento com pá",
+      "category": "Movimentos",
+      "t": 44,
+      "frame": 1321,
+      "description": "Rotação da pá e gesto do braço.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-climb-out",
+      "name": "Elevar personagem da sepultura",
+      "category": "Movimentos",
+      "t": 44.5,
+      "frame": 1336,
+      "description": "Deslocamento vertical.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-throw-dirt",
+      "name": "Mover terra ou neve com pá",
+      "category": "Movimentos",
+      "t": 57,
+      "frame": 1711,
+      "description": "Arco procedural de partículas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-hold-shovel",
+      "name": "Segurar pá em pé",
+      "category": "Movimentos",
+      "t": 54.5,
+      "frame": 1636,
+      "description": "Pose com ferramenta.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-head-nod",
+      "name": "Inclinar cabeça",
+      "category": "Movimentos",
+      "t": 33,
+      "frame": 991,
+      "description": "Rotação sutil.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-blink",
+      "name": "Piscar os olhos",
+      "category": "Movimentos",
+      "t": 51,
+      "frame": 1531,
+      "description": "Mudança de expressão.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-crowd",
+      "name": "Movimento de multidão",
+      "category": "Movimentos",
+      "t": 40,
+      "frame": 1201,
+      "description": "Variação de personagens em caminhada.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-snowfall",
+      "name": "Neve caindo",
+      "category": "Câmera e luz",
+      "t": 11.5,
+      "frame": 346,
+      "description": "Partículas claras em movimento.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-frost",
+      "name": "Neblina de frio",
+      "category": "Câmera e luz",
+      "t": 12,
+      "frame": 361,
+      "description": "Manchas de névoa translúcidas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-moonbeam",
+      "name": "Feixe de luz lunar",
+      "category": "Câmera e luz",
+      "t": 32,
+      "frame": 961,
+      "description": "Luz diagonal azulada.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-candle-glow",
+      "name": "Brilho pulsante da vela",
+      "category": "Câmera e luz",
+      "t": 14,
+      "frame": 421,
+      "description": "Gradiente radial quente.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-dawn",
+      "name": "Transição para amanhecer",
+      "category": "Câmera e luz",
+      "t": 52.5,
+      "frame": 1576,
+      "description": "Mistura de tons rosados e dourados.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-light-windows",
+      "name": "Janelas acendendo",
+      "category": "Câmera e luz",
+      "t": 18.5,
+      "frame": 556,
+      "description": "Brilhos localizados.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-zoom-bell",
+      "name": "Aproximação do sino",
+      "category": "Câmera e luz",
+      "t": 53,
+      "frame": 1591,
+      "description": "Zoom de câmera procedural.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-zoom-window",
+      "name": "Aproximação da janela",
+      "category": "Câmera e luz",
+      "t": 17,
+      "frame": 511,
+      "description": "Zoom na moldura.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-top-down",
+      "name": "Plano alto do interior",
+      "category": "Câmera e luz",
+      "t": 51.5,
+      "frame": 1546,
+      "description": "Enquadramento oblíquo aproximado.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-dissolve",
+      "name": "Dissolução entre luzes",
+      "category": "Câmera e luz",
+      "t": 49,
+      "frame": 1471,
+      "description": "Transição por opacidade.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-cutaway",
+      "name": "Visualização em corte",
+      "category": "Câmera e luz",
+      "t": 7,
+      "frame": 211,
+      "description": "Composição de camadas.",
+      "collection": "Vila Histórica"
+    },
+    {
+      "id": "v-ringing-lines",
+      "name": "Indicação visual do toque",
+      "category": "Câmera e luz",
+      "t": 11.5,
+      "frame": 346,
+      "description": "Linhas gráficas de movimento.",
+      "collection": "Vila Histórica"
+    }
+  ]
+}
