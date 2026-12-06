@@ -29,4 +29,4 @@ export function shade(base,normal,mood,depth=0,{fogNear=15,fogFar=65,point=null,
  const color=hex(rgb(base).map((v,i)=>v*(mood.ambient+direct*rgb(mood.tint)[i]/255+local[i])));
  return blend(color,mood.fog,clamp((depth-fogNear)/(fogFar-fogNear))*.8);
 }
-export function shadowOpacity(mood){return clamp(mood.key*.45,0,.38);}
+export function shadowOpacity(mood){return clamp(mood.key*.55/(mood.ambient+.7),0,.38);}
