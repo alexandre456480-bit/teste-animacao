@@ -50,6 +50,13 @@ Para cada ID do mapa: density (quiet/build/impact), intent, progress (true/false
 | Ambiente, luz, câmera e direção | | |
 | Tempo global, frase/áudio e último acontecimento | | |
 
+## Entrega ao auditor (V1)
+- Versão do catálogo/commit, source/, render reproduzível, MP4 preliminar e áudio autorizado:
+- Storyboard, timeline e scene-metadata.json conforme [contrato Visual QA](visual-qa.md):
+- IDs persistentes, zonas protegidas, relações de profundidade, âncoras e exceções justificadas:
+- Pré-check e limitações:
+- Auditor: registrar correções, V2+, relatórios e evidências antes/depois conforme [protocolo](correction-protocol.md). Encaminhar recorrências ao [Treinador Master](master-trainer.md).
+
 ## Revisão final
 - [ ] Gates editoriais do guia revisados.
 - [ ] Áudio real, timeline/frames e legendas conferidos.
