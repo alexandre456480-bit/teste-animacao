@@ -8,9 +8,9 @@
   },
   "scripts": {
     "studio": "remotion studio production/index.jsx",
-    "render:pilot": "remotion render production/index.jsx HybridPilot out/hybrid-pilot.mp4 --gl=angle --concurrency=1 --codec=h264",
-    "render:still": "remotion still production/index.jsx HybridPilot out/hybrid-still.png --frame=90 --gl=angle",
-    "render:smoke": "remotion render production/index.jsx HybridPilot out/hybrid-smoke.mp4 --frames=0-29 --scale=0.5 --gl=angle --concurrency=1 --codec=h264",
+    "render:pilot": "remotion render production/index.jsx HybridPilot out/hybrid-pilot.mp4 --gl=swangle --concurrency=1 --codec=h264",
+    "render:still": "remotion still production/index.jsx HybridPilot out/hybrid-still.png --frame=90 --gl=swangle",
+    "render:smoke": "remotion render production/index.jsx HybridPilot out/hybrid-smoke.mp4 --frames=0-29 --scale=0.5 --gl=swangle --concurrency=1 --codec=h264",
     "test": "node --test tests/*.test.mjs",
     "test:production": "node --test tests/production.test.mjs",
     "qa:pilot": "python scripts/visual-pixel-scan.py out/hybrid-pilot.mp4 out/hybrid-pixel-report.json --expected-frames 240"
