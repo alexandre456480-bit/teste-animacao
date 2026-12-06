@@ -1,4 +1,6 @@
 # Iluminação e sombras
+
+**Pipeline v2:** novas produções usam luzes, materiais e shadow maps Three.js, conforme [pipeline oficial](production-three-remotion.md). A seção de implementação SVG abaixo descreve apenas o legado. Calibrar shadow-camera, bias, normalBias, resolução, castShadow/receiveShadow por plano; testar silhuetas cutout e contato nos pixels reais.
 ## Modelo artístico
 Identificar uma fonte principal, sua direção, elevação, temperatura e intensidade; fill ambiente preserva leitura; rim/backlight pode destacar silhueta quando motivado. Janelas, luminárias, faróis e fogo têm emissão aparente e queda de luz coerente. Luz não é apenas overlay colorido.
 
