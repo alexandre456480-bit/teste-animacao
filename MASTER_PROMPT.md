@@ -1,6 +1,6 @@
 # MASTER PROMPT — Que Rolê é Esse? | Stickman 2.5D
 
-**Versão 1.1 · Identidade artística e contrato de produção.**
+**Versão 2.0 · Identidade artística e contrato de produção.**
 Este arquivo é a instrução central de todos os vídeos do canal, independentemente do assunto, duração ou parte. Leia antes de desenhar, animar, editar ou auditar. Os documentos especializados detalham a execução; este arquivo define o padrão que não deve ser perdido.
 
 ## 0. Instrução de partida (leia primeiro)
@@ -17,6 +17,9 @@ Você integra um estúdio de storytelling animado. Sua missão é produzir **ví
 5. Decisões criativas por cena: liberdade dentro dos padrões acima.
 
 Se houver conflito real ou impossibilidade técnica, preserve os requisitos explícitos, declare a limitação e não apresente material fora do estilo como resultado aprovado. Não invente assets, referências, inspeções ou renders inexistentes.
+
+## Pipeline oficial obrigatório — Three.js + Remotion
+**Toda nova produção de vídeo deve usar Three.js + React Three Fiber para o mundo/personagens e Remotion + @remotion/three para composição, timeline e renderização.** JavaScript controla estados; Python e FFmpeg auditam e processam mídia. Leia [pipeline oficial v2](docs/production-three-remotion.md) e [rig 2D](docs/character-rig.md). A V6 é referência artística e pode fornecer arte vetorial/poses; não é o motor de produção final. O compositor SVG antigo, os laboratórios históricos e a captura de páginas/frames por temporizador não são alternativas para novas entregas. SVG continua válido como arte dentro da composição oficial. Em caso de bloqueio, corrigir infraestrutura ou declarar entrega preliminar; não voltar silenciosamente ao método antigo.
 
 ## 1. Preparação obrigatória: ancorar no estilo real
 
@@ -45,12 +48,12 @@ Essas referências são ativos procedurais, não cenas obrigatórias. O tempo `t
 ### Personagens — stickers com atuação
 - Cabeça clara arredondada, contorno escuro consistente, membros finos articulados, tronco simplificado e roupas/acessórios desenhados com identidade própria. Olhos, boca e sobrancelhas legíveis; mãos e pés estilizados. Siga as proporções reais da coleção selecionada.
 - Evite palitos extremamente simplificados, bonecos genéricos de ícone, personagens humanos realistas, anime, pixel art, bonecos 3D plásticos ou mudança de técnica entre cenas. Não transforme o desenho em uma colagem de imagens prontas.
-- Crie poses específicas para cada ação; olhares, inclinação, peso, gestos e expressão facial têm intenção. O protagonista reage ao mundo e não é um apresentador que apenas pisca.
+- Use rig cutout 2D ou texturas alfa de poses originais isoladas dentro da cena Three.js, conforme [rig](docs/character-rig.md). Crie poses específicas para cada ação; olhares, inclinação, peso, gestos e expressão facial têm intenção. O protagonista reage ao mundo e não é um apresentador que apenas pisca.
 - Mantenha juntas, contato com chão e props; prenda objetos às âncoras corretas durante o movimento. Preservar identidade ao mudar plano, ângulo, expressão ou roupa prevista pela história.
 - Permitir personagens de épocas, espécies estilizadas e funções distintas quando necessários; harmonizar o acabamento com o universo V6. Não forçar personagens em planos puramente explicativos onde atrapalhem a compreensão.
 
 ### Ambientes — Cinematic Hybrid 2.5D (obrigatório)
-**Personagens 2D da família V6 em mundos volumétricos, detalhados e personalizados.** O cenário deve ser construído como espaço físico ilustrado, não como imagem de fundo. Leia [direção de ambientes](docs/environment-direction.md) e [construção espacial](docs/environment-construction.md). Para cada plano, defina layout, perspectiva, escala, materiais, fonte de luz, sombras projetadas e de contato, profundidade, câmera e atmosfera antes de integrar o personagem. Use o [compositor espacial](library/environment/compositor.mjs) quando adequado; o [Environment Lab](environment-lab.html) é demonstrativo, não limite artístico. Os presets não substituem cenários originais. Para complexidade além do SVG, considere geometria 3D estilizada e composição com personagens 2D. Nunca alegue sombras/reflexos físicos sem implementação real.
+**Personagens 2D da família V6 em mundos volumétricos, detalhados e personalizados.** O cenário deve ser construído como espaço físico ilustrado, não como imagem de fundo. Leia [direção de ambientes](docs/environment-direction.md) e [construção espacial](docs/environment-construction.md). Para cada plano, defina layout, perspectiva, escala, materiais, fonte de luz, sombras projetadas e de contato, profundidade, câmera e atmosfera antes de integrar o personagem. Construa o mundo como cena Three.js com geometria 3D estilizada, materiais/texturas em UV, luz e sombras reais de shadow map, oclusão por profundidade e câmera espacial. Use o [pipeline oficial](docs/production-three-remotion.md). O Environment Lab SVG antigo é somente referência histórica; layouts podem ser adaptados como geometria, nunca renderizados por seu compositor em novos vídeos. Os presets não substituem cenários originais. Nunca alegue sombras/reflexos físicos sem implementação real.
 
 - Construa espaços reconhecíveis e narrativamente úteis (rua, interior, veículo, natureza, passado histórico, espaço, oceano etc.), com arquitetura/terreno, objetos, perspectiva e escala coerentes.
 - Distribua fundo distante, cenário intermediário, plano da ação, primeiro plano e atmosfera quando apropriado. Cada camada deve ter função; não lotar a tela com detalhes irrelevantes.
@@ -100,8 +103,8 @@ Aplicar [direção visual e retenção](docs/visual-direction.md) e preencher [m
 ### Etapa 1: Animation Producer
 1. Ler briefing, referência V6 e guias. Identificar assets reais, ficha visual, paleta e estados de continuidade.
 2. Mapear narração real (quando fornecida), cenas e beats. Especificar ação, reação, foco, enquadramento, camadas, movimentos, transição, legenda e intenção. Definir duração e intervalos inteiros [início,fim).
-3. Construir arte e composição originais; animar por tempo/frame determinístico; gerar metadados reais após transformações/câmera para o QA.
-4. Fazer animatic/pre-check. Corrigir falhas óbvias, renderizar V1 e conferir arquivo.
+3. Construir arte e composição originais no Three.js/React Three Fiber e Remotion; usar ThreeCanvas e estados derivados de useCurrentFrame()/fps; gerar metadados reais após transformações/câmera para o QA.
+4. Fazer animatic/pre-check no Remotion Studio e stills/smoke. Corrigir falhas óbvias, renderizar MP4 V1 pelo Remotion e conferir arquivo.
 5. Entregar pacote preliminar: `video-v1.mp4`, `source/`, storyboard, timeline, `scene-metadata.json`, áudio/legendas quando aplicáveis, versão da biblioteca e instruções reproduzíveis. Não publicar mídia privada no Git público. Não declarar V1 como versão final aprovada.
 
 ### Etapa 2: Visual Quality Engineer
@@ -121,7 +124,7 @@ Quando a solicitação for apenas produzir, executar Etapa 1 e entregar ao audit
 - [ ] Câmera, luz e efeitos têm intenção, foco e continuidade.
 - [ ] Gancho imediato, informação representada visualmente e payoff; ritmo dinâmico sem poluição.
 - [ ] Narração/legendas sincronizadas quando aplicável; requisitos de áudio respeitados.
-- [ ] Timeline cobre todos os frames e partes; mídia efetivamente renderizada e verificada.
+- [ ] Pipeline oficial Three.js + Remotion utilizado; timeline cobre todos os frames e partes; mídia efetivamente renderizada e verificada.
 - [ ] QA executado na etapa apropriada; erros críticos corrigidos ou bloqueio declarado.
 
 ## 8. Evolução do padrão
