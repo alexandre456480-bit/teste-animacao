@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "cloud-pilot-v2-check",
+  "composition": "HybridPilot",
+  "frames": 240,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audio": false
+}
