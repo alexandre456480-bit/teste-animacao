@@ -23,3 +23,6 @@ Atribuir 0–10 com justificativa/timecode por critério: 0 ausente, 5 insuficie
 6. Registrar notas, evidências e limitações. Após publicar (somente com autorização), comparar retenção, conclusão e compartilhamento por versão/plataforma, sem inferir causalidade automaticamente.
 
 Não exigir que uma pontuação subjetiva substitua a decisão do usuário. [Direção visual](visual-direction.md) mantém os gates editoriais e técnicos detalhados.
+
+## Auditoria independente
+Aplicar também [Visual QA](visual-qa.md) e [protocolo de correção](correction-protocol.md). O resultado automático metadataClear não equivale a aprovação. Revisar pixels, áudio, semântica e gates antes de marcar final; encaminhar causas recorrentes ao [Treinador Master](master-trainer.md).
