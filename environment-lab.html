@@ -1,0 +1,55 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Environment Lab | Que Rolê é Esse?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141820;color:#f3f2eb;font:15px/1.5 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:32px 20px 60px}a{color:#cee3a8}h1{font-size:clamp(32px,5vw,62px);letter-spacing:-.055em;line-height:1;margin:10px 0}p,small{color:#bac3ca}.tag{color:#cee3a8;font-size:12px;letter-spacing:.14em;text-transform:uppercase}.layout{display:grid;grid-template-columns:minmax(260px,390px) minmax(0,1fr);gap:24px;align-items:start}.stage{border-radius:15px;border:1px solid #43515c;overflow:hidden;background:#222b37}.stage>svg{display:block;width:100%;height:auto}.panel{background:#202731;border:1px solid #394651;border-radius:15px;padding:20px;display:grid;gap:13px}label{display:grid;gap:6px;font-weight:600}select,button,input{font:inherit}select,button{padding:10px;color:inherit;background:#303d49;border:1px solid #56636e;border-radius:8px}button{cursor:pointer}input[type=range]{width:100%;accent-color:#cee3a8}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #cee3a8;outline-offset:3px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stats{padding:12px;border:1px solid #43515c;border-radius:10px;font-size:13px;white-space:pre-wrap}#status{color:#ffd2a1}#measure{position:absolute;left:-9999px;top:0;visibility:hidden;pointer-events:none}@media(max-width:680px){.layout{grid-template-columns:1fr}.stage{width:min(100%,360px);margin:auto}}
+</style></head><body><main><a href="atlas.html">← Atlas V6</a> · <a href="cinematic-lab.html">Cinematic Lab</a><p class="tag">Environment Lab / Hybrid 2.5D · v1</p><h1>Um mundo, não um fundo.</h1><p>Experimente cenários espaciais originais com personagens vetoriais, materiais, sombras e clima. As escolhas permanecem no mesmo mundo ao mudar a luz ou a câmera.</p><div class="layout"><div class="stage" id="stage" aria-label="Preview do ambiente"></div><section class="panel">
+<div class="pair"><label>Mundo<select id="world"><option value="road">Estrada</option><option value="western">Velho Oeste</option><option value="office">Escritório</option><option value="coast">Litoral</option></select></label><label>Atmosfera<select id="mood"><option value="day">Dia</option><option value="sunset">Entardecer</option><option value="night">Noite</option><option value="storm">Chuva</option></select></label></div>
+<label>Personagem<select id="actor"><option value="">Demo original</option></select></label>
+<label>Direção da luz <output id="azval"></output><input id="az" type="range" min="-180" max="180" value="-45"></label>
+<label>Altura da luz <output id="elval"></output><input id="el" type="range" min="8" max="85" value="55"></label>
+<label>Luz ambiente <output id="amval"></output><input id="am" type="range" min="0" max="100" value="55"></label>
+<label>Deslocamento lateral da câmera <output id="camval"></output><input id="cam" type="range" min="-2" max="2" step=".1" value="0"></label>
+<label>Tempo do clima <input id="time" type="range" min="0" max="8" step=".05" value="0"></label>
+<label><span><input id="focus" type="checkbox"> Profundidade de campo aproximada</span></label>
+<div class="pair"><button id="reset">Restaurar</button><button id="download">Exportar SVG</button></div>
+<div id="stats" class="stats" role="status"></div><small id="status"></small><small>Compositor SVG com geometria espacial, ordenação aproximada de faces e sombras sobre piso plano. Não é um renderizador 3D com z-buffer. O SVG exportado contém somente o quadro atual.</small><a href="docs/environment-direction.md">Padrão de ambientes</a></section></div></main><div id="measure" aria-hidden="true"></div>
+<script type="module">
+import {V,camera} from "./library/environment/spatial.mjs";
+import {MOODS} from "./library/environment/materials.mjs";
+import {makeWorld} from "./library/environment/presets.mjs";
+import {renderEnvironment} from "./library/environment/compositor.mjs";
+import {inspectEnvironment} from "./library/environment/qa.mjs";
+const $=s=>document.getElementById(s);let catalog=[],renderAsset=null,asset=null,latest="",queued=false;
+function loadActor(){
+ asset=null;const item=catalog.find(i=>i.id===$("actor").value);if(!item||!renderAsset)return;
+ const raw=renderAsset(item,0),host=$("measure");host.innerHTML=raw;
+ try{
+  const root=host.querySelector("svg");if(!root)throw Error("SVG ausente");
+  const bb=root.getBBox();if(bb.width<=0||bb.height<=0)throw Error("caixa vazia");
+  // Bound padding protects strokes; foot is aligned to bottom of crop.
+  const pad=2,viewBox=[bb.x-pad,bb.y-pad,bb.width+pad*2,bb.height+pad*2].join(" ");
+  asset={svg:root.innerHTML,viewBox,ratio:(bb.width+pad*2)/(bb.height+pad*2)};
+ }finally{host.replaceChildren();}
+}
+function draw(){
+ queued=false;
+ try{
+  const w=makeWorld($("world").value),m=$("mood").value,d=Number($("cam").value),c=w.camera;
+  if(asset)Object.assign(w.actors[0],{svg:asset.svg,viewBox:asset.viewBox,width:w.actors[0].height*asset.ratio});
+  const cam=camera({eye:V(c.eye.x+d,c.eye.y,c.eye.z),target:c.target,width:c.width,height:c.height,fov:c.fov});
+  const azimuth=Number($("az").value),elevation=Number($("el").value),ambient=Number($("am").value)/100;
+  const q=inspectEnvironment(w,{mood:m,azimuth,elevation});
+  const r=renderEnvironment(w,{mood:m,camera:cam,azimuth,elevation,ambient,time:Number($("time").value),focusDepth:$("focus").checked?12:null});
+  latest=r.svg;$("stage").innerHTML=latest;
+  $("azval").textContent=azimuth+"°";$("elval").textContent=elevation+"°";$("amval").textContent=Math.round(ambient*100)+"%";$("camval").textContent=d.toFixed(1)+" m";
+  $("stats").textContent=r.stats.faces+" faces/atores · "+r.stats.shadowPolygons+" sombras · "+r.stats.contactPolygons+" contatos\nQA espacial: "+q.issues.length+" alertas (não equivale a aprovação visual).";
+ }catch(e){$("status").textContent="Erro de preview: "+e.message;latest="";}
+}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(draw);}}
+function applyMood(){const m=MOODS[$("mood").value];$("az").value=m.azimuth;$("el").value=m.elevation;$("am").value=m.ambient*100;schedule();}
+$("mood").onchange=applyMood;$("actor").onchange=()=>{try{loadActor();$("status").textContent=$("actor").value?"Asset V6 original; crop estimado pelo SVG.":"Demo original.";}catch(e){asset=null;$("status").textContent="Asset não pôde ser medido: "+e.message;}schedule();};
+for(const id of ["world","az","el","am","cam","time","focus"])$(id).oninput=schedule;
+$("reset").onclick=()=>{$("world").value="road";$("mood").value="day";$("cam").value=0;$("time").value=0;$("focus").checked=false;applyMood();};
+$("download").onclick=()=>{if(!latest)return;const url=URL.createObjectURL(new Blob([latest],{type:"image/svg+xml"}));const a=document.createElement("a");a.href=url;a.download="environment-"+$("world").value+"-"+$("mood").value+".svg";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+applyMood();
+try{const [response,engine]=await Promise.all([fetch("./library/v6/catalog.json"),import("./library/v6/engine.mjs")]);if(!response.ok)throw Error("catálogo indisponível");catalog=(await response.json()).filter(i=>i.category==="Personagens");renderAsset=engine.render;for(const item of catalog)$("actor").add(new Option(item.name+" · "+item.collection,item.id));$("status").textContent="Biblioteca V6 disponível; selecione um personagem real.";}catch(e){$("status").textContent="V6 indisponível no preview: "+e.message+". A demo continua funcional.";}
+</script></body></html>
