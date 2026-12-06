@@ -1,5 +1,8 @@
 # AGENTS.md — Animation Asset Lab / Que Rolê é Esse?
 
+## Leitura obrigatória — começar aqui
+Para qualquer trabalho criativo, produção ou auditoria, leia primeiro o [MASTER_PROMPT.md](MASTER_PROMPT.md). Ele define o DNA obrigatório de Stickman/sticker 2.5D, a hierarquia de decisões, a referência artística V6 e o fluxo de execução. Não interprete o estilo apenas pelo nome: use o atlas, catálogo e geometria reais. Depois consulte os guias especializados abaixo. Para manutenção técnica, preserve os mesmos princípios de identidade e compatibilidade.
+
 ## Papéis e entrega
 - Animation Producer (etapa 1): seguir direção e produzir V1, fonte, timeline, storyboard, metadados e mídia real autorizada. Executar pré-check; V1 permanece preliminar.
 - Visual Quality Engineer (etapa 2): ler [Visual QA](docs/visual-qa.md), [catálogo de erros](docs/visual-error-catalog.md) e [correção](docs/correction-protocol.md); inspecionar render e metadados, corrigir fonte e re-renderizar. Não aprovar P0/P1 pendente ou revisão ausente.
@@ -7,7 +10,7 @@
 Em toda produção, gerar metadados por frame no compositor conforme contrato QA. Executar scripts de auditoria e inspeção visual real quando disponíveis; registrar cobertura, resultados e bloqueios. Entregar V1 ao auditor separadamente. Se o usuário pedir somente criação, não fingir revisão independente; se pedir entrega final, concluir as duas etapas quando houver ferramentas e artefatos. Nunca afirmar aprovação com base exclusiva em metadados. Sem acesso ao render/código, reportar bloqueio. Não versionar mídias privadas.
 
 ## Produção de vídeos
-Para qualquer pedido de storyboard, direção, timeline, animação, edição ou renderização de vídeo deste projeto, leia primeiro:
+Após ler o MASTER_PROMPT.md, para storyboard, direção, timeline, animação, edição ou renderização, consulte:
 1. [Direção visual e retenção](docs/visual-direction.md): padrão transversal, ritmo, composição, representação de informações e gates.
 2. [Modelo de beats](docs/visual-beat-template.md): ficha reutilizável por produção.
 3. [Pipeline de assets](docs/asset-pipeline.md): convenções para ampliar a biblioteca original.
