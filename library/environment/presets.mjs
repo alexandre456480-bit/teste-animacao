@@ -40,6 +40,8 @@ export function makeWorld(name="road"){
    for(const [j,dx,dz] of [[0,.06,.06],[1,1.73,.06],[2,.06,.73],[3,1.73,.73]])world.meshes.push(b("leg"+i+"-"+j,x+dx,0,z+dz,.11,.94,.11,"wood"));
    world.meshes.push(b("monitor"+i,x+.65,1.14,z+.42,.65,.44,.1,"dark",{suspended:true}),b("stand"+i,x+.9,1.06,z+.44,.15,.12,.1,"metal",{suspended:true}));
   }
+  world.lights.push({id:"ceiling-light",position:V(0,3.65,6),color:"#FFE3AD",intensity:1.1,range:8},{id:"back-window-light",position:V(-2,2.6,14),color:"#D6E8FF",intensity:.7,range:7});
+  world.meshes.push(b("ceiling-lamp",-1.2,3.55,5.8,2.4,.1,.34,"glass",{suspended:true,castShadow:false,emissive:"#FFF0C9"}));
   world.actors.push(actor("hero",-.55,4.1));world.camera=camera({eye:V(.4,2.15,-2.6),target:V(0,1.35,10),fov:57});
  }else{
   world.ground=ground("sand");world.decals.push(rect("sea",-90,10,180,110,"water"));
