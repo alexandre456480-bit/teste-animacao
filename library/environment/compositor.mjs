@@ -1,6 +1,7 @@
 import {V,add,sub,mul,dot,normal,centroid,project,projectPolygon,lightDirection,shadowPolygon,groundEllipse,random,clamp} from "./spatial.mjs";
 import {MATERIALS,MOODS,shade,blend,shadowOpacity} from "./materials.mjs";
 const fmt=n=>Number(n.toFixed(3));
+const stableSeed=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;};
 const points=p=>p.map(q=>fmt(q.x)+","+fmt(q.y)).join(" ");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
 const poly=(p,fill,extra="")=>'<polygon points="'+points(p)+'" fill="'+fill+'" '+extra+'/>';
@@ -49,16 +50,16 @@ export function renderEnvironment(world,{mood="day",camera=world.camera,time=0,a
  const lightingOpts={fogNear:world.fogNear??15,fogFar:world.fogFar??65};
  const fog=(depth)=>clamp((depth-lightingOpts.fogNear)/(lightingOpts.fogFar-lightingOpts.fogNear));
  const blur=(depth)=>focusDepth===null?0:Math.min(2,Math.floor(Math.abs(depth-focusDepth)/Math.max(3,focusDepth)*1.8));
- function faceItem(face,material,allowBack=false,emissive=null){
+ function faceItem(face,material,allowBack=false,emissive=null,seed=1){
   const mat=MATERIALS[material];if(!mat)throw new RangeError("unknown material "+material);
   const n=normal(face),mid=centroid(face);if(!allowBack&&dot(n,sub(c.eye,mid))<=0)return null;
   const q=projectPolygon(face,c);if(!q)return null;
-  const color=emissive??shade(mat.base,n,look,q.depth,{...lightingOpts,point:mid,lights:world.lights??[]}),id="envclip"+seq++,marks=texture(face,mat,c,q.depth,seq*971);
+  const color=emissive??shade(mat.base,n,look,q.depth,{...lightingOpts,point:mid,lights:world.lights??[]}),id="envclip"+seq++,marks=texture(face,mat,c,q.depth,seed);
   return {depth:q.depth,art:poly(q.points,color)+(marks?'<defs><clipPath id="'+id+'">'+poly(q.points,"#fff")+'</clipPath></defs><g clip-path="url(#'+id+')">'+marks+'</g>':"")};
  }
- for(const mesh of [world.ground,...world.decals])for(const f of mesh.faces){const q=faceItem(f,mesh.material,true);if(q)surface.push(q.art);}
+ for(const mesh of [world.ground,...world.decals])for(const [i,f] of mesh.faces.entries()){const q=faceItem(f,mesh.material,true,null,stableSeed(mesh.id+":"+i));if(q)surface.push(q.art);}
  for(const mesh of world.meshes){
-  for(const f of mesh.faces){const q=faceItem(f,mesh.material,false,mesh.emissive);if(q)draw.push(q);}
+  for(const [i,f] of mesh.faces.entries()){const q=faceItem(f,mesh.material,false,mesh.emissive,stableSeed(mesh.id+":"+i));if(q)draw.push(q);}
   if(mesh.castShadow&&mesh.vertices.every(p=>p.y>=ground-1e-8)){
    const q=projectPolygon(shadowPolygon(mesh.vertices,light,ground),c);
    if(q)shadows.push(poly(q.points,"#1A2634",'opacity="'+fmt(shadowOpacity(look)*(1-fog(q.depth)*.7))+'"'));
@@ -76,7 +77,11 @@ export function renderEnvironment(world,{mood="day",camera=world.camera,time=0,a
   const viewBox=a.viewBox??"0 0 100 200";
   if(!/^[-+\d.eE]+\s+[-+\d.eE]+\s+[+\d.eE]+\s+[+\d.eE]+$/.test(viewBox))throw new TypeError("invalid actor viewBox");
   const art='<svg x="'+fmt(box.x)+'" y="'+fmt(box.y)+'" width="'+fmt(box.w)+'" height="'+fmt(box.h)+'" viewBox="'+esc(viewBox)+'" preserveAspectRatio="xMidYMax meet" overflow="hidden">'+(a.svg??demoActor())+'</svg>';
-  draw.push({depth:box.depth,art});actors.push({id:a.id,box,grounded:!!a.grounded});
+  const actorColor=shade("#FFFFFF",mul(c.forward,-1),look,box.depth,{...lightingOpts,point:add(a.position,V(0,a.height*.6,0)),lights:world.lights??[]});
+  const slopes=[1,3,5].map(i=>fmt(clamp(parseInt(actorColor.slice(i,i+2),16)/255,.52,1)));
+  const filterId="envactorlight"+seq++;
+  const lightingFilter='<defs><filter id="'+filterId+'" color-interpolation-filters="sRGB"><feComponentTransfer>'+["R","G","B"].map((k,i)=>'<feFunc'+k+' type="linear" slope="'+slopes[i]+'"/>').join("")+'</feComponentTransfer></filter></defs>';
+  draw.push({depth:box.depth,art:a.unlit?art:lightingFilter+'<g filter="url(#'+filterId+')">'+art+'</g>'});actors.push({id:a.id,box,grounded:!!a.grounded});
  }
  draw.sort((a,b)=>b.depth-a.depth);
  const scene=draw.map(q=>{const level=blur(q.depth);return level?'<g filter="url(#envblur'+level+')">'+q.art+'</g>':q.art;}).join("");
@@ -89,13 +94,14 @@ export function renderEnvironment(world,{mood="day",camera=world.camera,time=0,a
   }
  }
  // Fine terrain marks in fixed world coordinates, visible only near camera.
- const detail=[],rng=random(9127),layers=[world.ground,...world.decals];
+ const detail=[],rng=random(9127),layers=[world.ground,...world.decals].reverse().map(m=>({material:m.material,minX:Math.min(...m.vertices.map(q=>q.x)),maxX:Math.max(...m.vertices.map(q=>q.x)),minZ:Math.min(...m.vertices.map(q=>q.z)),maxZ:Math.max(...m.vertices.map(q=>q.z))}));
  for(let iz=-8;iz<27;iz++)for(let ix=-13;ix<13;ix++)for(let k=0;k<4;k++){
    const x=ix+rng(),z=iz+rng(),p=V(x,ground+.012,z);
-   const layer=[...layers].reverse().find(m=>{const v=m.vertices;return x>=Math.min(...v.map(q=>q.x))&&x<=Math.max(...v.map(q=>q.x))&&z>=Math.min(...v.map(q=>q.z))&&z<=Math.max(...v.map(q=>q.z));});
+   const a=project(p,c);if(!a||a.x<0||a.x>W||a.y<0||a.y>H||a.depth>30)continue;
+   const layer=layers.find(m=>x>=m.minX&&x<=m.maxX&&z>=m.minZ&&z<=m.maxZ);
    const mat=MATERIALS[layer?.material];if(!mat||!["grass","speckle","wave"].includes(mat.pattern))continue;
-   const a=project(p,c),b=project(add(p,V(mat.pattern==="wave"?.14:.03,mat.pattern==="grass"?.045:0,.035)),c);
-   if(!a||!b||a.x<0||a.x>W||a.y<0||a.y>H||a.depth>30)continue;
+   const b=project(add(p,V(mat.pattern==="wave"?.14:.03,mat.pattern==="grass"?.045:0,.035)),c);
+   if(!b)continue;
    detail.push(line(a,b,blend(mat.base,k%3===0?"#FFFFFF":"#182B24",.35),.55,fmt(.24*(1-fog(a.depth)))));
  }
  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs><linearGradient id="envsky" x2="0%" y2="100%"><stop stop-color="'+look.sky+'"/><stop offset="1" stop-color="'+look.horizon+'"/></linearGradient><filter id="envblur1"><feGaussianBlur stdDeviation=".7"/></filter><filter id="envblur2"><feGaussianBlur stdDeviation="1.6"/></filter></defs><rect width="'+W+'" height="'+H+'" fill="url(#envsky)"/>'+surface.join("")+detail.join("")+shadows.join("")+contacts.join("")+scene+fx+'</svg>';
