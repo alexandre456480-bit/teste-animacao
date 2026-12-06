@@ -32,6 +32,25 @@ Código: [library/cinematic/direction.mjs](library/cinematic/direction.mjs), sem
 Laboratório: após iniciar o servidor abaixo, acesse [cinematic-lab.html](cinematic-lab.html) em http://localhost:8000/cinematic-lab.html para experimentar e avançar/retroceder no tempo. O laboratório não exporta MP4; a mixagem e a composição final continuam no pipeline de cada produção.
 Testes: `node --test tests/cinematic.test.mjs`; regressão V6: `node --test tests/v6.test.mjs`.
 
+## Visual QA e Treinador Master (v1)
+Produção → V1 + fonte + metadados → auditoria independente → correção → V2+ e reinspeção → entrega. O Treinador Master usa os relatórios para melhorias permanentes, com testes de regressão.
+
+| Recurso | Função |
+| --- | --- |
+| [Visual QA](docs/visual-qa.md) | Contrato de entrega, metadados e auditoria híbrida |
+| [Catálogo de erros](docs/visual-error-catalog.md) | Taxonomia e soluções |
+| [Protocolo de correção](docs/correction-protocol.md) | Correção da fonte e revalidação |
+| [Treinador Master](docs/master-trainer.md) | Aprendizado e governança |
+| [Histórico de aprendizado](training/README.md) | Casos e regressões |
+| [audit.mjs](library/visual-qa/audit.mjs) / [correction.mjs](library/visual-qa/correction.mjs) | Inspeção determinística e sugestões de deslocamento |
+
+```sh
+node --test tests/visual-qa.test.mjs
+node scripts/visual-qa.mjs scene-metadata.json qa-report-v1.json
+python scripts/visual-pixel-scan.py video-v1.mp4 pixel-report-v1.json --expected-frames 1800
+```
+A contagem 1800 é exemplo de 60s a 30 fps. A auditoria exige metadados produzidos pelo compositor; o scan de pixels exige FFmpeg. Nenhum script substitui análise artística, inspeção audiovisual ou aprovação final. V6 permanece independente.
+
 ## Rodar
 ```sh
 python -m http.server 8000
