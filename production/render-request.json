@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "id": "qre-todo-mundo-pulasse",
-  "composition": "QrePulo",
-  "frames": 1680,
+  "id": "qre-tunel-queda",
+  "composition": "QreTunel",
+  "frames": 1800,
   "fps": 30,
   "width": 1080,
   "height": 1920,
