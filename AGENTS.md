@@ -1,5 +1,11 @@
 # AGENTS.md — Animation Asset Lab / Que Rolê é Esse?
 
+## Papéis e entrega
+- Animation Producer (etapa 1): seguir direção e produzir V1, fonte, timeline, storyboard, metadados e mídia real autorizada. Executar pré-check; V1 permanece preliminar.
+- Visual Quality Engineer (etapa 2): ler [Visual QA](docs/visual-qa.md), [catálogo de erros](docs/visual-error-catalog.md) e [correção](docs/correction-protocol.md); inspecionar render e metadados, corrigir fonte e re-renderizar. Não aprovar P0/P1 pendente ou revisão ausente.
+- Treinador Master: seguir [governança de aprendizado](docs/master-trainer.md) e [histórico](training/README.md); generalizar apenas com evidência, preservar V6 e criar regressões. Este papel também pode pesquisar tendências.
+Em toda produção, gerar metadados por frame no compositor conforme contrato QA. Executar scripts de auditoria e inspeção visual real quando disponíveis; registrar cobertura, resultados e bloqueios. Entregar V1 ao auditor separadamente. Se o usuário pedir somente criação, não fingir revisão independente; se pedir entrega final, concluir as duas etapas quando houver ferramentas e artefatos. Nunca afirmar aprovação com base exclusiva em metadados. Sem acesso ao render/código, reportar bloqueio. Não versionar mídias privadas.
+
 ## Produção de vídeos
 Para qualquer pedido de storyboard, direção, timeline, animação, edição ou renderização de vídeo deste projeto, leia primeiro:
 1. [Direção visual e retenção](docs/visual-direction.md): padrão transversal, ritmo, composição, representação de informações e gates.
