@@ -1,0 +1,4 @@
+# Produção oficial v2
+Entrada Remotion: index.jsx. Root.jsx registra HybridPilot (8 s). World.jsx transforma geometria de layouts de referência em meshes Three.js com materiais, luz, sombras, fog e vegetação instanciada; Stickman.jsx contém rig planar demonstrativo; timeline.mjs é contrato determinístico. HybridPilot.jsx integra ThreeCanvas, áudio local opcional e legendas por intervalos. Não usa o antigo compositor SVG.
+
+Leia [pipeline oficial](../docs/production-three-remotion.md) e [Master Prompt](../MASTER_PROMPT.md). Para cada novo filme, criar composição, shots, mundo/rig e recursos originais específicos, não editar piloto como se fosse a história. Usar IDs estáveis e manter source, timeline, versões, metadados e relatórios locais; vídeos e áudio privado fora do Git público. Comandos na raiz: npm install, npm run studio, npm run render:still, npm run render:smoke, npm run render:pilot. O piloto permanece não aprovado até instalação/render/auditoria reais.
