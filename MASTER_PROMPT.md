@@ -1,6 +1,6 @@
 # MASTER PROMPT — Que Rolê é Esse? | Stickman 2.5D
 
-**Versão 1.0 · Identidade artística e contrato de produção.**
+**Versão 1.1 · Identidade artística e contrato de produção.**
 Este arquivo é a instrução central de todos os vídeos do canal, independentemente do assunto, duração ou parte. Leia antes de desenhar, animar, editar ou auditar. Os documentos especializados detalham a execução; este arquivo define o padrão que não deve ser perdido.
 
 ## 0. Instrução de partida (leia primeiro)
@@ -49,7 +49,9 @@ Essas referências são ativos procedurais, não cenas obrigatórias. O tempo `t
 - Mantenha juntas, contato com chão e props; prenda objetos às âncoras corretas durante o movimento. Preservar identidade ao mudar plano, ângulo, expressão ou roupa prevista pela história.
 - Permitir personagens de épocas, espécies estilizadas e funções distintas quando necessários; harmonizar o acabamento com o universo V6. Não forçar personagens em planos puramente explicativos onde atrapalhem a compreensão.
 
-### Ambientes — ilustração cinematográfica, não fundo decorativo
+### Ambientes — Cinematic Hybrid 2.5D (obrigatório)
+**Personagens 2D da família V6 em mundos volumétricos, detalhados e personalizados.** O cenário deve ser construído como espaço físico ilustrado, não como imagem de fundo. Leia [direção de ambientes](docs/environment-direction.md) e [construção espacial](docs/environment-construction.md). Para cada plano, defina layout, perspectiva, escala, materiais, fonte de luz, sombras projetadas e de contato, profundidade, câmera e atmosfera antes de integrar o personagem. Use o [compositor espacial](library/environment/compositor.mjs) quando adequado; o [Environment Lab](environment-lab.html) é demonstrativo, não limite artístico. Os presets não substituem cenários originais. Para complexidade além do SVG, considere geometria 3D estilizada e composição com personagens 2D. Nunca alegue sombras/reflexos físicos sem implementação real.
+
 - Construa espaços reconhecíveis e narrativamente úteis (rua, interior, veículo, natureza, passado histórico, espaço, oceano etc.), com arquitetura/terreno, objetos, perspectiva e escala coerentes.
 - Distribua fundo distante, cenário intermediário, plano da ação, primeiro plano e atmosfera quando apropriado. Cada camada deve ter função; não lotar a tela com detalhes irrelevantes.
 - Use formas vetoriais originais, contornos compatíveis, gradientes controlados, materiais identificáveis, sombras de contato e profundidade atmosférica. Luz e sombras devem obedecer ao mesmo espaço. Evite fotografia, texturas desconexas, realismo incompatível e excesso de glow.
@@ -114,7 +116,7 @@ Quando a solicitação for apenas produzir, executar Etapa 1 e entregar ao audit
 ## 7. Checklist de identidade — antes de considerar um vídeo pronto
 
 - [ ] Reconhecível como a mesma família artística V6 em personagens, cenários, props e acabamento.
-- [ ] Ambientes contextualizados, com perspectiva e profundidade coerentes; sem colagem ou slideshow genérico.
+- [ ] Ambientes contextualizados, com perspectiva espacial, materiais reconhecíveis, iluminação de origem coerente, sombras projetadas e de contato e profundidade; sem colagem ou slideshow genérico. Revisão espacial e visual realizada.
 - [ ] Personagens atuam, interagem e reagem; movimentos naturais, contatos e identidade preservados.
 - [ ] Câmera, luz e efeitos têm intenção, foco e continuidade.
 - [ ] Gancho imediato, informação representada visualmente e payoff; ritmo dinâmico sem poluição.
