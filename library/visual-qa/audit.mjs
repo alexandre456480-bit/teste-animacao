@@ -35,6 +35,12 @@ export function inspectFrame(frame,viewport,config={}){
   if(!frame||!Number.isInteger(n)||n<0||!nonempty(frame.shot)||!Array.isArray(frame.elements)||!Array.isArray(frame.expected)){
     add("FRAME_SCHEMA","P0",[],"Missing frame index, shot, elements or expected IDs");return issues;
   }
+  for(const key of ["contacts","depthRules","allowedOverlaps"])if(frame[key]!==undefined&&!Array.isArray(frame[key])){
+    add("FRAME_SCHEMA","P0",[],"Invalid "+key);return issues;
+  }
+  if(frame.safeBox!==undefined&&(!validBox(frame.safeBox)||inside(frame.safeBox,viewport)<1-1e-9)){
+    add("FRAME_SCHEMA","P0",[],"Invalid safeBox");return issues;
+  }
   const items=new Map(),visible=[];
   for(const e of frame.elements){
     if(!e||!nonempty(e.id)||items.has(e.id)||!ROLES.has(e.role)||!validBox(e.box)||!finite(e.z)|| (e.opacity!==undefined&&(!finite(e.opacity)||e.opacity<0||e.opacity>1)) ||
@@ -55,16 +61,15 @@ export function inspectFrame(frame,viewport,config={}){
       if(clipped>o.maxClip)add("CLIPPING","P1",[e.id],"Element extends beyond viewport",{clipped});
     }
     if(["caption","text"].includes(e.role)&&frame.safeBox){
-      if(!validBox(frame.safeBox)||inside(frame.safeBox,viewport)<1-1e-9)add("FRAME_SCHEMA","P0",[],"Invalid safeBox");
-      else if(inside(e.box,frame.safeBox)<1-1e-9&&!nonempty(e.safeReason))add("UNSAFE_TEXT","P1",[e.id],"Text outside declared safe area");
+      if(inside(e.box,frame.safeBox)<1-1e-9&&!nonempty(e.safeReason))add("UNSAFE_TEXT","P1",[e.id],"Text outside declared safe area");
     }
   }
   for(const target of visible){
     const zones=target.protected??(target.role==="caption"?[target.box]:[]);
     for(const zone of zones)for(const front of visible){
-      if(front.id===target.id||front.role==="background"||front.z<=target.z||intentional(frame.allowedOverlaps,target.id,front.id))continue;
+      if(front.id===target.id||front.role==="background"||front.z<target.z||intentional(frame.allowedOverlaps,target.id,front.id))continue;
       const ratio=area(intersect(zone,front.box))/area(zone);
-      if(ratio>o.maxOcclusion)add("OCCLUSION","P1",[target.id,front.id],"Front element intersects protected region (AABB estimate)",{ratio,zone});
+      if(ratio>o.maxOcclusion)add(front.z===target.z?"LAYER_AMBIGUITY":"OCCLUSION","P1",[target.id,front.id],"Front element intersects protected region (AABB estimate)",{ratio,zone});
     }
   }
   for(const c of frame.contacts??[]){
