@@ -32,12 +32,12 @@ const keys=[[0,.015],[180,.064],[420,.16],[510,.22],[642,.34],[759,.43],[825,.5]
 // Position is a qualitative editorial mapping, not numerical PREM integration.
 export function depthAt(f){for(let i=1;i<keys.length;i++)if(f<=keys[i][0]){const [a,x]=keys[i-1],[b,y]=keys[i];return mix(x,y,clamp((f-a)/(b-a)))}return keys.at(-1)[1]}
 export function motionAt(f){const s=shotAt(f),i=s.index,u=s.u;const depth=depthAt(f);
-const roll=Math.PI*smooth((f-900)/90);const turn=Math.PI*smooth((f-1570)/190);
-const returning=f>=1560;let velocity=returning?-smooth((f-1560)/225):Math.sin(Math.PI*clamp(depth));
+const roll=Math.PI*smooth((f-900)/90);const turn=Math.PI*smooth((f-1425)/90);
+const returning=f>=1560;let velocity=returning?-Math.sin(Math.PI*(1-depth)):Math.sin(Math.PI*clamp(depth));
 let gravity=(depth<.5?-1:1)*Math.min(1,Math.pow(Math.abs(2*depth-1),.72)*1.18);
-let travel=f<1560?depth*360:360-(f-1560)*(f-1560)*.0011;
+let travel=f<1560?depth*360:360-61.4*Math.pow((f-1560)/239,2);
 let aperture=depth<.5?Math.min(68,2.9+depth*150):-Math.min(68,1.15+(1-depth)*150);
-if(i===21){aperture=-mix(1.6,5.15,smooth(u));travel=mix(travel,5.4,smooth((u-.75)/.25));}
+if(i===21){aperture=-mix(1.6,5.15,smooth(u));}
 let reach=i===1?Math.sin(Math.PI*u)*.92:i===19?smooth(u):i===20?1-smooth((u-.25)/.55):0;
 let expression=i<=2||i===21?"shock":i===9||i===11||i===12?"shock":i>=17&&i<=19?"hope":i===20?"dismay":"focus";
 let angle=.09*Math.sin(f*.07)*(velocity+.25)+turn;let bend=.2+.22*Math.sin(f*.065)*Math.abs(velocity);
