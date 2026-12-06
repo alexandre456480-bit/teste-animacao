@@ -15,7 +15,7 @@ npm run render:smoke
 npm run render:pilot
 npm run qa:pilot
 ```
-HybridPilot: 240 quadros, 8 s, 1080×1920, 30 fps, sem áudio por padrão. **Status: código inicial e testes puros verificados; instalação npm e render Chromium/MP4 pendentes por bloqueio de rede no ambiente de implementação.** Gerar lockfile após instalação; não alegar pipeline validado sem render real.
+HybridPilot: 240 quadros, 8 s, 1080×1920, 30 fps, sem áudio por padrão. **Status: render cloud com swangle validado no [run 47705557626](https://github.com/alexandre456480-bit/teste-animacao/actions/runs/47705557626): still e MP4 de 1s, 30 quadros a 540×960. MP4 recuperado e extraído no chat sem instalar no computador do usuário.** O workflow também oferece upload individual sem ZIP e opção manual de piloto completo (ainda não validados). O piloto integral e qualidade artística continuam pendentes. Gerar lockfile após instalação.
 
 ## Produção de vídeos — Que Rolê é Esse?
 Para qualquer tema de animação vertical sticker/stickman 2.5D, **comece pelo [MASTER_PROMPT.md](MASTER_PROMPT.md)** — identidade visual obrigatória, referência V6, linguagem cinematográfica e contrato de produção e auditoria. Os guias especializados complementam essa leitura.
@@ -111,4 +111,4 @@ Total: 87 opções (incluindo estados sem acessório, objeto ou efeito).
 `node --test tests/library.test.mjs` (Node 18+). Não requer npm install.
 
 ## Escopo histórico v0.1/v1
-Os módulos SVG históricos são referências procedurais, não renderizadores de produção. O pipeline v2 usa Three.js e Remotion para exportação MP4; a execução real do piloto ainda está pendente. O pacote espacial é original e provisório, baseado no tema do título. O vídeo específico aguarda MP4 autorizado para análise visual.
+Os módulos SVG históricos são referências procedurais, não renderizadores de produção. O pipeline v2 usa Three.js e Remotion para exportação MP4; o smoke real do piloto passou; render integral ainda pendente. O pacote espacial é original e provisório, baseado no tema do título. O vídeo específico aguarda MP4 autorizado para análise visual.
