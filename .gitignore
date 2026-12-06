@@ -3,3 +3,11 @@ frames/
 *.mp4
 *.mov
 __pycache__/
+node_modules/
+out/
+public/private/
+*.mp3
+*.wav
+*.m4a
+.env
+.env.*
