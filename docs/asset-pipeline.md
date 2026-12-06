@@ -6,7 +6,10 @@
 5. Projetar assets originais e independentes: silhueta, proporções, paleta, pontos de pivô, escala, estados, propriedades, compatibilidade, variantes. Adicionar ID ao catálogo e código ao módulo correspondente.
 6. Validar na galeria e em testes; só marcar como implementado quando existir renderização. Referenciar observações por ID se houver.
 
-## Convenções
+## Convenções v2 — novos assets
+A referência V6 é preservada. Para produção, geometria GLTF/GLB ou procedural Three.js, UVs e materiais definidos, metros lógicos, eixo Y para cima, pivôs e âncoras. Personagens 2D em planos/rigs ou texturas alfa originais, conforme [rig](character-rig.md). Animação indexada pelo frame Remotion, não relógio. Validar no pipeline oficial [Three.js + Remotion](production-three-remotion.md). As convenções abaixo pertencem ao arquivo SVG histórico.
+
+## Convenções históricas SVG
 SVG 360×640, coordenadas em pixels, origem superior esquerda; pivôs locais nas juntas; tempo em segundos. Configuração JSON contém apenas IDs estáveis. As cenas atuais são ilustrações com profundidade simulada, não malhas 3D. Para migrar para 3D real, criar adaptadores com GLTF/GLB, rig comum, unidades em metros, e animações com nomes equivalentes. Os controles atuais não implementam IK, colisão, tecido ou interação física entre objetos.
 
 ## Próximos pacotes
