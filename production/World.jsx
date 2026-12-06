@@ -29,7 +29,8 @@ function buildWorld(name){
    const spec=MATERIALS[m.material],mat=new THREE.MeshStandardMaterial({map:t,roughness:spec.roughness,metalness:m.material==="metal"?.2:0,side:THREE.DoubleSide});
    materials[m.material]=mat;resources.push(mat);
   }
-  const b=meshBuffers(m.faces),geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.Float32BufferAttribute(b.positions,3));geo.setAttribute("uv",new THREE.Float32BufferAttribute(b.uvs,2));geo.computeVertexNormals();geo.computeBoundingSphere();resources.push(geo);
+  const isDecal=world.decals.includes(m);const faces=isDecal?m.faces.map(f=>f.map(p=>({...p,y:p.y+(m.id.startsWith("dash")?.006:.002)}))):m.faces;
+  const b=meshBuffers(faces),geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.Float32BufferAttribute(b.positions,3));geo.setAttribute("uv",new THREE.Float32BufferAttribute(b.uvs,2));geo.computeVertexNormals();geo.computeBoundingSphere();resources.push(geo);
   let material=materials[m.material];if(m.emissive){material=material.clone();material.emissive.set(m.emissive);material.emissiveIntensity=.5;resources.push(material);}
   return {id:m.id,geometry:geo,material,castShadow:m.castShadow===true,receiveShadow:true};
  });
@@ -47,6 +48,19 @@ function DirectionalKey({mood}){
  const position=direction.map((v,i)=>v*18+target.position.getComponent(i));
  return <><primitive object={target}/><directionalLight position={position} target={target} color={light.tint} intensity={light.key*3} castShadow shadow-mapSize-width={2048} shadow-mapSize-height={2048} shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} shadow-camera-near={.5} shadow-camera-far={55} shadow-bias={-.00035} shadow-normalBias={.025}/></>;
 }
+function RoadDetail(){
+ const {geo,mat,matrices,colors}=useMemo(()=>{
+  const r=rng(14827),geo=new THREE.ConeGeometry(.045,.24,3),mat=new THREE.MeshStandardMaterial({color:"#FFFFFF",roughness:1});
+  const matrices=[],colors=[],dummy=new THREE.Object3D();
+  for(let i=0;i<950;i++){const x=(r()<.5?-1:1)*(2.4+r()*7),z=-2+r()*36,h=.45+r()*.8;
+   dummy.position.set(x,.12*h,z);dummy.rotation.set((r()-.5)*.25,r()*Math.PI*2,(r()-.5)*.3);dummy.scale.set(1,h,1);dummy.updateMatrix();matrices.push(dummy.matrix.clone());colors.push(new THREE.Color(["#557640","#6C914C","#8FA75B"][i%3]));}
+  return {geo,mat,matrices,colors};
+ },[]);
+ const ref=React.useRef(null);
+ useLayoutEffect(()=>{const m=ref.current;if(!m)return;matrices.forEach((v,i)=>{m.setMatrixAt(i,v);m.setColorAt(i,colors[i]);});m.instanceMatrix.needsUpdate=true;if(m.instanceColor)m.instanceColor.needsUpdate=true;m.computeBoundingSphere();},[matrices,colors]);
+ useEffect(()=>()=>{geo.dispose();mat.dispose();},[geo,mat]);
+ return <instancedMesh ref={ref} args={[geo,mat,matrices.length]} receiveShadow dispose={null}/>;
+}
 export function World({name,mood,children}){
  const data=useMemo(()=>buildWorld(name),[name]);
  useEffect(()=>()=>data.resources.forEach(r=>r.dispose()),[data]);
@@ -58,6 +72,7 @@ export function World({name,mood,children}){
  <DirectionalKey mood={mood}/>
  {data.world.lights.map(l=><pointLight key={l.id} position={XYZ(l.position)} color={l.color} intensity={l.intensity*12} distance={l.range} decay={2}/>)}
  {data.surfaces.map(m=><mesh key={m.id} name={m.id} geometry={m.geometry} material={m.material} castShadow={m.castShadow} receiveShadow={m.receiveShadow} dispose={null}/>)}
+ {name==="road"?<RoadDetail/>:null}
  {children}
  </>;
 }
