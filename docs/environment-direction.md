@@ -1,4 +1,4 @@
-# Direção de ambientes — Cinematic Hybrid 2.5D (v1)
+# Direção de ambientes — Cinematic Hybrid 2.5D (v2)
 Padrão artístico obrigatório para o Que Rolê é Esse?; complementa o [MASTER PROMPT](../MASTER_PROMPT.md). A V6 continua sendo referência absoluta de identidade dos personagens e linguagem gráfica. A melhoria é elevar a riqueza dos mundos em que eles vivem, não tornar os Stickmans realistas.
 
 ## DNA do ambiente
@@ -10,8 +10,8 @@ Padrão artístico obrigatório para o Que Rolê é Esse?; complementa o [MASTER
 - Cenário reage à história: preservar posição dos objetos entre planos e mudanças de horário/clima, salvo mudança narrativa. Chuva, poeira, névoa e luz têm escala, velocidade e intenção.
 - Cada mundo é original e adequado à história; presets demonstram técnicas, não restringem o tema. Não copiar composição exata das referências.
 
-## Decisão por complexidade
-Use SVG em camadas para plano simples e composição desenhada. Use o [compositor espacial](../library/environment/compositor.mjs) para superfícies/arquitetura, variação de câmera, perspectiva e sombras no chão. Para câmeras amplas, geometria interpenetrante, sombras em paredes, reflexos reais ou cenas volumétricas complexas, usar renderer 3D estilizado externo quando disponível; preservar personagens 2D e identidade. O helper atual não é motor físico nem z-buffer.
+## Engine oficial
+Novos vídeos usam Three.js com React Three Fiber dentro do Remotion. Modele espaço e superfícies em 3D, com materiais/texturas, iluminação e shadow maps; personagem permanece 2D articulado ou textura alfa de pose original. Elementos SVG são arte, não o compositor de vídeo. O compositor espacial SVG v1 é referência histórica; aproveite dados de geometria via adaptador quando úteis. Leia [pipeline oficial](production-three-remotion.md). Não voltar ao método antigo por simplicidade ou falha de ambiente.
 
 ## Sete componentes de planejamento
 1. Céu/horizonte e clima.
