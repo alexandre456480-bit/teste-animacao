@@ -28,7 +28,7 @@ export const SHOTS=Object.freeze(rows.map(([start,end,world,density,intent],inde
 export const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));export const mix=(a,b,t)=>a+(b-a)*t;
 export const smooth=x=>{let t=clamp(x);return t*t*(3-2*t)};
 export function shotAt(f){if(!Number.isInteger(f)||f<0||f>=FRAMES)throw Error("invalid frame");const s=SHOTS.find(x=>f>=x.start&&f<x.end);return {...s,u:(f-s.start)/(s.end-s.start-1),local:f-s.start}}
-const keys=[[0,.015],[180,.064],[420,.16],[510,.22],[642,.34],[759,.43],[825,.5],[900,.57],[990,.67],[1110,.82],[1200,.94],[1275,.975],[1350,.996],[1425,1],[1515,1],[1560,1],[1665,.977],[1799,.985]];
+const keys=[[0,.015],[180,.064],[420,.16],[510,.22],[642,.34],[759,.43],[825,.5],[900,.57],[990,.67],[1110,.82],[1200,.94],[1275,.975],[1350,.996],[1425,1],[1515,1],[1560,1],[1665,.997],[1799,.985]];
 // Position is a qualitative editorial mapping, not numerical PREM integration.
 export function depthAt(f){for(let i=1;i<keys.length;i++)if(f<=keys[i][0]){const [a,x]=keys[i-1],[b,y]=keys[i];return mix(x,y,clamp((f-a)/(b-a)))}return keys.at(-1)[1]}
 export function motionAt(f){const s=shotAt(f),i=s.index,u=s.u;const depth=depthAt(f);
@@ -37,14 +37,14 @@ const returning=f>=1560;let velocity=returning?-smooth((f-1560)/225):Math.sin(Ma
 let gravity=(depth<.5?-1:1)*Math.min(1,Math.pow(Math.abs(2*depth-1),.72)*1.18);
 let travel=f<1560?depth*360:360-(f-1560)*(f-1560)*.0011;
 let aperture=depth<.5?Math.min(68,2.9+depth*150):-Math.min(68,1.15+(1-depth)*150);
-if(i===21){aperture=-mix(2.2,2.9,smooth(u));travel=mix(travel,5.4,smooth((u-.75)/.25));}
+if(i===21){aperture=-mix(1.6,5.15,smooth(u));travel=mix(travel,5.4,smooth((u-.75)/.25));}
 let reach=i===1?Math.sin(Math.PI*u)*.92:i===19?smooth(u):i===20?1-smooth((u-.25)/.55):0;
 let expression=i<=2||i===21?"shock":i===9||i===11||i===12?"shock":i>=17&&i<=19?"hope":i===20?"dismay":"focus";
 let angle=.09*Math.sin(f*.07)*(velocity+.25)+turn;let bend=.2+.22*Math.sin(f*.065)*Math.abs(velocity);
 if(i===21){const k=smooth((u-.70)/.30);reach=mix(reach,0,k);angle=mix(angle,Math.PI+.09*Math.sin(0),k);bend=mix(bend,.2,k);}
 return {depth,roll,turn,velocity,gravity,travel,aperture,reach,expression,angle,bend,returning}}
 const cam=[
-[[1.55,2.45,3.1],[1.2,1.7,3.05],[0,.10,0],[0,.1,0],47],
+[[1.55,-2.45,3.1],[1.2,-1.7,3.05],[0,.55,0],[0,.2,0],47],
 [[2.2,.9,2.45],[2.0,.8,2.4],[.35,.55,0],[.45,.58,0],39],
 [[0,0,0.18],[0,-.2,.18],[0,10,0],[0,10,0],47],
 [[0,1.2,9.5],[0,.45,8.9],[0,0,0],[0,0,0],42],
@@ -65,7 +65,7 @@ const cam=[
 [[1.1,-1.4,2.1],[.9,-1.35,2.0],[0,-.58,0],[0,-.62,0],34],
 [[1.8,-.65,2.65],[1.5,-.55,2.7],[.3,-.1,0],[.45,-.2,0],42],
 [[.9,-.45,3.1],[1.3,-1.25,3.1],[0,0,0],[0,-.1,0],43],
-[[1.3,-1.25,3.1],[-1.55,-2.45,3.1],[0,-.1,0],[0,-.1,0],47]
+[[1.3,-1.25,3.1],[-1.55,2.45,3.1],[0,-.1,0],[0,-.55,0],47]
 ];
-export function cameraAt(f){const s=shotAt(f),[a,b,c,d,fov]=cam[s.index],u=smooth(s.u),p=motionAt(f);const eye=a.map((v,j)=>mix(v,b[j],u)),target=c.map((v,j)=>mix(v,d[j],u));let up=s.world==="earth"?[0,1,0]:s.index===2||s.index===16?[0,0,s.index===2?-1:1]:[-Math.sin(p.roll),Math.cos(p.roll),0];if(s.index===21){let k=smooth((s.u-.7)/.3);eye[0]=mix(eye[0],-1.55,k);eye[1]=mix(eye[1],-2.45,k);eye[2]=mix(eye[2],3.1,k);target[0]=mix(target[0],0,k);target[1]=mix(target[1],-.10,k)}return {eye,target,up,fov}}
+export function cameraAt(f){const s=shotAt(f),[a,b,c,d,fov]=cam[s.index],u=smooth(s.u),p=motionAt(f);const eye=a.map((v,j)=>mix(v,b[j],u)),target=c.map((v,j)=>mix(v,d[j],u));let up=s.world==="earth"?[0,1,0]:s.index===2||s.index===16?[0,0,s.index===2?-1:1]:[-Math.sin(p.roll),Math.cos(p.roll),0];if(s.index===21){let k=smooth((s.u-.7)/.3);eye[0]=mix(eye[0],-1.55,k);eye[1]=mix(eye[1],2.45,k);eye[2]=mix(eye[2],3.1,k);target[0]=mix(target[0],0,k);target[1]=mix(target[1],-.55,k)}return {eye,target,up,fov}}
 let end=0;for(const s of SHOTS){if(s.start!==end||s.end<=s.start)throw Error("timeline gap");end=s.end}if(end!==FRAMES)throw Error("duration");
