@@ -33,6 +33,15 @@ Código: [library/cinematic/direction.mjs](library/cinematic/direction.mjs), sem
 Laboratório: após iniciar o servidor abaixo, acesse [cinematic-lab.html](cinematic-lab.html) em http://localhost:8000/cinematic-lab.html para experimentar e avançar/retroceder no tempo. O laboratório não exporta MP4; a mixagem e a composição final continuam no pipeline de cada produção.
 Testes: `node --test tests/cinematic.test.mjs`; regressão V6: `node --test tests/v6.test.mjs`.
 
+## Cinematic Hybrid 2.5D — ambientes espaciais (v1)
+Personagens V6 em mundos volumétricos originais: geometria 3D simplificada projetada em SVG, materiais por superfície, luz, sombras no solo, clima, câmera espacial e foco aproximado. Quatro presets de demonstração (estrada, Velho Oeste, escritório, litoral), quatro estados de luz/clima, 17 materiais. Sem dependências externas; V6 permanece intacta.
+
+- [Direção de ambientes](docs/environment-direction.md) · [Construção e API](docs/environment-construction.md) · [Iluminação](docs/lighting-and-shadows.md) · [Materiais](docs/material-system.md)
+- [Estudo dos vídeos de referência](docs/environment-reference-study.md)
+- [Environment Lab](environment-lab.html): iniciar servidor abaixo e abrir http://localhost:8000/environment-lab.html; permite selecionar personagens V6 e ajustar câmera/luz/clima.
+- [Módulos](library/environment/) · testes: `node --test tests/environment.test.mjs`.
+- Limites: ordenação aproximada de faces, sombras no piso plano, sem z-buffer ou física de reflexos. Inspeção espacial é complementar ao Visual QA; não aprova vídeos.
+
 ## Visual QA e Treinador Master (v1)
 Produção → V1 + fonte + metadados → auditoria independente → correção → V2+ e reinspeção → entrega. O Treinador Master usa os relatórios para melhorias permanentes, com testes de regressão.
 
