@@ -1,0 +1,27 @@
+{
+  "name": "que-role-e-esse-studio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "studio": "remotion studio production/index.jsx",
+    "render:pilot": "remotion render production/index.jsx HybridPilot out/hybrid-pilot.mp4 --gl=angle --concurrency=1 --codec=h264",
+    "render:still": "remotion still production/index.jsx HybridPilot out/hybrid-still.png --frame=90 --gl=angle",
+    "render:smoke": "remotion render production/index.jsx HybridPilot out/hybrid-smoke.mp4 --frames=0-29 --scale=0.5 --gl=angle --concurrency=1 --codec=h264",
+    "test": "node --test tests/*.test.mjs",
+    "test:production": "node --test tests/production.test.mjs",
+    "qa:pilot": "python scripts/visual-pixel-scan.py out/hybrid-pilot.mp4 out/hybrid-pixel-report.json --expected-frames 240"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/three": "4.0.539",
+    "remotion": "4.0.539",
+    "@react-three/fiber": "8.18.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.174.0"
+  }
+}
