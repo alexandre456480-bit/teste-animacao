@@ -1,4 +1,5 @@
 import {test} from "node:test";
+import {readFileSync,readdirSync} from "node:fs";
 import assert from "node:assert/strict";
 import {SHOTS,FRAME_COUNT,FPS,shotAt,validateShots,evaluatePose,evaluateCamera,meshBuffers} from "../production/timeline.mjs";
 import {makeWorld,PRESETS} from "../library/environment/presets.mjs";
@@ -20,4 +21,15 @@ test("reflection reverses winding and preserves upward normals",()=>{
  const b=meshBuffers([[{x:0,y:0,z:0},{x:0,y:0,z:1},{x:1,y:0,z:1},{x:1,y:0,z:0}]]);
  const p=b.positions,u=[p[3]-p[0],p[4]-p[1],p[5]-p[2]],v=[p[6]-p[0],p[7]-p[1],p[8]-p[2]];
  assert.ok(u[2]*v[0]-u[0]*v[2]>0);
+});
+
+test("new production imports official renderer and excludes legacy video path",()=>{
+ const root=new URL("../production/",import.meta.url);
+ const files=readdirSync(root).filter(f=>/\.(jsx|mjs)$/.test(f));
+ const src=files.map(f=>readFileSync(new URL(f,root),"utf8")).join("\n");
+ assert.ok(src.includes('from "@remotion/three"')&&src.includes("<ThreeCanvas")&&src.includes("useCurrentFrame()"));
+ assert.ok(!/environment\/compositor\.mjs|requestAnimationFrame\s*\(|Math\.random\s*\(|\buseFrame\s*\(/.test(src));
+ const pkg=JSON.parse(readFileSync(new URL("../package.json",import.meta.url),"utf8"));
+ assert.equal(pkg.dependencies.remotion,pkg.dependencies["@remotion/three"]);
+ assert.equal(pkg.dependencies.remotion,pkg.dependencies["@remotion/cli"]);
 });
