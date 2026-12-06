@@ -2,10 +2,11 @@
 Biblioteca inicial de protótipos originais para storytelling animado, inspirada na linguagem de personagens simples e ambientes com profundidade. Não é uma extração dos modelos do Ricks Clips.
 
 ## Produção de vídeos — Que Rolê é Esse?
-Para qualquer tema de animação vertical sticker/stickman 2.5D, comece por aqui:
+Para qualquer tema de animação vertical sticker/stickman 2.5D, **comece pelo [MASTER_PROMPT.md](MASTER_PROMPT.md)** — identidade visual obrigatória, referência V6, linguagem cinematográfica e contrato de produção e auditoria. Os guias especializados complementam essa leitura.
 
 | Documento | Quando usar |
 | --- | --- |
+| [MASTER_PROMPT.md](MASTER_PROMPT.md) | Primeira leitura: identidade, personagens, ambientes, biblioteca, animação, câmera, retenção e entrega. |
 | [Direção visual e retenção](docs/visual-direction.md) | Antes de escrever, planejar ou animar: gancho, ritmo, composição, informações, microganchos e qualidade. |
 | [Modelo de beats visuais](docs/visual-beat-template.md) | Para organizar a narração, ações, câmera, camadas, legendas, frames e continuidade de cada vídeo. |
 | [Atlas V6](atlas.html) / [catálogo](library/v6/catalog.json) | Selecionar assets originais já disponíveis (594 registros cumulativos na V6). |
