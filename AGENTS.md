@@ -3,6 +3,9 @@
 ## Leitura obrigatória — começar aqui
 Para qualquer trabalho criativo, produção ou auditoria, leia primeiro o [MASTER_PROMPT.md](MASTER_PROMPT.md). Ele define o DNA obrigatório de Stickman/sticker 2.5D, a hierarquia de decisões, a referência artística V6 e o fluxo de execução. Não interprete o estilo apenas pelo nome: use o atlas, catálogo e geometria reais. Depois consulte os guias especializados abaixo. Para manutenção técnica, preserve os mesmos princípios de identidade e compatibilidade.
 
+## Ambientes cinematográficos (leitura obrigatória)
+Consultar [direção de ambientes](docs/environment-direction.md), [construção espacial](docs/environment-construction.md), [iluminação](docs/lighting-and-shadows.md) e [materiais](docs/material-system.md). Personagem 2D V6, mundo volumétrico personalizado. Definir câmera/layout, geometria, materiais, luz, sombras de contato/projetadas, atmosfera e continuidade. Usar [environment/](library/environment/) quando adequado, preservar V6. Executar inspeção espacial e Visual QA; não confundir presets com limite de criação nem compositor SVG com motor físico 3D.
+
 ## Papéis e entrega
 - Animation Producer (etapa 1): seguir direção e produzir V1, fonte, timeline, storyboard, metadados e mídia real autorizada. Executar pré-check; V1 permanece preliminar.
 - Visual Quality Engineer (etapa 2): ler [Visual QA](docs/visual-qa.md), [catálogo de erros](docs/visual-error-catalog.md) e [correção](docs/correction-protocol.md); inspecionar render e metadados, corrigir fonte e re-renderizar. Não aprovar P0/P1 pendente ou revisão ausente.
