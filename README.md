@@ -1,5 +1,21 @@
-# Animation Asset Lab
+# Que Rolê é Esse? — Animation Studio v2
 Biblioteca inicial de protótipos originais para storytelling animado, inspirada na linguagem de personagens simples e ambientes com profundidade. Não é uma extração dos modelos do Ricks Clips.
+
+## Produção oficial — Three.js + Remotion
+**Novos vídeos devem usar o pipeline v2, não o compositor SVG antigo.** A V6 (594 assets) permanece referência visual. Three.js renderiza mundo e personagens cutout 2D; Remotion controla timeline e exporta MP4; Python/FFmpeg auditam.
+ 
+- [Pipeline oficial v2](docs/production-three-remotion.md) · [Rig de personagens](docs/character-rig.md) · [Código de produção](production/README.md)
+- Node 22+, npm, Python e FFmpeg/ffprobe. Instalar e testar:
+```sh
+npm install
+npm test
+npm run studio
+npm run render:still
+npm run render:smoke
+npm run render:pilot
+npm run qa:pilot
+```
+HybridPilot: 240 quadros, 8 s, 1080×1920, 30 fps, sem áudio por padrão. **Status: código inicial e testes puros verificados; instalação npm e render Chromium/MP4 pendentes por bloqueio de rede no ambiente de implementação.** Gerar lockfile após instalação; não alegar pipeline validado sem render real.
 
 ## Produção de vídeos — Que Rolê é Esse?
 Para qualquer tema de animação vertical sticker/stickman 2.5D, **comece pelo [MASTER_PROMPT.md](MASTER_PROMPT.md)** — identidade visual obrigatória, referência V6, linguagem cinematográfica e contrato de produção e auditoria. Os guias especializados complementam essa leitura.
@@ -13,7 +29,7 @@ Para qualquer tema de animação vertical sticker/stickman 2.5D, **comece pelo [
 | [Pipeline de assets](docs/asset-pipeline.md) | Criar novos elementos quando a história exigir. |
 | [AGENTS.md](AGENTS.md) | Instruções de entrada para agentes de produção e manutenção. |
 
-Fluxo: briefing → áudio final → beats visuais → assets/composição → animatic → timeline por frames → render → revisão. A direção é independente do tema e não exige um número fixo de cortes. O guia e o modelo são documentação de produção; não acrescentam um exportador de vídeo ao laboratório.
+Fluxo: briefing → áudio final → beats visuais → assets/composição → animatic → timeline por frames → render → revisão. A direção é independente do tema e não exige um número fixo de cortes. O exportador oficial está em production/ (Remotion); os laboratórios históricos são somente referências.
 
 ## Sistema cinematográfico 2.5D (v1)
 A direção visual é complementada por oito guias, helpers determinísticos e um laboratório interativo. A biblioteca V6 permanece independente.
@@ -33,7 +49,7 @@ Código: [library/cinematic/direction.mjs](library/cinematic/direction.mjs), sem
 Laboratório: após iniciar o servidor abaixo, acesse [cinematic-lab.html](cinematic-lab.html) em http://localhost:8000/cinematic-lab.html para experimentar e avançar/retroceder no tempo. O laboratório não exporta MP4; a mixagem e a composição final continuam no pipeline de cada produção.
 Testes: `node --test tests/cinematic.test.mjs`; regressão V6: `node --test tests/v6.test.mjs`.
 
-## Cinematic Hybrid 2.5D — ambientes espaciais (v1)
+## Arquivo histórico — ambientes espaciais SVG (v1, legado)
 Personagens V6 em mundos volumétricos originais: geometria 3D simplificada projetada em SVG, materiais por superfície, luz, sombras no solo, clima, câmera espacial e foco aproximado. Quatro presets de demonstração (estrada, Velho Oeste, escritório, litoral), quatro estados de luz/clima, 17 materiais. Sem dependências externas; V6 permanece intacta.
 
 - [Direção de ambientes](docs/environment-direction.md) · [Construção e API](docs/environment-construction.md) · [Iluminação](docs/lighting-and-shadows.md) · [Materiais](docs/material-system.md)
@@ -61,7 +77,7 @@ python scripts/visual-pixel-scan.py video-v1.mp4 pixel-report-v1.json --expected
 ```
 A contagem 1800 é exemplo de 60s a 30 fps. A auditoria exige metadados produzidos pelo compositor; o scan de pixels exige FFmpeg. Nenhum script substitui análise artística, inspeção audiovisual ou aprovação final. V6 permanece independente.
 
-## Rodar
+## Rodar laboratórios históricos (não produzir vídeos novos aqui)
 ```sh
 python -m http.server 8000
 ```
@@ -94,5 +110,5 @@ Total: 87 opções (incluindo estados sem acessório, objeto ou efeito).
 ## Testes
 `node --test tests/library.test.mjs` (Node 18+). Não requer npm install.
 
-## Escopo
-SVG 2.5D procedural, não modelos 3D reais nem reprodução fiel de vídeo de terceiro. Sem captura de áudio ou exportação MP4 nesta versão. O pacote espacial é original e provisório, baseado no tema do título. O vídeo específico aguarda MP4 autorizado para análise visual.
+## Escopo histórico v0.1/v1
+Os módulos SVG históricos são referências procedurais, não renderizadores de produção. O pipeline v2 usa Three.js e Remotion para exportação MP4; a execução real do piloto ainda está pendente. O pacote espacial é original e provisório, baseado no tema do título. O vídeo específico aguarda MP4 autorizado para análise visual.
