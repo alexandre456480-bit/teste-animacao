@@ -1,6 +1,6 @@
 # MASTER PROMPT — Que Rolê é Esse? | Stickman 2.5D
 
-**Versão 2.0 · Identidade artística e contrato de produção.**
+**Versão 2.1 · Identidade artística e contrato de produção.**
 Este arquivo é a instrução central de todos os vídeos do canal, independentemente do assunto, duração ou parte. Leia antes de desenhar, animar, editar ou auditar. Os documentos especializados detalham a execução; este arquivo define o padrão que não deve ser perdido.
 
 ## 0. Instrução de partida (leia primeiro)
@@ -20,6 +20,9 @@ Se houver conflito real ou impossibilidade técnica, preserve os requisitos expl
 
 ## Pipeline oficial obrigatório — Three.js + Remotion
 **Toda nova produção de vídeo deve usar Three.js + React Three Fiber para o mundo/personagens e Remotion + @remotion/three para composição, timeline e renderização.** JavaScript controla estados; Python e FFmpeg auditam e processam mídia. Leia [pipeline oficial v2](docs/production-three-remotion.md) e [rig 2D](docs/character-rig.md). A V6 é referência artística e pode fornecer arte vetorial/poses; não é o motor de produção final. O compositor SVG antigo, os laboratórios históricos e a captura de páginas/frames por temporizador não são alternativas para novas entregas. SVG continua válido como arte dentro da composição oficial. Em caso de bloqueio, corrigir infraestrutura ou declarar entrega preliminar; não voltar silenciosamente ao método antigo.
+
+## Renderização pelo chat — GitHub Actions obrigatório
+O caminho principal para produzir no ChatGPT é o [render na nuvem](docs/cloud-render.md). A falta de npm local não é motivo para interromper a criação. Escreva o código original no GitHub autorizado, registre a Composition em production/Root.jsx e envie production/render-request.json por último. O push dispara a renderização integral da composição solicitada com swangle; consulte o run e recupere o artefato MP4. Não utilizar apenas o piloto, não exigir instalação no PC e não publicar fontes/mídia privada. Caso o acesso GitHub esteja indisponível, comunicar esse bloqueio específico.
 
 ## 1. Preparação obrigatória: ancorar no estilo real
 
