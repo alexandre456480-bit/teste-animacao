@@ -16,3 +16,6 @@ Mantido pelo [Treinador Master](../docs/master-trainer.md). Casos reais somente 
 - Teste positivo + caso válido que não deve disparar:
 - Commits, testes realmente executados, compatibilidade e limitações:
 - Resultado em próximas produções / recorrência:
+
+## Evolução de direção artística
+- **ENV-001 — ambientes volumétricos:** estudo dos três MP4s (5520 quadros processados, 374 amostras visuais) em [environment-reference-study.md](../docs/environment-reference-study.md). Decisão: preservar Stickman V6, elevar perspectiva, geometria, materiais, luz e sombras. Implementação em [library/environment/](../library/environment/), regras no Master Prompt v1.1. Evidência técnica: [testes](../tests/environment.test.mjs), seis grupos aprovados em V8, 48 amostras de SVG geradas em quatro mundos × quatro atmosferas × três posições de câmera; integração de quatro SVGs reais V6 verificada por código. Estado: implementação técnica verificada; comparação visual em navegador e uso em vídeo final pendentes. Não é incidente real nem prova de qualidade estética equivalente às referências.
