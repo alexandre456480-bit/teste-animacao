@@ -15,7 +15,10 @@ npm run render:smoke
 npm run render:pilot
 npm run qa:pilot
 ```
-HybridPilot: 240 quadros, 8 s, 1080×1920, 30 fps, sem áudio por padrão. **Status: render cloud com swangle validado no [run 47705557626](https://github.com/alexandre456480-bit/teste-animacao/actions/runs/47705557626): still e MP4 de 1s, 30 quadros a 540×960. MP4 recuperado e extraído no chat sem instalar no computador do usuário.** O workflow também oferece upload individual sem ZIP e opção manual de piloto completo (ainda não validados). O piloto integral e qualidade artística continuam pendentes. Gerar lockfile após instalação.
+HybridPilot: 240 quadros, 8 s, 1080×1920, 30 fps, sem áudio por padrão. **Status: render cloud com swangle validado no [run 47705557626](https://github.com/alexandre456480-bit/teste-animacao/actions/runs/47705557626): still e MP4 de 1s, 30 quadros a 540×960. MP4 recuperado e extraído no chat sem instalar no computador do usuário.** O workflow também oferece upload individual sem ZIP (validado no run 47705718629) e opção manual de piloto completo (ainda não validada). O piloto integral e qualidade artística continuam pendentes. Gerar lockfile após instalação.
+
+## Produção pelo ChatGPT — sem instalação local
+**[Procedimento obrigatório de render na nuvem](docs/cloud-render.md).** Registrar nova composição e atualizar production/render-request.json como último commit; [workflow Render production MP4](.github/workflows/render-production.yml) instala dependências, renderiza a composição solicitada com swangle, verifica especificações e publica MP4 + relatório. Recuperar o arquivo pelo conector GitHub. Não interromper produção por npm local indisponível. O smoke e upload individual já passaram; a generalização para novas composições está em validação.
 
 ## Produção de vídeos — Que Rolê é Esse?
 Para qualquer tema de animação vertical sticker/stickman 2.5D, **comece pelo [MASTER_PROMPT.md](MASTER_PROMPT.md)** — identidade visual obrigatória, referência V6, linguagem cinematográfica e contrato de produção e auditoria. Os guias especializados complementam essa leitura.
