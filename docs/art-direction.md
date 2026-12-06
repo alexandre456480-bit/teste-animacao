@@ -22,3 +22,6 @@ Stickman/sticker original: cabeça clara arredondada, contorno escuro expressivo
 6. Compare primeiro e último quadro de cada plano; roupa, escala, pivôs e objetos precisam permanecer coerentes.
 
 Não substituir cenário por fundo vazio e sticker central salvo intenção gráfica. Evitar esticar SVG, gradientes aleatórios, excesso de brilho, clipart genérico e mistura de estilos. A assinatura vem do desenho, ritmo e humor, não de uma vinheta. Referências externas inspiram princípios, não cópia de layouts ou personagens. Escolher paleta em [cores e emoções](color-and-emotion.md).
+
+## Ambientes híbridos 2.5D
+A profundidade deve nascer da geometria/layout, dos materiais e da luz, não apenas de parallax. Aplicar [direção de ambientes](environment-direction.md) e [construção espacial](environment-construction.md). Personagens preservam a identidade V6; o mundo ganha volume, materiais localizados, sombras projetadas e de contato, atmosfera e perspectiva coerentes. Os presets são exemplos de construção, não o acabamento máximo.
