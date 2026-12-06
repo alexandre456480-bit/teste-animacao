@@ -49,16 +49,16 @@ export function renderEnvironment(world,{mood="day",camera=world.camera,time=0,a
  const lightingOpts={fogNear:world.fogNear??15,fogFar:world.fogFar??65};
  const fog=(depth)=>clamp((depth-lightingOpts.fogNear)/(lightingOpts.fogFar-lightingOpts.fogNear));
  const blur=(depth)=>focusDepth===null?0:Math.min(2,Math.floor(Math.abs(depth-focusDepth)/Math.max(3,focusDepth)*1.8));
- function faceItem(face,material,allowBack=false){
+ function faceItem(face,material,allowBack=false,emissive=null){
   const mat=MATERIALS[material];if(!mat)throw new RangeError("unknown material "+material);
   const n=normal(face),mid=centroid(face);if(!allowBack&&dot(n,sub(c.eye,mid))<=0)return null;
   const q=projectPolygon(face,c);if(!q)return null;
-  const color=shade(mat.base,n,look,q.depth,lightingOpts),id="envclip"+seq++,marks=texture(face,mat,c,q.depth,seq*971);
+  const color=emissive??shade(mat.base,n,look,q.depth,{...lightingOpts,point:mid,lights:world.lights??[]}),id="envclip"+seq++,marks=texture(face,mat,c,q.depth,seq*971);
   return {depth:q.depth,art:poly(q.points,color)+(marks?'<defs><clipPath id="'+id+'">'+poly(q.points,"#fff")+'</clipPath></defs><g clip-path="url(#'+id+')">'+marks+'</g>':"")};
  }
  for(const mesh of [world.ground,...world.decals])for(const f of mesh.faces){const q=faceItem(f,mesh.material,true);if(q)surface.push(q.art);}
  for(const mesh of world.meshes){
-  for(const f of mesh.faces){const q=faceItem(f,mesh.material);if(q)draw.push(q);}
+  for(const f of mesh.faces){const q=faceItem(f,mesh.material,false,mesh.emissive);if(q)draw.push(q);}
   if(mesh.castShadow&&mesh.vertices.every(p=>p.y>=ground-1e-8)){
    const q=projectPolygon(shadowPolygon(mesh.vertices,light,ground),c);
    if(q)shadows.push(poly(q.points,"#1A2634",'opacity="'+fmt(shadowOpacity(look)*(1-fog(q.depth)*.7))+'"'));
@@ -88,7 +88,17 @@ export function renderEnvironment(world,{mood="day",camera=world.camera,time=0,a
    else fx+='<circle cx="'+fmt(x)+'" cy="'+fmt(y)+'" r="'+fmt(.5+rng()*1.5)+'" fill="#F8D8A5" opacity=".28"/>';
   }
  }
- const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs><linearGradient id="envsky" x2="0%" y2="100%"><stop stop-color="'+look.sky+'"/><stop offset="1" stop-color="'+look.horizon+'"/></linearGradient><filter id="envblur1"><feGaussianBlur stdDeviation=".7"/></filter><filter id="envblur2"><feGaussianBlur stdDeviation="1.6"/></filter></defs><rect width="'+W+'" height="'+H+'" fill="url(#envsky)"/>'+surface.join("")+shadows.join("")+contacts.join("")+scene+fx+'</svg>';
+ // Fine terrain marks in fixed world coordinates, visible only near camera.
+ const detail=[],rng=random(9127),layers=[world.ground,...world.decals];
+ for(let iz=-8;iz<27;iz++)for(let ix=-13;ix<13;ix++)for(let k=0;k<4;k++){
+   const x=ix+rng(),z=iz+rng(),p=V(x,ground+.012,z);
+   const layer=[...layers].reverse().find(m=>{const v=m.vertices;return x>=Math.min(...v.map(q=>q.x))&&x<=Math.max(...v.map(q=>q.x))&&z>=Math.min(...v.map(q=>q.z))&&z<=Math.max(...v.map(q=>q.z));});
+   const mat=MATERIALS[layer?.material];if(!mat||!["grass","speckle","wave"].includes(mat.pattern))continue;
+   const a=project(p,c),b=project(add(p,V(mat.pattern==="wave"?.14:.03,mat.pattern==="grass"?.045:0,.035)),c);
+   if(!a||!b||a.x<0||a.x>W||a.y<0||a.y>H||a.depth>30)continue;
+   detail.push(line(a,b,blend(mat.base,k%3===0?"#FFFFFF":"#182B24",.35),.55,fmt(.24*(1-fog(a.depth)))));
+ }
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs><linearGradient id="envsky" x2="0%" y2="100%"><stop stop-color="'+look.sky+'"/><stop offset="1" stop-color="'+look.horizon+'"/></linearGradient><filter id="envblur1"><feGaussianBlur stdDeviation=".7"/></filter><filter id="envblur2"><feGaussianBlur stdDeviation="1.6"/></filter></defs><rect width="'+W+'" height="'+H+'" fill="url(#envsky)"/>'+surface.join("")+detail.join("")+shadows.join("")+contacts.join("")+scene+fx+'</svg>';
  return {svg,actors,lighting:look,stats:{faces:draw.length,shadowPolygons:shadows.length,contactPolygons:contacts.length}};
 }
 function hullGround(p){
