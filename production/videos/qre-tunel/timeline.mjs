@@ -63,9 +63,9 @@ const cam=[
 [[.1,.15,.15],[.1,-.1,.15],[0,-10,0],[0,-10,0],47],
 [[1.5,-2.0,3.0],[1.2,-1.65,3.05],[0,-.1,0],[0,-.15,0],48],
 [[1.1,-1.4,2.1],[.9,-1.35,2.0],[0,-.58,0],[0,-.62,0],34],
-[[1.8,-.65,2.65],[1.5,-.55,2.7],[.3,-.1,0],[.45,-.2,0],42],
+[[1.8,-.65,2.80],[1.5,-.55,2.85],[.25,-.1,0],[.36,-.2,0],46],
 [[.9,-.45,3.1],[1.3,-1.25,3.1],[0,0,0],[0,-.1,0],43],
 [[1.3,-1.25,3.1],[-1.55,2.45,3.1],[0,-.1,0],[0,-.55,0],47]
 ];
-export function cameraAt(f){const s=shotAt(f),[a,b,c,d,fov]=cam[s.index],u=smooth(s.u),p=motionAt(f);const eye=a.map((v,j)=>mix(v,b[j],u)),target=c.map((v,j)=>mix(v,d[j],u));let up=s.world==="earth"?[0,1,0]:s.index===2||s.index===16?[0,0,s.index===2?-1:1]:[-Math.sin(p.roll),Math.cos(p.roll),0];if(s.index===21){let k=smooth((s.u-.7)/.3);eye[0]=mix(eye[0],-1.55,k);eye[1]=mix(eye[1],2.45,k);eye[2]=mix(eye[2],3.1,k);target[0]=mix(target[0],0,k);target[1]=mix(target[1],-.55,k)}return {eye,target,up,fov}}
+export function cameraAt(f){const s=shotAt(f),[a,b,c,d,fov]=cam[s.index],u=smooth(s.u),p=motionAt(f);const eye=a.map((v,j)=>mix(v,b[j],u)),target=c.map((v,j)=>mix(v,d[j],u));let up=s.world==="earth"?[0,1,0]:s.index===2||s.index===16?[0,0,s.index===2?-1:1]:[-Math.sin(p.roll),Math.cos(p.roll),0];if(s.index===19){const swing=Math.sin(p.turn);eye[0]-=.38*swing;eye[2]+=.55*swing;target[0]-=.60*swing;}if(s.index===21){let k=smooth((s.u-.7)/.3);eye[0]=mix(eye[0],-1.55,k);eye[1]=mix(eye[1],2.45,k);eye[2]=mix(eye[2],3.1,k);target[0]=mix(target[0],0,k);target[1]=mix(target[1],-.55,k)}return {eye,target,up,fov}}
 let end=0;for(const s of SHOTS){if(s.start!==end||s.end<=s.start)throw Error("timeline gap");end=s.end}if(end!==FRAMES)throw Error("duration");
