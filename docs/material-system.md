@@ -1,4 +1,6 @@
 # Materiais procedurais — riqueza sem ruído
+
+**Pipeline v2:** usar MeshStandardMaterial, UVs espaciais, texturas sRGB de cor, dados lineares, roughness/metalness calibrados e texturas locais determinísticas. Os 17 presets abaixo são dados de referência reaproveitáveis; seu compositor SVG é legado. Evitar afirmar PBR avançado, reflexos ou mapas de normal sem implementação.
 A linguagem permanece vetorial estilizada; construir superfícies com cor base, forma, textura discreta e direção da luz. Cada material deve ser legível na escala do plano.
 
 | Material | Tratamento |
