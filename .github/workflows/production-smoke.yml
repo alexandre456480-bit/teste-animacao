@@ -1,0 +1,48 @@
+name: Production v2 smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'production/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'library/**'
+      - 'tests/**'
+      - '.github/workflows/production-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned direct dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          npm ls --depth=0
+      - name: Run Node tests
+        run: npm test
+      - name: Install headless rendering libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libx11-xcb1 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64
+      - name: Render actual 3D preview
+        run: |
+          mkdir -p out
+          npm run render:still
+          npm run render:smoke
+      - name: Verify decoded smoke frames
+        run: |
+          python scripts/visual-pixel-scan.py out/hybrid-smoke.mp4 out/hybrid-smoke-report.json --expected-frames 30
+          python -c 'import json; r=json.load(open("out/hybrid-smoke-report.json")); assert r["decodeOK"]; assert not r["uniformFrameCandidates"], r'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hybrid-pilot-smoke
+          path: out/
+          if-no-files-found: warn
+          retention-days: 7
