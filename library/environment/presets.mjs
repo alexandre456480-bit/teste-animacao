@@ -31,8 +31,8 @@ export function makeWorld(name="road"){
    world.meshes.push(b("porch"+side+"-"+i,x-.08,0,z-.8,3.15,.14,.85,"wood"),b("post"+side+"-"+i,x+.08,.14,z-.8,.12,2.4,.12,"bark",{suspended:true}));
   }world.actors.push(actor("hero",-.8,4));world.camera=camera({eye:V(0,1.65,-6.5),target:V(0,1.1,13),fov:54});
  }else if(name==="office"){
-  world.ground=ground("tile");world.fogNear=20;world.fogFar=45;
-  world.meshes.push(b("backwall",-5,0,15,10,4,.22,"plaster"),b("leftwall",-5,0,-1,.18,4,16,"brick"),b("rightwall",4.8,0,-1,.18,4,16,"plaster"));
+  world.ground=plane("ground",[V(-5,0,-3),V(-5,0,15),V(5,0,15),V(5,0,-3)],"tile");world.fogNear=20;world.fogFar=45;
+  world.meshes.push(b("backwall",-5,0,15,10,4,.22,"plaster"),b("leftwall",-5,0,-1,.18,4,16,"brick"),b("rightwall",4.8,0,-1,.18,4,16,"plaster"),b("ceiling",-5,4,-1,10,.14,16,"plaster",{suspended:true,castShadow:false}));
   for(let i=0;i<3;i++)world.meshes.push(b("window"+i,-3.9+i*3,1.5,14.96,2.1,1.6,.05,"glass",{suspended:true,castShadow:false}));
   for(let i=0;i<3;i++){
    const x=i%2?-3.4:1.45,z=5+i*3;
