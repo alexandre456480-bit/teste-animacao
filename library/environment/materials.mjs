@@ -1,4 +1,4 @@
-import {clamp, dot, unit, lightDirection} from "./spatial.mjs";
+import {clamp, dot, unit, lightDirection, sub, length} from "./spatial.mjs";
 const m=(base,pattern,roughness)=>Object.freeze({base,pattern,roughness});
 export const MATERIALS=Object.freeze({
  wood:m("#B78659","grain",.8),brick:m("#A96E58","brick",.9),asphalt:m("#626970","speckle",.95),
@@ -18,9 +18,15 @@ export const MOODS=Object.freeze({
 const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 const hex=a=>"#"+a.map(x=>Math.round(clamp(x,0,255)).toString(16).padStart(2,"0")).join("");
 export function blend(a,b,t){const x=rgb(a),y=rgb(b);return hex(x.map((v,i)=>v+(y[i]-v)*clamp(t)));}
-export function shade(base,normal,mood,depth=0,{fogNear=15,fogFar=65}={}){
+export function shade(base,normal,mood,depth=0,{fogNear=15,fogFar=65,point=null,lights=[]}={}){
  const n=unit(normal),l=lightDirection(mood.azimuth,mood.elevation),direct=Math.max(0,dot(n,l))*mood.key;
- const color=hex(rgb(base).map((v,i)=>v*(mood.ambient+direct*rgb(mood.tint)[i]/255)));
+ const local=[0,0,0];
+ if(point)for(const source of lights){
+   const delta=sub(source.position,point),d=length(delta);if(d<.001||d>=source.range)continue;
+   const energy=Math.max(0,dot(n,unit(delta)))*source.intensity*(1-d/source.range)**2;
+   rgb(source.color).forEach((v,i)=>local[i]+=energy*v/255);
+ }
+ const color=hex(rgb(base).map((v,i)=>v*(mood.ambient+direct*rgb(mood.tint)[i]/255+local[i])));
  return blend(color,mood.fog,clamp((depth-fogNear)/(fogFar-fogNear))*.8);
 }
 export function shadowOpacity(mood){return clamp(mood.key*.45,0,.38);}
