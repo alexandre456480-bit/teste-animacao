@@ -1,4 +1,6 @@
-# Construção de mundos — API e fluxo
+# Construção de mundos — API histórica SVG v1
+**LEGADO — não utilizar este compositor em novas produções.** Consulte [pipeline Three.js + Remotion v2](production-three-remotion.md). As geometrias dos layouts podem ser adaptadas em production/World.jsx. O restante deste documento é preservado para referência/regressão.
+
 A camada [environment/](../library/environment/) é independente da V6; não modifica catálogo nem motor de personagens. SVG final é vetorial, com geometria 3D simplificada projetada em 2D. Sem dependências externas.
 
 ## Coordenadas e componentes
