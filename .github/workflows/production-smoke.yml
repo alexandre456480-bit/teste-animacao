@@ -1,6 +1,11 @@
 name: Production v2 smoke
 on:
   workflow_dispatch:
+    inputs:
+      full_pilot:
+        description: 'Renderizar também os 8 segundos em resolução final'
+        type: boolean
+        default: false
   push:
     paths:
       - 'production/**'
@@ -39,10 +44,42 @@ jobs:
         run: |
           python scripts/visual-pixel-scan.py out/hybrid-smoke.mp4 out/hybrid-smoke-report.json --expected-frames 30
           python -c 'import json; r=json.load(open("out/hybrid-smoke-report.json")); assert r["decodeOK"]; assert not r["uniformFrameCandidates"], r'
+      - name: Upload verified smoke MP4 without ZIP
+        id: smoke_video
+        uses: actions/upload-artifact@v7
+        with:
+          path: out/hybrid-smoke.mp4
+          archive: false
+          if-no-files-found: error
+          retention-days: 7
+      - name: Record smoke MP4 download
+        run: |
+          echo "[MP4 de teste](${{ steps.smoke_video.outputs.artifact-url }})" >> "$GITHUB_STEP_SUMMARY"
+      - name: Render full pilot when requested
+        if: github.event_name == 'workflow_dispatch' && inputs.full_pilot
+        run: |
+          npm run render:pilot
+          npm run qa:pilot
+          python -c 'import json; r=json.load(open("out/hybrid-pixel-report.json")); assert r["decodeOK"]; assert not r["uniformFrameCandidates"], r'
+      - name: Upload full pilot MP4 without ZIP
+        if: github.event_name == 'workflow_dispatch' && inputs.full_pilot
+        id: pilot_video
+        uses: actions/upload-artifact@v7
+        with:
+          path: out/hybrid-pilot.mp4
+          archive: false
+          if-no-files-found: error
+          retention-days: 7
+      - name: Record full pilot MP4 download
+        if: github.event_name == 'workflow_dispatch' && inputs.full_pilot
+        run: |
+          echo "[MP4 completo](${{ steps.pilot_video.outputs.artifact-url }})" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: hybrid-pilot-smoke
-          path: out/
+          path: |
+            out/*.png
+            out/*.json
           if-no-files-found: warn
           retention-days: 7
