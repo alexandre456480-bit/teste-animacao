@@ -11,7 +11,7 @@ const limb=(a,l,angle)=>[a[0]+Math.sin(angle)*l,a[1]+Math.cos(angle)*l];
 // curved torso proportions found in V6 rActor/rHead/rTorso. Never reuse video pixels.
 export function drawTheo(c,p,f,quality=2,view=0){
  c.setTransform(quality,0,0,quality,0,0);c.clearRect(0,0,260,320);c.lineCap="round";c.lineJoin="round";
- const head=[130,86],h=52,profile=Math.abs(view)>.57,side=view>=0?1:-1,front=profile?.72:1;
+ const turn=clamp(view,-.88,.88), front=1-.13*Math.abs(turn);
  const flight=clamp(Math.abs(p.velocity));const reach=p.reach||0,sw=Math.sin(f*.105)*flight;
  const arms=[-.78+.23*sw,.78-.2*sw];
  let hands=[];
@@ -37,22 +37,34 @@ export function drawTheo(c,p,f,quality=2,view=0){
  path(c,"M108 208 h14 v6 h-14Z","#4fb4a7",null);
  // Helmet collar and transparent dome. Face remains a clear V6 cutout.
  ellipse(c,130,142,35,10,"#345963",INK,3);ellipse(c,130,139,29,6,"#85bcb8",INK,1.8);
+ // All facial layers share the same pivot and projection. Never hide an eye
+ // at a view threshold: the far eye narrows smoothly and remains readable.
+ c.save();c.translate(130+2*turn,86);c.scale(front,1);c.translate(-130,-86);
  const skin=c.createRadialGradient(113,65,4,130,86,57);skin.addColorStop(0,"#fffdf6");skin.addColorStop(.72,"#fff4e1");skin.addColorStop(1,"#d4c8bd");
- ellipse(c,130,86,h*front,52,skin,INK,3.8);
- path(c,profile?"M94 91 Q86 42 127 35 Q157 33 169 71 Q151 63 145 58 Q128 78 94 91Z":"M79 82 Q70 30 129 32 Q182 28 181 80 Q168 58 152 55 Q141 68 123 57 Q105 72 79 82Z",grad(c,92,42,161,77,"#78563c","#3d302b"),INK,3);
+ ellipse(c,130,86,52,52,skin,INK,3.8);
+ path(c,"M79 82 Q70 30 129 32 Q182 28 181 80 Q168 58 152 55 Q141 68 123 57 Q105 72 79 82Z",grad(c,92,42,161,77,"#78563c","#3d302b"),INK,3);
  path(c,"M94 51 Q117 35 143 42 M99 61 Q131 43 159 55",null,"#a17a50",2.1);
- const ey=88,shift=profile?side*11:view*7,em=p.expression,blink=f%137>133;
+ const ey=88, shift=turn*7, em=p.expression;
+ const phase=((f+17)%137+137)%137;
+ const blink=1-.83*smooth(1-Math.abs(phase-68)/4);
  for(const s of [-1,1]){
-  if(profile&&s===-side)continue;
-  const x=130+s*24*front+shift;
-  if(em==="shock"){ellipse(c,x,ey,10.5,13,"#fff",INK,2.5);ellipse(c,x+side*2,ey+1,4.4,6.1,INK,null);line(c,[[x-9,ey-20],[x+7,ey-17]],INK,2.8)}
-  else if(blink){line(c,[[x-6,ey],[x+6,ey]],INK,3)}
-  else {ellipse(c,x,ey,4.2,6.5,INK,null);if(em==="focus")line(c,[[x-8,ey-13-s*3],[x+7,ey-13+s*3]],INK,2.8);if(em==="dismay")line(c,[[x-8,ey-16+s*3],[x+8,ey-16-s*3]],INK,3)}
+  const x=130+s*24+shift, far=Math.max(0,-s*turn), eyeWidth=1-.39*far;
+  if(em==="shock"){
+   ellipse(c,x,ey,10.5*eyeWidth,13,"#fff",INK,2.5);
+   ellipse(c,x+turn*2,ey+1,4.4*eyeWidth,6.1,INK,null);
+   line(c,[[x-9*eyeWidth,ey-20],[x+7*eyeWidth,ey-17]],INK,2.8);
+  } else {
+   ellipse(c,x,ey,mix(6,4.2,blink)*eyeWidth,1.25+5.25*blink,INK,null);
+   if(em==="focus")line(c,[[x-8*eyeWidth,ey-13-s*3],[x+7*eyeWidth,ey-13+s*3]],INK,2.8);
+   if(em==="dismay")line(c,[[x-8*eyeWidth,ey-16+s*3],[x+8*eyeWidth,ey-16-s*3]],INK,3);
+  }
  }
- if(em==="shock")ellipse(c,130+shift*.5,114,8,10,"#4b2c2f",INK,2.2);
+ c.save();c.translate(shift*.75,0);
+ if(em==="shock")ellipse(c,130,114,8,10,"#4b2c2f",INK,2.2);
  else if(em==="hope")path(c,"M118 112 Q130 126 143 112",null,INK,3);
  else if(em==="dismay")path(c,"M116 120 Q130 103 144 120",null,INK,3);
  else path(c,"M119 112 Q130 116 141 112",null,INK,2.7);
+ c.restore();c.restore();
  // transparent bubble with restrained glass highlights, no opaque mask
  ellipse(c,130,84,65,64,null,"#456c79",3.3);
  path(c,"M77 53 Q91 28 115 25",null,"rgba(210,249,255,.76)",5);
@@ -61,9 +73,10 @@ export function drawTheo(c,p,f,quality=2,view=0){
 }
 function createTexture(p,f,view){const canvas=document.createElement("canvas");canvas.width=520;canvas.height=640;drawTheo(canvas.getContext("2d"),p,f,2,view);const t=new THREE.CanvasTexture(canvas);t.colorSpace=THREE.SRGBColorSpace;t.minFilter=THREE.LinearFilter;t.magFilter=THREE.LinearFilter;t.generateMipmaps=false;return t}
 export function Theo({frame,p,shot,camera}){
- const view=shot.index===1?.8:shot.index===5?-.65:shot.index===19?.65:clamp(camera.eye[0]*.24,-.5,.5);
+ const intent=shot.index===1?.19:shot.index===5?-.30:shot.index===19?.13:0;
+ const view=clamp(Math.atan2(camera.eye[0],camera.eye[2])*.65+intent,-.88,.88);
  const t=useMemo(()=>createTexture(p,frame,view),[]);useLayoutEffect(()=>{drawTheo(t.image.getContext("2d"),p,frame,2,view);t.needsUpdate=true},[t,p,frame,view]);useEffect(()=>()=>t.dispose(),[t]);
- // Camera-facing planar cutout only for front/3/4; separate profile face drawing.
+ // Keep the silhouette partly facing the lens; its face supplies the turn.
  const yaw=Math.atan2(camera.eye[0],camera.eye[2])*.55;
  const x=shot.index===1?.35*p.reach:shot.index===19?.46*p.reach:shot.index===20?.46*p.reach:0;
  return <group name="theo" position={[x,0,0]} rotation={[0,yaw,0]}><group rotation={[0,0,p.angle]}>
