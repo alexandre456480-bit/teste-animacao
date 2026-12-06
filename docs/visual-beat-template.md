@@ -2,6 +2,12 @@
 
 Copie este documento para cada produção. Preencha após o áudio final; se ainda não houver áudio, marque tempos como estimativas. Use junto à [direção visual](visual-direction.md). Não é um formato de entrada já suportado pelo motor SVG; é uma ficha de direção que pode alimentar o storyboard e a timeline da produção.
 
+## Pipeline obrigatório
+- Composição Remotion, versões/commit, backend GL e arquivo de entrada:
+- Mundo Three.js, referências V6, rig/poses e unidades de mundo:
+- Testes de still/smoke, fonte de áudio autorizada e sincronização real:
+- Não usar compositor SVG legado. Ver [pipeline oficial](production-three-remotion.md).
+
 ## Briefing
 - Tema / ID:
 - Premissa e promessa do primeiro quadro:
