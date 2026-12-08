@@ -25,6 +25,10 @@ jobs:
         with:
           path: ~/.npm
           key: npm-render-${{ runner.os }}-${{ hashFiles('package-lock.json', 'package.json') }}
+      - name: Validate semantic plan before rendering
+        run: |
+          mkdir -p out
+          node scripts/check-semantic-plan.mjs production/render-request.json out/semantic-report.json
       - name: Install pinned direct dependencies
         run: |
           if [ -f package-lock.json ]; then npm ci; else npm install; fi
