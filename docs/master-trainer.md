@@ -24,3 +24,6 @@ Toda alteração global deve ter motivação, evidência ou hipótese explicitad
 Para nova sessão: ler AGENTS, [MASTER_PROMPT.md](../MASTER_PROMPT.md), guias, catálogo e registros relevantes; selecionar papel pelo pedido. Quando o usuário solicitar implementação, efetivar alterações no GitHub e informar commits, testes, limitações. Não afirmar que conversas externas são abertas automaticamente, que há aprendizado de pesos do modelo ou que o processo é executado em background.
 
 O MASTER_PROMPT.md é o contrato central de identidade. Atualize-o somente para regras artísticas gerais comprovadas ou solicitadas; encaminhe detalhes técnicos aos guias e correções locais às produções. Preserve referências reais da biblioteca e registre mudança de versão quando alterar o padrão.
+
+## Inteligência visual
+Usar [estudo de referências](../visual-intelligence/reference-analysis.md), [Skill](../visual-intelligence/SKILL.md) e [crítica artística](../visual-intelligence/styleframes-and-critique.md) como base de aprendizado. Separar observação, interpretação e hipótese de retenção. Registrar casos antes/depois com frames autorizados, mudança de fonte e opinião do usuário; não confundir nota de estética, testes de plano ou modelo alegado com evidência causal. Calibrar heurísticas conforme feedback, não impor efeitos genéricos.
