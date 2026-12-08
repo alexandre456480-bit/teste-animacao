@@ -3,7 +3,7 @@
   "composition": "QreDespertadores",
   "frames": 2663,
   "fps": 30,
-  "timing": "aligned",
+  "timing": "silent",
   "promise": "Por que alguém pagava para receber ervilhas na janela?",
   "payoff": "Um despertador humano não oferecia soneca.",
   "initialState": {},
