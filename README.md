@@ -20,6 +20,11 @@ HybridPilot: 240 quadros, 8 s, 1080×1920, 30 fps, sem áudio por padrão. **Sta
 ## Produção pelo ChatGPT — sem instalação local
 **[Procedimento obrigatório de render na nuvem](docs/cloud-render.md).** Registrar nova composição e atualizar production/render-request.json como último commit; [workflow Render production MP4](.github/workflows/render-production.yml) instala dependências, renderiza a composição solicitada com swangle, verifica especificações e publica MP4 + relatório. Recuperar o arquivo pelo conector GitHub. Não interromper produção por npm local indisponível. O smoke e upload individual já passaram; a generalização para novas composições está em validação.
 
+## Inteligência visual — Master Prompt v2.2
+Nova camada transversal de planejamento e execução: [Skill](visual-intelligence/SKILL.md), [12 padrões](visual-intelligence/visual-language.md), [timeline semântica](visual-intelligence/semantic-timeline.md), [crítica e styleframes](visual-intelligence/styleframes-and-critique.md) e [estudo das referências](visual-intelligence/reference-analysis.md).
+ 
+Novas composições devem ter plano canônico em production/semantic-plans/<CompositionId>.json, integrado ao runtime [semantic-runtime.mjs](production/semantic-runtime.mjs). Enviar production/styleframe-request.json para renderizar quadros críticos na nuvem, avaliar e refinar; depois enviar render-request.json para o MP4. O workflow final bloqueia planos ausentes ou inválidos para composições novas. O plano não comprova que os eventos foram materializados em pixels; é obrigatório revisar arte real. Testes: `node --test tests/semantic-timeline.test.mjs`. As três composições anteriores permanecem compatíveis; não reaproveitar seus IDs para escapar ao contrato.
+
 ## Produção de vídeos — Que Rolê é Esse?
 Para qualquer tema de animação vertical sticker/stickman 2.5D, **comece pelo [MASTER_PROMPT.md](MASTER_PROMPT.md)** — identidade visual obrigatória, referência V6, linguagem cinematográfica e contrato de produção e auditoria. Os guias especializados complementam essa leitura.
 
