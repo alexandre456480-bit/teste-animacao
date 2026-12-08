@@ -36,6 +36,9 @@ Frames: intervalo [início, fim exclusivo). Timecode global para história em pa
 | B01 / 1 (exemplo) | 00:00–00:01,5; [0,45) a 30 fps | frase de abertura | gancho | personagem percebe objeto mudando | close no objeto | fundo leve, objeto em transformação | começa em ação; manter objeto na mão | texto real do áudio | verificar IDs |
 | B02 / 1 (exemplo) | 00:01,5–00:03; [45,90) | próxima frase | consequência | reação e mudança de estado | plano médio, recuo motivado | sombra e movimento secundário | match no objeto; manter direção do olhar | texto real do áudio | verificar IDs |
 
+## Plano semântico canônico (obrigatório para novas composições)
+Além da ficha editorial, criar production/semantic-plans/<CompositionId>.json conforme [contrato](../visual-intelligence/semantic-timeline.md). Para cada cue de significado, declarar evento, alvo, início, revelação, tempo de leitura, fim, método, dependências, mudança de estado e foco; justificar câmera e exceções. Registrar promessa e payoff. Usar esse mesmo plano no Remotion, sem duplicar o relógio. Planejar styleframes do gancho, revelação, clímax e desfecho; revisar PNGs e registrar refinamentos.
+
 ## Registro técnico complementar
 Para cada ID do mapa: density (quiet/build/impact), intent, progress (true/false), holdReason (se pausa deliberada), pose-chave/âncora, preset ou desenho próprio, camada/pivô, câmera inicial/final, cor inicial/final, transição, eventos de som (frame, fonte/licença, ganho). Usar intervalos inteiros locais e validar com reviewTimeline do módulo [direction.mjs](../library/cinematic/direction.mjs). Não tratar alertas como erros automáticos.
 
