@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "composition": "SemanticExample",
+  "frames": 120,
+  "fps": 30,
+  "timing": "silent",
+  "promise": "Por que o pequeno indicador muda?",
+  "payoff": "O nível sobe porque a água entra no recipiente.",
+  "initialState": {
+    "level": 0,
+    "valve": "closed"
+  },
+  "beats": [
+    {
+      "id": "B1",
+      "start": 0,
+      "end": 30,
+      "density": "quiet",
+      "intent": "Orientar",
+      "meaning": "Recipiente vazio e válvula fechada",
+      "cameraReason": "Mostrar relação entre reservatório e válvula",
+      "focus": "E1",
+      "progress": true
+    },
+    {
+      "id": "B2",
+      "start": 30,
+      "end": 60,
+      "density": "build",
+      "intent": "Causa",
+      "meaning": "Válvula abre e água começa a entrar",
+      "cameraReason": "Close na mão e válvula",
+      "focus": "E2",
+      "progress": true
+    },
+    {
+      "id": "B3",
+      "start": 60,
+      "end": 90,
+      "density": "build",
+      "intent": "Demonstrar",
+      "meaning": "O nível sobe",
+      "cameraReason": "Manter régua e superfície no mesmo plano",
+      "focus": "E3",
+      "progress": true
+    },
+    {
+      "id": "B4",
+      "start": 90,
+      "end": 120,
+      "density": "impact",
+      "intent": "Revelar consequência",
+      "meaning": "Indicador responde ao nível e personagem percebe",
+      "cameraReason": "Plano conjunto para concluir a cadeia causal",
+      "focus": "E4",
+      "progress": true
+    }
+  ],
+  "cues": [
+    {
+      "id": "C1",
+      "start": 0,
+      "end": 30,
+      "meaning": "Estado inicial"
+    },
+    {
+      "id": "C2",
+      "start": 30,
+      "end": 60,
+      "meaning": "Válvula aberta"
+    },
+    {
+      "id": "C3",
+      "start": 60,
+      "end": 90,
+      "meaning": "A água eleva o nível"
+    },
+    {
+      "id": "C4",
+      "start": 90,
+      "end": 120,
+      "meaning": "Indicador confirma alteração"
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "beat": "B1",
+      "target": "gauge",
+      "start": 0,
+      "reveal": 0,
+      "readUntil": 30,
+      "end": 30,
+      "method": "object",
+      "intent": "Apresentar indicador vazio",
+      "cues": [
+        "C1"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "setup-payoff"
+      ],
+      "setupPurpose": "Indicador será retomado após entrada de água"
+    },
+    {
+      "id": "E2",
+      "beat": "B2",
+      "target": "valve",
+      "start": 30,
+      "reveal": 36,
+      "readUntil": 58,
+      "end": 60,
+      "method": "action",
+      "intent": "Mostrar abertura",
+      "cues": [
+        "C2"
+      ],
+      "patterns": [
+        "just-in-time-reveal",
+        "visual-causality"
+      ],
+      "change": {
+        "key": "valve",
+        "from": "closed",
+        "to": "open"
+      }
+    },
+    {
+      "id": "E3",
+      "beat": "B3",
+      "target": "water",
+      "start": 60,
+      "reveal": 63,
+      "readUntil": 88,
+      "end": 90,
+      "method": "environment",
+      "intent": "Demonstrar aumento de nível",
+      "cues": [
+        "C3"
+      ],
+      "patterns": [
+        "progressive-disclosure",
+        "visual-causality",
+        "attention-steering"
+      ],
+      "after": [
+        "E2"
+      ],
+      "change": {
+        "key": "level",
+        "from": 0,
+        "to": 1
+      }
+    },
+    {
+      "id": "E4",
+      "beat": "B4",
+      "target": "gauge",
+      "start": 90,
+      "reveal": 94,
+      "readUntil": 120,
+      "end": 120,
+      "method": "reaction",
+      "intent": "Revelar leitura do indicador e reação",
+      "cues": [
+        "C4"
+      ],
+      "patterns": [
+        "setup-payoff",
+        "reaction-animation",
+        "dynamic-framing"
+      ],
+      "setup": "E1",
+      "after": [
+        "E3"
+      ]
+    }
+  ]
+}
