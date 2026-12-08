@@ -1,0 +1,36 @@
+name: Render styleframes
+on:
+  push:
+    paths:
+      - 'production/styleframe-request.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  styleframes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate requested frames
+        run: node scripts/render-styleframes.mjs --check
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+      - name: Install rendering system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libx11-xcb1 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64
+      - name: Render requested stills
+        run: |
+          mkdir -p styleframes
+          node scripts/render-styleframes.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: styleframes
+          path: styleframes/
+          if-no-files-found: error
+          retention-days: 7
