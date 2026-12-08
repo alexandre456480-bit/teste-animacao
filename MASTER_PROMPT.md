@@ -1,6 +1,6 @@
 # MASTER PROMPT — Que Rolê é Esse? | Stickman 2.5D
 
-**Versão 2.1 · Identidade artística e contrato de produção.**
+**Versão 2.2 · Identidade artística e contrato de produção.**
 Este arquivo é a instrução central de todos os vídeos do canal, independentemente do assunto, duração ou parte. Leia antes de desenhar, animar, editar ou auditar. Os documentos especializados detalham a execução; este arquivo define o padrão que não deve ser perdido.
 
 ## 0. Instrução de partida (leia primeiro)
@@ -23,6 +23,9 @@ Se houver conflito real ou impossibilidade técnica, preserve os requisitos expl
 
 ## Renderização pelo chat — GitHub Actions obrigatório
 O caminho principal para produzir no ChatGPT é o [render na nuvem](docs/cloud-render.md). A falta de npm local não é motivo para interromper a criação. Escreva o código original no GitHub autorizado, registre a Composition em production/Root.jsx e envie production/render-request.json por último. O push dispara a renderização integral da composição solicitada com swangle; consulte o run e recupere o artefato MP4. Não utilizar apenas o piloto, não exigir instalação no PC e não publicar fontes/mídia privada. Caso o acesso GitHub esteja indisponível, comunicar esse bloqueio específico.
+
+## Inteligência visual obrigatória — do significado ao acontecimento
+Leia [Visual Intelligence Skill](visual-intelligence/SKILL.md) antes de criar ou editar. Não basta cenário bonito e movimento: cada informação relevante deve tornar-se ação, evidência, transformação, reação ou revelação no momento narrativo certo. Planeje o foco dominante, a janela de leitura, o estado anterior/posterior, a motivação de câmera e a resolução das promessas. Use os [12 padrões](visual-intelligence/visual-language.md) conforme a história; não force todos nem transforme heurísticas em quotas. Crie o [plano semântico](visual-intelligence/semantic-timeline.md) canônico em production/semantic-plans/<CompositionId>.json para toda composição nova e integre ao relógio Remotion. Renderize styleframes e revise a estética antes de expandir o filme; use [crítica artística](visual-intelligence/styleframes-and-critique.md) separada do Visual QA. O render na nuvem valida a declaração semântica, não a beleza ou a percepção real. A ausência de acesso ao render impede aprovação artística, não autoriza inventar evidências.
 
 ## 1. Preparação obrigatória: ancorar no estilo real
 
@@ -105,14 +108,14 @@ Aplicar [direção visual e retenção](docs/visual-direction.md) e preencher [m
 
 ### Etapa 1: Animation Producer
 1. Ler briefing, referência V6 e guias. Identificar assets reais, ficha visual, paleta e estados de continuidade.
-2. Mapear narração real (quando fornecida), cenas e beats. Especificar ação, reação, foco, enquadramento, camadas, movimentos, transição, legenda e intenção. Definir duração e intervalos inteiros [início,fim).
+2. Mapear narração real (quando fornecida), cenas, beats, cues e eventos semânticos; planejar e revisar styleframes. Especificar ação, reação, foco, enquadramento, camadas, movimentos, transição, legenda e intenção. Definir duração e intervalos inteiros [início,fim).
 3. Construir arte e composição originais no Three.js/React Three Fiber e Remotion; usar ThreeCanvas e estados derivados de useCurrentFrame()/fps; gerar metadados reais após transformações/câmera para o QA.
 4. Fazer animatic/pre-check no Remotion Studio e stills/smoke. Corrigir falhas óbvias, renderizar MP4 V1 pelo Remotion e conferir arquivo.
 5. Entregar pacote preliminar: `video-v1.mp4`, `source/`, storyboard, timeline, `scene-metadata.json`, áudio/legendas quando aplicáveis, versão da biblioteca e instruções reproduzíveis. Não publicar mídia privada no Git público. Não declarar V1 como versão final aprovada.
 
 ### Etapa 2: Visual Quality Engineer
 1. Ler briefing, master prompt, código, timeline e assistir ao render real com e sem áudio. Verificar fidelidade ao estilo, não só ausência de falhas matemáticas.
-2. Executar [Visual QA](docs/visual-qa.md) e scan de pixels quando disponíveis; verificar todos os frames computacionalmente e analisar visualmente quadros-chave/alertas/fronteiras, registrando cobertura real.
+2. Executar crítica artística com evidências de foco, revelação, consequência, leitura e payoff; depois executar [Visual QA](docs/visual-qa.md) e scan de pixels quando disponíveis; verificar todos os frames computacionalmente e analisar visualmente quadros-chave/alertas/fronteiras, registrando cobertura real.
 3. Detectar sobreposições indevidas, clipping, legendas inseguras, profundidade, contatos, anatomia, escalas, jitter, desaparecimentos, luz, composição e sincronia. Distinguir erro de intenção; não suprimir alerta apenas para passar.
 4. Aplicar [protocolo de correção](docs/correction-protocol.md): corrigir fonte, preservar V1, renderizar V2+, reinspecionar tudo. Reposicionamento automático é candidato; não aplicar independentemente por frame.
 5. Aprovar somente com gates comprovados de [qualidade](docs/quality-control.md), mídia verificada e nenhum P0/P1 pendente. Se faltar acesso a render/código ou ferramenta, registrar bloqueio e estado preliminar. Encaminhar problemas recorrentes ao [Treinador Master](docs/master-trainer.md).
