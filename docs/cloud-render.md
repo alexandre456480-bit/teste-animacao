@@ -2,6 +2,9 @@
 
 **A renderização do ChatGPT não depende de npm, Chromium, WebGL ou terminal no ambiente do próprio chat.** GitHub Actions é o backend primário para novas produções solicitadas no chat. O caminho swangle + Remotion foi comprovado no [smoke 47705557626](https://github.com/alexandre456480-bit/teste-animacao/actions/runs/47705557626) e o upload MP4 individual no [run 47705718629](https://github.com/alexandre456480-bit/teste-animacao/actions/runs/47705718629).
 
+## Pré-produção v2.2 — inteligência visual
+Para cada composição nova, ler [Skill](../visual-intelligence/SKILL.md), criar o plano canônico production/semantic-plans/<CompositionId>.json e usar o runtime na implementação. Antes de render-request.json, enviar production/styleframe-request.json conforme [protocolo](../visual-intelligence/styleframes-and-critique.md); consultar o run Render styleframes, baixar PNGs, criticar e refinar. O workflow de MP4 valida o plano contra o pedido e anexa semantic-report.json ao artefato. Planos inválidos impedem o render; validação declarativa não comprova aplicação visual. Exceção de compatibilidade explícita: HybridPilot, QrePulo, QreTunel sem plano. Não usar IDs antigos em novas histórias.
+
 ## Protocolo do agente de criação
 1. Ler AGENTS.md, MASTER_PROMPT.md, roteiro e referências autorizadas. A falta de npm local não impede escrever código.
 2. Usar o conector GitHub com acesso de escrita ao repositório alexandre456480-bit/teste-animacao. Consultar o estado atual da branch main; criar os arquivos fonte da produção em production/videos/<id>/ e registrar uma Composition com ID exclusivo em production/Root.jsx. Não sobrescrever outros filmes nem o piloto.
