@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "despertadores-style-v1",
+  "composition": "QreDespertadores",
+  "frames": [
+    9,
+    46,
+    95,
+    195,
+    320,
+    430,
+    545,
+    680,
+    995,
+    1180,
+    1455,
+    1670,
+    1900,
+    2050,
+    2340,
+    2630
+  ]
+}
