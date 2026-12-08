@@ -26,3 +26,6 @@ Não exigir que uma pontuação subjetiva substitua a decisão do usuário. [Dir
 
 ## Auditoria independente
 Aplicar também [Visual QA](visual-qa.md) e [protocolo de correção](correction-protocol.md). O resultado automático metadataClear não equivale a aprovação. Revisar pixels, áudio, semântica e gates antes de marcar final; encaminhar causas recorrentes ao [Treinador Master](master-trainer.md).
+
+## Inteligência visual (v2.2)
+Aplicar [Visual Design Critic](../visual-intelligence/styleframes-and-critique.md) aos styleframes e ao filme. A rubrica existente continua oficial; exigir evidência de inteligibilidade, foco, revelação sincronizada, estado/consequência, payoff e transições motivadas. Relatório do plano semântico valida intenção declarada, não pixels. Não chamar uma produção de final se revisão artística ou técnica estiver ausente. Usar as 12 técnicas conforme relevância, não como quotas.
