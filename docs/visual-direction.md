@@ -1,6 +1,8 @@
 # Direção visual e retenção — Que Rolê é Esse?
 
-**Padrão de produção transversal | v1.0**
+**Padrão de produção transversal | v1.1**
+
+Complemento obrigatório: [Visual Intelligence](../visual-intelligence/SKILL.md). Este guia continua fonte de ritmo e retenção; o contrato semântico detalha entrada, revelação, leitura, foco, causa/efeito e payoff por frame. Não duplicar timelines ou forçar todos os mecanismos.
 
 Aplicável a toda animação original sticker/stickman 2.5D: curiosidades, ciência, história, hipóteses, sobrevivência, humor e histórias em partes. Não é um roteiro fixo nem um conjunto obrigatório de efeitos. A história determina o visual; o catálogo é uma ferramenta, não um limite criativo. O objetivo é atenção sustentada com compreensão, continuidade e recompensa narrativa, não velocidade por si só.
 
