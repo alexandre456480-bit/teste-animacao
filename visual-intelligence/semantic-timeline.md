@@ -11,7 +11,7 @@ O plano é uma declaração verificável de intenção, não a prova de que ela 
 
 ## Runtime
 ```js
-import plan from "./semantic-plan.json"; // manter o mesmo arquivo fonte do plano canônico
+import plan from "../../semantic-plans/MinhaComposition.json"; // a partir de production/videos/<id>/
 import {compilePlan,useSemanticFrame,revealAmount} from "../../semantic-runtime.mjs";
 const compiled=compilePlan(plan);
 function Scene(){
@@ -22,7 +22,7 @@ function Scene(){
   // A arte concreta (mesh, material, câmera e overlay) é criada pelo produtor.
 }
 ```
-Importe diretamente o JSON canônico com caminho relativo correto à pasta de vídeo; não duplique a timeline. O exemplo acima pressupõe que o JSON importado é o mesmo plano canônico (ajuste caminho). compilePlan faz snapshot, calcula estado por frame sem depender da ordem. revealAmount(e,frame,{enterFrames,exitFrames,curve}) é envelope 0..1 opcional; não substitui ação/atuação. O foco previsto pode estar em antecipação antes de ser legível. Para objetos persistentes use estado, não remonte a malha só porque o evento terminou.
+Importe diretamente o JSON canônico com caminho relativo correto à pasta de vídeo; não duplique a timeline. Substitua MinhaComposition pelo ID real registrado no Root.jsx. compilePlan faz snapshot, calcula estado por frame sem depender da ordem. revealAmount(e,frame,{enterFrames,exitFrames,curve}) é envelope 0..1 opcional; quando a informação precisa estar integralmente legível no reveal, use enterFrames:0 ou prepare a entrada antes do reveal com uma animação separada; não substitui ação/atuação. O foco previsto pode estar em antecipação antes de ser legível. Para objetos persistentes use estado, não remonte a malha só porque o evento terminou.
 
 ## Validação e limites
 inspectPlan usa reviewTimeline existente; acusa cobertura, referência, causalidade, estado incompatível e informações sem revelação no cue. Avisos de texto isolado, janelas muito curtas, foco concorrente, setup sem payoff e ritmo precisam de análise artística. Não mede atenção humana, alinhamento fonético, oclusão, legibilidade ou informação realmente renderizada. Para cada evento, o produtor deve ligar IDs a elementos reais e revisar os pixels no frame de revelação e no fim da leitura. A ausência de áudio não exige alinhamento fictício.
