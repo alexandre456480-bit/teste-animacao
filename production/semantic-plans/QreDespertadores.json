@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "composition": "QreDespertadores",
+  "frames": 2663,
+  "fps": 30,
+  "timing": "aligned",
+  "promise": "Por que alguém pagava para receber ervilhas na janela?",
+  "payoff": "Um despertador humano não oferecia soneca.",
+  "initialState": {},
+  "beats": [
+    {
+      "id": "P01",
+      "start": 0,
+      "end": 72,
+      "density": "impact",
+      "intent": "Ervilha bate na vidraça e Arthur desperta",
+      "meaning": "Ervilha bate na vidraça e Arthur desperta",
+      "cameraReason": "Detalhe do vidro e reação no quarto",
+      "focus": "E1",
+      "progress": true
+    },
+    {
+      "id": "P02",
+      "start": 72,
+      "end": 150,
+      "density": "build",
+      "intent": "Mary na rua revela o serviço pago",
+      "meaning": "Mary na rua revela o serviço pago",
+      "cameraReason": "Contracampo para identificar quem acorda Arthur",
+      "focus": "E2",
+      "progress": true
+    },
+    {
+      "id": "P03",
+      "start": 150,
+      "end": 271,
+      "density": "build",
+      "intent": "Trabalhadores saem na madrugada industrial",
+      "meaning": "Trabalhadores saem na madrugada industrial",
+      "cameraReason": "Plano geral em profundidade",
+      "focus": "E3",
+      "progress": true
+    },
+    {
+      "id": "P04",
+      "start": 271,
+      "end": 366,
+      "density": "build",
+      "intent": "Trabalhadores entram na fábrica antes do sol",
+      "meaning": "Trabalhadores entram na fábrica antes do sol",
+      "cameraReason": "Travelling para portão",
+      "focus": "E4",
+      "progress": true
+    },
+    {
+      "id": "P05",
+      "start": 366,
+      "end": 470,
+      "density": "impact",
+      "intent": "Supervisor repreende Arthur e desconta moeda",
+      "meaning": "Supervisor repreende Arthur e desconta moeda",
+      "cameraReason": "Plano de conjunto e gesto de desconto",
+      "focus": "E5",
+      "progress": true
+    },
+    {
+      "id": "P06",
+      "start": 470,
+      "end": 628,
+      "density": "build",
+      "intent": "Arthur conta moedas diante de relógio caro",
+      "meaning": "Arthur conta moedas diante de relógio caro",
+      "cameraReason": "Comparação entre relógio e moedas",
+      "focus": "E6",
+      "progress": true
+    },
+    {
+      "id": "P07",
+      "start": 628,
+      "end": 722,
+      "density": "build",
+      "intent": "Arthur paga Thomas",
+      "meaning": "Arthur paga Thomas",
+      "cameraReason": "Mãos e transferência da moeda",
+      "focus": "E7",
+      "progress": true
+    },
+    {
+      "id": "P08",
+      "start": 722,
+      "end": 843,
+      "density": "build",
+      "intent": "Thomas caminha pela rua com vara",
+      "meaning": "Thomas caminha pela rua com vara",
+      "cameraReason": "Travelling de rotina",
+      "focus": "E8",
+      "progress": true
+    },
+    {
+      "id": "P09",
+      "start": 843,
+      "end": 931,
+      "density": "quiet",
+      "intent": "Thomas registra clientes e pagamento",
+      "meaning": "Thomas registra clientes e pagamento",
+      "cameraReason": "Detalhe do caderno e moedas",
+      "focus": "E9",
+      "progress": true,
+      "holdReason": "Thomas registra clientes e pagamento"
+    },
+    {
+      "id": "P10",
+      "start": 931,
+      "end": 1103,
+      "density": "build",
+      "intent": "Vara alcança vidro no alto",
+      "meaning": "Vara alcança vidro no alto",
+      "cameraReason": "Contra-plongée para mostrar altura e contato",
+      "focus": "E10",
+      "progress": true
+    },
+    {
+      "id": "P11",
+      "start": 1103,
+      "end": 1254,
+      "density": "impact",
+      "intent": "Outra janela acende com a batida",
+      "meaning": "Outra janela acende com a batida",
+      "cameraReason": "Plano conjunto de consequência",
+      "focus": "E11",
+      "progress": true
+    },
+    {
+      "id": "P12",
+      "start": 1254,
+      "end": 1395,
+      "density": "build",
+      "intent": "Vizinho bravo reage ao barulho",
+      "meaning": "Vizinho bravo reage ao barulho",
+      "cameraReason": "Campo e contracampo nas janelas",
+      "focus": "E12",
+      "progress": true
+    },
+    {
+      "id": "P13",
+      "start": 1395,
+      "end": 1565,
+      "density": "impact",
+      "intent": "Mary Smith prepara tubo e ervilha",
+      "meaning": "Mary Smith prepara tubo e ervilha",
+      "cameraReason": "Reveal e aproximação das mãos",
+      "focus": "E13",
+      "progress": true
+    },
+    {
+      "id": "P14",
+      "start": 1565,
+      "end": 1798,
+      "density": "build",
+      "intent": "Ervilha sai do tubo e atinge janela; morador desperta",
+      "meaning": "Ervilha sai do tubo e atinge janela; morador desperta",
+      "cameraReason": "Trajetória espacial e contracampo",
+      "focus": "E14",
+      "progress": true
+    },
+    {
+      "id": "P15",
+      "start": 1798,
+      "end": 1973,
+      "density": "quiet",
+      "intent": "Mary aguarda sinal verdadeiro do cliente",
+      "meaning": "Mary aguarda sinal verdadeiro do cliente",
+      "cameraReason": "Plano conjunto de espera e confirmação",
+      "focus": "E15",
+      "progress": true,
+      "holdReason": "Mary aguarda sinal verdadeiro do cliente"
+    },
+    {
+      "id": "P16",
+      "start": 1973,
+      "end": 2096,
+      "density": "build",
+      "intent": "Várias janelas e ruas despertam",
+      "meaning": "Várias janelas e ruas despertam",
+      "cameraReason": "Plano elevado revelando escala",
+      "focus": "E16",
+      "progress": true
+    },
+    {
+      "id": "P17",
+      "start": 2096,
+      "end": 2283,
+      "density": "build",
+      "intent": "Relógios mecânicos se tornam comuns",
+      "meaning": "Relógios mecânicos se tornam comuns",
+      "cameraReason": "Match cut e multiplicação de relógios",
+      "focus": "E17",
+      "progress": true
+    },
+    {
+      "id": "P18",
+      "start": 2283,
+      "end": 2420,
+      "density": "build",
+      "intent": "Relógio vira celular e alarmes",
+      "meaning": "Relógio vira celular e alarmes",
+      "cameraReason": "Detalhe do aparelho moderno",
+      "focus": "E18",
+      "progress": true
+    },
+    {
+      "id": "P19",
+      "start": 2420,
+      "end": 2563,
+      "density": "quiet",
+      "intent": "Arthur moderno ignora alarme",
+      "meaning": "Arthur moderno ignora alarme",
+      "cameraReason": "Close do rosto e mão",
+      "focus": "E19",
+      "progress": true,
+      "holdReason": "Arthur moderno ignora alarme"
+    },
+    {
+      "id": "P20",
+      "start": 2563,
+      "end": 2663,
+      "density": "impact",
+      "intent": "Arthur toca soneca e volta a dormir",
+      "meaning": "Arthur toca soneca e volta a dormir",
+      "cameraReason": "Close no toque e abertura cômica",
+      "focus": "E20",
+      "progress": true
+    }
+  ],
+  "cues": [
+    {
+      "id": "C1",
+      "start": 0,
+      "end": 72,
+      "meaning": "Ervilha bate na vidraça e Arthur desperta"
+    },
+    {
+      "id": "C2",
+      "start": 72,
+      "end": 150,
+      "meaning": "Mary na rua revela o serviço pago"
+    },
+    {
+      "id": "C3",
+      "start": 150,
+      "end": 271,
+      "meaning": "Trabalhadores saem na madrugada industrial"
+    },
+    {
+      "id": "C4",
+      "start": 271,
+      "end": 366,
+      "meaning": "Trabalhadores entram na fábrica antes do sol"
+    },
+    {
+      "id": "C5",
+      "start": 366,
+      "end": 470,
+      "meaning": "Supervisor repreende Arthur e desconta moeda"
+    },
+    {
+      "id": "C6",
+      "start": 470,
+      "end": 628,
+      "meaning": "Arthur conta moedas diante de relógio caro"
+    },
+    {
+      "id": "C7",
+      "start": 628,
+      "end": 722,
+      "meaning": "Arthur paga Thomas"
+    },
+    {
+      "id": "C8",
+      "start": 722,
+      "end": 843,
+      "meaning": "Thomas caminha pela rua com vara"
+    },
+    {
+      "id": "C9",
+      "start": 843,
+      "end": 931,
+      "meaning": "Thomas registra clientes e pagamento"
+    },
+    {
+      "id": "C10",
+      "start": 931,
+      "end": 1103,
+      "meaning": "Vara alcança vidro no alto"
+    },
+    {
+      "id": "C11",
+      "start": 1103,
+      "end": 1254,
+      "meaning": "Outra janela acende com a batida"
+    },
+    {
+      "id": "C12",
+      "start": 1254,
+      "end": 1395,
+      "meaning": "Vizinho bravo reage ao barulho"
+    },
+    {
+      "id": "C13",
+      "start": 1395,
+      "end": 1565,
+      "meaning": "Mary Smith prepara tubo e ervilha"
+    },
+    {
+      "id": "C14",
+      "start": 1565,
+      "end": 1798,
+      "meaning": "Ervilha sai do tubo e atinge janela; morador desperta"
+    },
+    {
+      "id": "C15",
+      "start": 1798,
+      "end": 1973,
+      "meaning": "Mary aguarda sinal verdadeiro do cliente"
+    },
+    {
+      "id": "C16",
+      "start": 1973,
+      "end": 2096,
+      "meaning": "Várias janelas e ruas despertam"
+    },
+    {
+      "id": "C17",
+      "start": 2096,
+      "end": 2283,
+      "meaning": "Relógios mecânicos se tornam comuns"
+    },
+    {
+      "id": "C18",
+      "start": 2283,
+      "end": 2420,
+      "meaning": "Relógio vira celular e alarmes"
+    },
+    {
+      "id": "C19",
+      "start": 2420,
+      "end": 2563,
+      "meaning": "Arthur moderno ignora alarme"
+    },
+    {
+      "id": "C20",
+      "start": 2563,
+      "end": 2663,
+      "meaning": "Arthur toca soneca e volta a dormir"
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "beat": "P01",
+      "target": "pea-impact",
+      "start": 0,
+      "reveal": 0,
+      "readUntil": 72,
+      "end": 72,
+      "method": "action",
+      "intent": "Ervilha bate na vidraça e Arthur desperta",
+      "cues": [
+        "C1"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "setup-payoff"
+      ],
+      "setupPurpose": "Despertar involuntário será contraposto à soneca moderna"
+    },
+    {
+      "id": "E2",
+      "beat": "P02",
+      "target": "mary-reveal",
+      "start": 72,
+      "reveal": 72,
+      "readUntil": 150,
+      "end": 150,
+      "method": "environment",
+      "intent": "Mary na rua revela o serviço pago",
+      "cues": [
+        "C2"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E3",
+      "beat": "P03",
+      "target": "industrial-street",
+      "start": 150,
+      "reveal": 150,
+      "readUntil": 271,
+      "end": 271,
+      "method": "environment",
+      "intent": "Trabalhadores saem na madrugada industrial",
+      "cues": [
+        "C3"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E4",
+      "beat": "P04",
+      "target": "factory-entry",
+      "start": 271,
+      "reveal": 271,
+      "readUntil": 366,
+      "end": 366,
+      "method": "action",
+      "intent": "Trabalhadores entram na fábrica antes do sol",
+      "cues": [
+        "C4"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E5",
+      "beat": "P05",
+      "target": "penalty",
+      "start": 366,
+      "reveal": 366,
+      "readUntil": 470,
+      "end": 470,
+      "method": "reaction",
+      "intent": "Supervisor repreende Arthur e desconta moeda",
+      "cues": [
+        "C5"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E6",
+      "beat": "P06",
+      "target": "clock-cost",
+      "start": 470,
+      "reveal": 470,
+      "readUntil": 628,
+      "end": 628,
+      "method": "comparison",
+      "intent": "Arthur conta moedas diante de relógio caro",
+      "cues": [
+        "C6"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E7",
+      "beat": "P07",
+      "target": "payment",
+      "start": 628,
+      "reveal": 628,
+      "readUntil": 722,
+      "end": 722,
+      "method": "action",
+      "intent": "Arthur paga Thomas",
+      "cues": [
+        "C7"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E8",
+      "beat": "P08",
+      "target": "pole-walk",
+      "start": 722,
+      "reveal": 722,
+      "readUntil": 843,
+      "end": 843,
+      "method": "action",
+      "intent": "Thomas caminha pela rua com vara",
+      "cues": [
+        "C8"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E9",
+      "beat": "P09",
+      "target": "client-list",
+      "start": 843,
+      "reveal": 843,
+      "readUntil": 931,
+      "end": 931,
+      "method": "object",
+      "intent": "Thomas registra clientes e pagamento",
+      "cues": [
+        "C9"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E10",
+      "beat": "P10",
+      "target": "pole-tap",
+      "start": 931,
+      "reveal": 931,
+      "readUntil": 1103,
+      "end": 1103,
+      "method": "action",
+      "intent": "Vara alcança vidro no alto",
+      "cues": [
+        "C10"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E11",
+      "beat": "P11",
+      "target": "neighbor-light",
+      "start": 1103,
+      "reveal": 1103,
+      "readUntil": 1254,
+      "end": 1254,
+      "method": "reaction",
+      "intent": "Outra janela acende com a batida",
+      "cues": [
+        "C11"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E12",
+      "beat": "P12",
+      "target": "neighbor-angry",
+      "start": 1254,
+      "reveal": 1254,
+      "readUntil": 1395,
+      "end": 1395,
+      "method": "reaction",
+      "intent": "Vizinho bravo reage ao barulho",
+      "cues": [
+        "C12"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E13",
+      "beat": "P13",
+      "target": "mary-prepares",
+      "start": 1395,
+      "reveal": 1395,
+      "readUntil": 1565,
+      "end": 1565,
+      "method": "action",
+      "intent": "Mary Smith prepara tubo e ervilha",
+      "cues": [
+        "C13"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E14",
+      "beat": "P14",
+      "target": "pea-flight",
+      "start": 1565,
+      "reveal": 1565,
+      "readUntil": 1798,
+      "end": 1798,
+      "method": "action",
+      "intent": "Ervilha sai do tubo e atinge janela; morador desperta",
+      "cues": [
+        "C14"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E15",
+      "beat": "P15",
+      "target": "mary-waits",
+      "start": 1798,
+      "reveal": 1798,
+      "readUntil": 1973,
+      "end": 1973,
+      "method": "reaction",
+      "intent": "Mary aguarda sinal verdadeiro do cliente",
+      "cues": [
+        "C15"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E16",
+      "beat": "P16",
+      "target": "many-clients",
+      "start": 1973,
+      "reveal": 1973,
+      "readUntil": 2096,
+      "end": 2096,
+      "method": "environment",
+      "intent": "Várias janelas e ruas despertam",
+      "cues": [
+        "C16"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E17",
+      "beat": "P17",
+      "target": "clock-spread",
+      "start": 2096,
+      "reveal": 2096,
+      "readUntil": 2283,
+      "end": 2283,
+      "method": "comparison",
+      "intent": "Relógios mecânicos se tornam comuns",
+      "cues": [
+        "C17"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E18",
+      "beat": "P18",
+      "target": "phone",
+      "start": 2283,
+      "reveal": 2283,
+      "readUntil": 2420,
+      "end": 2420,
+      "method": "object",
+      "intent": "Relógio vira celular e alarmes",
+      "cues": [
+        "C18"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E19",
+      "beat": "P19",
+      "target": "modern-sleeper",
+      "start": 2420,
+      "reveal": 2420,
+      "readUntil": 2563,
+      "end": 2563,
+      "method": "reaction",
+      "intent": "Arthur moderno ignora alarme",
+      "cues": [
+        "C19"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E20",
+      "beat": "P20",
+      "target": "snooze",
+      "start": 2563,
+      "reveal": 2563,
+      "readUntil": 2663,
+      "end": 2663,
+      "method": "action",
+      "intent": "Arthur toca soneca e volta a dormir",
+      "cues": [
+        "C20"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "setup-payoff"
+      ],
+      "setup": "E1"
+    }
+  ]
+}
