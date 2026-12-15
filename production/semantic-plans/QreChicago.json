@@ -1,0 +1,1020 @@
+{
+  "version": 1,
+  "composition": "QreChicago",
+  "frames": 2788,
+  "fps": 30,
+  "timing": "silent",
+  "promise": "Um hotel inteiro sobe sem interromper sua rotina.",
+  "payoff": "Chicago eleva a cidade existente em vez de demolir tudo.",
+  "initialState": {
+    "streetGrade": "old",
+    "foundationState": "temporary",
+    "sewerState": "planned"
+  },
+  "beats": [
+    {
+      "id": "B01",
+      "start": 0,
+      "end": 111,
+      "density": "impact",
+      "intent": "Hotel já suspenso sobre fileiras de macacos",
+      "meaning": "Hotel já suspenso sobre fileiras de macacos",
+      "cameraReason": "Câmera baixa mostra folga e escala",
+      "focus": "E1",
+      "progress": true
+    },
+    {
+      "id": "B02",
+      "start": 111,
+      "end": 222,
+      "density": "build",
+      "intent": "Hóspedes permanecem no edifício",
+      "meaning": "Hóspedes permanecem no edifício",
+      "cameraReason": "Fachada e janela em destaque",
+      "focus": "E2",
+      "progress": true
+    },
+    {
+      "id": "B03",
+      "start": 222,
+      "end": 294,
+      "density": "quiet",
+      "intent": "Oliver serve café a Edward",
+      "meaning": "Oliver serve café a Edward",
+      "cameraReason": "Corte para salão quente",
+      "focus": "E3",
+      "progress": true,
+      "holdReason": "Contraste intencional com esforço sob o piso"
+    },
+    {
+      "id": "B04",
+      "start": 294,
+      "end": 350,
+      "density": "quiet",
+      "intent": "Edward ergue a xícara",
+      "meaning": "Edward ergue a xícara",
+      "cameraReason": "Close de mão e rosto",
+      "focus": "E4",
+      "progress": true,
+      "holdReason": "Contraste intencional com esforço sob o piso"
+    },
+    {
+      "id": "B05",
+      "start": 350,
+      "end": 413,
+      "density": "impact",
+      "intent": "Revelar operários abaixo do hóspede",
+      "meaning": "Revelar operários abaixo do hóspede",
+      "cameraReason": "Corte espacial do hotel",
+      "focus": "E5",
+      "progress": true
+    },
+    {
+      "id": "B06",
+      "start": 413,
+      "end": 569,
+      "density": "build",
+      "intent": "Chicago em 1861",
+      "meaning": "Chicago em 1861",
+      "cameraReason": "Plano geral da esquina",
+      "focus": "E6",
+      "progress": true
+    },
+    {
+      "id": "B07",
+      "start": 569,
+      "end": 684,
+      "density": "build",
+      "intent": "Chuva sobre terreno baixo",
+      "meaning": "Chuva sobre terreno baixo",
+      "cameraReason": "Câmera ao nível da rua",
+      "focus": "E7",
+      "progress": true
+    },
+    {
+      "id": "B08",
+      "start": 684,
+      "end": 750,
+      "density": "build",
+      "intent": "Água parada no terreno plano",
+      "meaning": "Água parada no terreno plano",
+      "cameraReason": "Corte de solo",
+      "focus": "E8",
+      "progress": true
+    },
+    {
+      "id": "B09",
+      "start": 750,
+      "end": 858,
+      "density": "build",
+      "intent": "Detritos e água acumulados",
+      "meaning": "Detritos e água acumulados",
+      "cameraReason": "Detalhe do escoamento bloqueado",
+      "focus": "E9",
+      "progress": true
+    },
+    {
+      "id": "B10",
+      "start": 858,
+      "end": 953,
+      "density": "build",
+      "intent": "Carroça presa na lama",
+      "meaning": "Carroça presa na lama",
+      "cameraReason": "Roda e reação",
+      "focus": "E10",
+      "progress": true
+    },
+    {
+      "id": "B11",
+      "start": 953,
+      "end": 1067,
+      "density": "build",
+      "intent": "Moradores e água suja",
+      "meaning": "Moradores e água suja",
+      "cameraReason": "Consequência no bairro",
+      "focus": "E11",
+      "progress": true
+    },
+    {
+      "id": "B12",
+      "start": 1067,
+      "end": 1155,
+      "density": "build",
+      "intent": "Desenhos da rede de esgoto",
+      "meaning": "Desenhos da rede de esgoto",
+      "cameraReason": "Mesa de planejamento",
+      "focus": "E12",
+      "progress": true
+    },
+    {
+      "id": "B13",
+      "start": 1155,
+      "end": 1264,
+      "density": "build",
+      "intent": "Tubulação precisa de declive",
+      "meaning": "Tubulação precisa de declive",
+      "cameraReason": "Corte tridimensional esquemático",
+      "focus": "E13",
+      "progress": true
+    },
+    {
+      "id": "B14",
+      "start": 1264,
+      "end": 1342,
+      "density": "build",
+      "intent": "Elevar o nível das ruas",
+      "meaning": "Elevar o nível das ruas",
+      "cameraReason": "Comparação de altura",
+      "focus": "E14",
+      "progress": true
+    },
+    {
+      "id": "B15",
+      "start": 1342,
+      "end": 1465,
+      "density": "build",
+      "intent": "Entrada abaixo da calçada",
+      "meaning": "Entrada abaixo da calçada",
+      "cameraReason": "Morador reage ao degrau",
+      "focus": "E15",
+      "progress": true
+    },
+    {
+      "id": "B16",
+      "start": 1465,
+      "end": 1639,
+      "density": "impact",
+      "intent": "Henry sinaliza elevar o próprio prédio",
+      "meaning": "Henry sinaliza elevar o próprio prédio",
+      "cameraReason": "Câmera revela fachada",
+      "focus": "E16",
+      "progress": true
+    },
+    {
+      "id": "B17",
+      "start": 1639,
+      "end": 1686,
+      "density": "build",
+      "intent": "Samuel entra na operação Tremont",
+      "meaning": "Samuel entra na operação Tremont",
+      "cameraReason": "Travelling baixo",
+      "focus": "E17",
+      "progress": true
+    },
+    {
+      "id": "B18",
+      "start": 1686,
+      "end": 1824,
+      "density": "build",
+      "intent": "Fileiras de macacos e equipes",
+      "meaning": "Fileiras de macacos e equipes",
+      "cameraReason": "Revelação em profundidade",
+      "focus": "E18",
+      "progress": true
+    },
+    {
+      "id": "B19",
+      "start": 1824,
+      "end": 1902,
+      "density": "impact",
+      "intent": "Giro da alavanca desloca a rosca",
+      "meaning": "Giro da alavanca desloca a rosca",
+      "cameraReason": "Detalhe mecanismo e mãos",
+      "focus": "E19",
+      "progress": true
+    },
+    {
+      "id": "B20",
+      "start": 1902,
+      "end": 1978,
+      "density": "build",
+      "intent": "Henry sinaliza grupos coordenados",
+      "meaning": "Henry sinaliza grupos coordenados",
+      "cameraReason": "Plano conjunto",
+      "focus": "E20",
+      "progress": true
+    },
+    {
+      "id": "B21",
+      "start": 1978,
+      "end": 2081,
+      "density": "impact",
+      "intent": "O prédio sobe com apoios em contato",
+      "meaning": "O prédio sobe com apoios em contato",
+      "cameraReason": "Vista lateral da estrutura",
+      "focus": "E21",
+      "progress": true
+    },
+    {
+      "id": "B22",
+      "start": 2081,
+      "end": 2180,
+      "density": "quiet",
+      "intent": "Hotel continua em funcionamento",
+      "meaning": "Hotel continua em funcionamento",
+      "cameraReason": "Retorno ao café",
+      "focus": "E22",
+      "progress": true,
+      "holdReason": "Contraste intencional com esforço sob o piso"
+    },
+    {
+      "id": "B23",
+      "start": 2180,
+      "end": 2312,
+      "density": "build",
+      "intent": "Altura final de cerca de 1,8 m",
+      "meaning": "Altura final de cerca de 1,8 m",
+      "cameraReason": "Comparação com régua fixa",
+      "focus": "E23",
+      "progress": true
+    },
+    {
+      "id": "B24",
+      "start": 2312,
+      "end": 2378,
+      "density": "build",
+      "intent": "Novas fundações permanentes",
+      "meaning": "Novas fundações permanentes",
+      "cameraReason": "Transição temporal de obra",
+      "focus": "E24",
+      "progress": true
+    },
+    {
+      "id": "B25",
+      "start": 2378,
+      "end": 2469,
+      "density": "build",
+      "intent": "Outros edifícios também elevados",
+      "meaning": "Outros edifícios também elevados",
+      "cameraReason": "Plano de conjunto",
+      "focus": "E25",
+      "progress": true
+    },
+    {
+      "id": "B26",
+      "start": 2469,
+      "end": 2577,
+      "density": "build",
+      "intent": "Água escoa pela rede",
+      "meaning": "Água escoa pela rede",
+      "cameraReason": "Corte da rua transformada",
+      "focus": "E26",
+      "progress": true
+    },
+    {
+      "id": "B27",
+      "start": 2577,
+      "end": 2677,
+      "density": "build",
+      "intent": "Edward observa o novo nível da entrada",
+      "meaning": "Edward observa o novo nível da entrada",
+      "cameraReason": "Reação e ligação com rua",
+      "focus": "E27",
+      "progress": true
+    },
+    {
+      "id": "B28",
+      "start": 2677,
+      "end": 2788,
+      "density": "impact",
+      "intent": "Chicago transformada, não demolida",
+      "meaning": "Chicago transformada, não demolida",
+      "cameraReason": "Afastamento aéreo",
+      "focus": "E28",
+      "progress": true
+    }
+  ],
+  "cues": [
+    {
+      "id": "C1",
+      "start": 0,
+      "end": 111,
+      "meaning": "Hotel já suspenso sobre fileiras de macacos"
+    },
+    {
+      "id": "C2",
+      "start": 111,
+      "end": 222,
+      "meaning": "Hóspedes permanecem no edifício"
+    },
+    {
+      "id": "C3",
+      "start": 222,
+      "end": 294,
+      "meaning": "Oliver serve café a Edward"
+    },
+    {
+      "id": "C4",
+      "start": 294,
+      "end": 350,
+      "meaning": "Edward ergue a xícara"
+    },
+    {
+      "id": "C5",
+      "start": 350,
+      "end": 413,
+      "meaning": "Revelar operários abaixo do hóspede"
+    },
+    {
+      "id": "C6",
+      "start": 413,
+      "end": 569,
+      "meaning": "Chicago em 1861"
+    },
+    {
+      "id": "C7",
+      "start": 569,
+      "end": 684,
+      "meaning": "Chuva sobre terreno baixo"
+    },
+    {
+      "id": "C8",
+      "start": 684,
+      "end": 750,
+      "meaning": "Água parada no terreno plano"
+    },
+    {
+      "id": "C9",
+      "start": 750,
+      "end": 858,
+      "meaning": "Detritos e água acumulados"
+    },
+    {
+      "id": "C10",
+      "start": 858,
+      "end": 953,
+      "meaning": "Carroça presa na lama"
+    },
+    {
+      "id": "C11",
+      "start": 953,
+      "end": 1067,
+      "meaning": "Moradores e água suja"
+    },
+    {
+      "id": "C12",
+      "start": 1067,
+      "end": 1155,
+      "meaning": "Desenhos da rede de esgoto"
+    },
+    {
+      "id": "C13",
+      "start": 1155,
+      "end": 1264,
+      "meaning": "Tubulação precisa de declive"
+    },
+    {
+      "id": "C14",
+      "start": 1264,
+      "end": 1342,
+      "meaning": "Elevar o nível das ruas"
+    },
+    {
+      "id": "C15",
+      "start": 1342,
+      "end": 1465,
+      "meaning": "Entrada abaixo da calçada"
+    },
+    {
+      "id": "C16",
+      "start": 1465,
+      "end": 1639,
+      "meaning": "Henry sinaliza elevar o próprio prédio"
+    },
+    {
+      "id": "C17",
+      "start": 1639,
+      "end": 1686,
+      "meaning": "Samuel entra na operação Tremont"
+    },
+    {
+      "id": "C18",
+      "start": 1686,
+      "end": 1824,
+      "meaning": "Fileiras de macacos e equipes"
+    },
+    {
+      "id": "C19",
+      "start": 1824,
+      "end": 1902,
+      "meaning": "Giro da alavanca desloca a rosca"
+    },
+    {
+      "id": "C20",
+      "start": 1902,
+      "end": 1978,
+      "meaning": "Henry sinaliza grupos coordenados"
+    },
+    {
+      "id": "C21",
+      "start": 1978,
+      "end": 2081,
+      "meaning": "O prédio sobe com apoios em contato"
+    },
+    {
+      "id": "C22",
+      "start": 2081,
+      "end": 2180,
+      "meaning": "Hotel continua em funcionamento"
+    },
+    {
+      "id": "C23",
+      "start": 2180,
+      "end": 2312,
+      "meaning": "Altura final de cerca de 1,8 m"
+    },
+    {
+      "id": "C24",
+      "start": 2312,
+      "end": 2378,
+      "meaning": "Novas fundações permanentes"
+    },
+    {
+      "id": "C25",
+      "start": 2378,
+      "end": 2469,
+      "meaning": "Outros edifícios também elevados"
+    },
+    {
+      "id": "C26",
+      "start": 2469,
+      "end": 2577,
+      "meaning": "Água escoa pela rede"
+    },
+    {
+      "id": "C27",
+      "start": 2577,
+      "end": 2677,
+      "meaning": "Edward observa o novo nível da entrada"
+    },
+    {
+      "id": "C28",
+      "start": 2677,
+      "end": 2788,
+      "meaning": "Chicago transformada, não demolida"
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "beat": "B01",
+      "target": "hotel-hook",
+      "start": 0,
+      "reveal": 0,
+      "readUntil": 111,
+      "end": 111,
+      "method": "action",
+      "intent": "Hotel já suspenso sobre fileiras de macacos",
+      "cues": [
+        "C1"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E2",
+      "beat": "B02",
+      "target": "guest-window",
+      "start": 111,
+      "reveal": 111,
+      "readUntil": 222,
+      "end": 222,
+      "method": "environment",
+      "intent": "Hóspedes permanecem no edifício",
+      "cues": [
+        "C2"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E3",
+      "beat": "B03",
+      "target": "coffee-serve",
+      "start": 222,
+      "reveal": 222,
+      "readUntil": 294,
+      "end": 294,
+      "method": "action",
+      "intent": "Oliver serve café a Edward",
+      "cues": [
+        "C3"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "setup-payoff"
+      ],
+      "setupPurpose": "Café tranquilo reaparece durante a operação"
+    },
+    {
+      "id": "E4",
+      "beat": "B04",
+      "target": "coffee-sip",
+      "start": 294,
+      "reveal": 294,
+      "readUntil": 350,
+      "end": 350,
+      "method": "action",
+      "intent": "Edward ergue a xícara",
+      "cues": [
+        "C4"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E5",
+      "beat": "B05",
+      "target": "hotel-section",
+      "start": 350,
+      "reveal": 350,
+      "readUntil": 413,
+      "end": 413,
+      "method": "environment",
+      "intent": "Revelar operários abaixo do hóspede",
+      "cues": [
+        "C5"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E6",
+      "beat": "B06",
+      "target": "chicago",
+      "start": 413,
+      "reveal": 413,
+      "readUntil": 569,
+      "end": 569,
+      "method": "environment",
+      "intent": "Chicago em 1861",
+      "cues": [
+        "C6"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E7",
+      "beat": "B07",
+      "target": "rain",
+      "start": 569,
+      "reveal": 569,
+      "readUntil": 684,
+      "end": 684,
+      "method": "action",
+      "intent": "Chuva sobre terreno baixo",
+      "cues": [
+        "C7"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E8",
+      "beat": "B08",
+      "target": "flat-grade",
+      "start": 684,
+      "reveal": 684,
+      "readUntil": 750,
+      "end": 750,
+      "method": "comparison",
+      "intent": "Água parada no terreno plano",
+      "cues": [
+        "C8"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E9",
+      "beat": "B09",
+      "target": "dirty-water",
+      "start": 750,
+      "reveal": 750,
+      "readUntil": 858,
+      "end": 858,
+      "method": "object",
+      "intent": "Detritos e água acumulados",
+      "cues": [
+        "C9"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E10",
+      "beat": "B10",
+      "target": "stuck-cart",
+      "start": 858,
+      "reveal": 858,
+      "readUntil": 953,
+      "end": 953,
+      "method": "action",
+      "intent": "Carroça presa na lama",
+      "cues": [
+        "C10"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E11",
+      "beat": "B11",
+      "target": "sanitation",
+      "start": 953,
+      "reveal": 953,
+      "readUntil": 1067,
+      "end": 1067,
+      "method": "reaction",
+      "intent": "Moradores e água suja",
+      "cues": [
+        "C11"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E12",
+      "beat": "B12",
+      "target": "engineering",
+      "start": 1067,
+      "reveal": 1067,
+      "readUntil": 1155,
+      "end": 1155,
+      "method": "object",
+      "intent": "Desenhos da rede de esgoto",
+      "cues": [
+        "C12"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E13",
+      "beat": "B13",
+      "target": "pipe-slope",
+      "start": 1155,
+      "reveal": 1155,
+      "readUntil": 1264,
+      "end": 1264,
+      "method": "comparison",
+      "intent": "Tubulação precisa de declive",
+      "cues": [
+        "C13"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E14",
+      "beat": "B14",
+      "target": "raise-road",
+      "start": 1264,
+      "reveal": 1264,
+      "readUntil": 1342,
+      "end": 1342,
+      "method": "action",
+      "intent": "Elevar o nível das ruas",
+      "cues": [
+        "C14"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ],
+      "change": {
+        "key": "streetGrade",
+        "from": "old",
+        "to": "raised"
+      }
+    },
+    {
+      "id": "E15",
+      "beat": "B15",
+      "target": "buried-door",
+      "start": 1342,
+      "reveal": 1342,
+      "readUntil": 1465,
+      "end": 1465,
+      "method": "reaction",
+      "intent": "Entrada abaixo da calçada",
+      "cues": [
+        "C15"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E16",
+      "beat": "B16",
+      "target": "solution",
+      "start": 1465,
+      "reveal": 1465,
+      "readUntil": 1639,
+      "end": 1639,
+      "method": "action",
+      "intent": "Henry sinaliza elevar o próprio prédio",
+      "cues": [
+        "C16"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E17",
+      "beat": "B17",
+      "target": "workers-entry",
+      "start": 1639,
+      "reveal": 1639,
+      "readUntil": 1686,
+      "end": 1686,
+      "method": "action",
+      "intent": "Samuel entra na operação Tremont",
+      "cues": [
+        "C17"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E18",
+      "beat": "B18",
+      "target": "jack-array",
+      "start": 1686,
+      "reveal": 1686,
+      "readUntil": 1824,
+      "end": 1824,
+      "method": "environment",
+      "intent": "Fileiras de macacos e equipes",
+      "cues": [
+        "C18"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E19",
+      "beat": "B19",
+      "target": "jack-crank",
+      "start": 1824,
+      "reveal": 1824,
+      "readUntil": 1902,
+      "end": 1902,
+      "method": "action",
+      "intent": "Giro da alavanca desloca a rosca",
+      "cues": [
+        "C19"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E20",
+      "beat": "B20",
+      "target": "coordination",
+      "start": 1902,
+      "reveal": 1902,
+      "readUntil": 1978,
+      "end": 1978,
+      "method": "action",
+      "intent": "Henry sinaliza grupos coordenados",
+      "cues": [
+        "C20"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E21",
+      "beat": "B21",
+      "target": "rigid-lift",
+      "start": 1978,
+      "reveal": 1978,
+      "readUntil": 2081,
+      "end": 2081,
+      "method": "action",
+      "intent": "O prédio sobe com apoios em contato",
+      "cues": [
+        "C21"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E22",
+      "beat": "B22",
+      "target": "coffee-payoff",
+      "start": 2081,
+      "reveal": 2081,
+      "readUntil": 2180,
+      "end": 2180,
+      "method": "action",
+      "intent": "Hotel continua em funcionamento",
+      "cues": [
+        "C22"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "setup-payoff"
+      ],
+      "setup": "E3"
+    },
+    {
+      "id": "E23",
+      "beat": "B23",
+      "target": "height",
+      "start": 2180,
+      "reveal": 2180,
+      "readUntil": 2312,
+      "end": 2312,
+      "method": "comparison",
+      "intent": "Altura final de cerca de 1,8 m",
+      "cues": [
+        "C23"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E24",
+      "beat": "B24",
+      "target": "foundation",
+      "start": 2312,
+      "reveal": 2312,
+      "readUntil": 2378,
+      "end": 2378,
+      "method": "action",
+      "intent": "Novas fundações permanentes",
+      "cues": [
+        "C24"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ],
+      "change": {
+        "key": "foundationState",
+        "from": "temporary",
+        "to": "permanent"
+      }
+    },
+    {
+      "id": "E25",
+      "beat": "B25",
+      "target": "other-buildings",
+      "start": 2378,
+      "reveal": 2378,
+      "readUntil": 2469,
+      "end": 2469,
+      "method": "environment",
+      "intent": "Outros edifícios também elevados",
+      "cues": [
+        "C25"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E26",
+      "beat": "B26",
+      "target": "drainage",
+      "start": 2469,
+      "reveal": 2469,
+      "readUntil": 2577,
+      "end": 2577,
+      "method": "action",
+      "intent": "Água escoa pela rede",
+      "cues": [
+        "C26"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ],
+      "change": {
+        "key": "sewerState",
+        "from": "planned",
+        "to": "flow"
+      }
+    },
+    {
+      "id": "E27",
+      "beat": "B27",
+      "target": "new-entry",
+      "start": 2577,
+      "reveal": 2577,
+      "readUntil": 2677,
+      "end": 2677,
+      "method": "reaction",
+      "intent": "Edward observa o novo nível da entrada",
+      "cues": [
+        "C27"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    },
+    {
+      "id": "E28",
+      "beat": "B28",
+      "target": "city-payoff",
+      "start": 2677,
+      "reveal": 2677,
+      "readUntil": 2788,
+      "end": 2788,
+      "method": "environment",
+      "intent": "Chicago transformada, não demolida",
+      "cues": [
+        "C28"
+      ],
+      "patterns": [
+        "semantic-animation",
+        "dynamic-framing"
+      ]
+    }
+  ]
+}
