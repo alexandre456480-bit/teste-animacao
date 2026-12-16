@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "id": "qre-tunel-queda-v3-revisado",
-  "composition": "QreTunel",
-  "frames": 1800,
+  "id": "qre-chicago-v1",
+  "composition": "QreChicago",
+  "frames": 2788,
   "fps": 30,
   "width": 1080,
   "height": 1920,
